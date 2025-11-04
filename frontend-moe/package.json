@@ -1,0 +1,51 @@
+{
+  "name": "frontend-moe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frontend Mixture of Experts - Unified Annotation Platform",
+  "author": "AgenticQuality Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@8.15.0",
+  "scripts": {
+    "dev": "turbo dev",
+    "dev:surgical": "turbo dev --filter=@frontend-moe/surgical-app",
+    "dev:warehouse": "turbo dev --filter=@frontend-moe/warehouse-app",
+    "dev:platform": "turbo dev --filter=@frontend-moe/platform",
+    "dev:all": "turbo dev",
+    "build": "turbo build",
+    "build:surgical": "turbo build --filter=@frontend-moe/surgical-app",
+    "build:warehouse": "turbo build --filter=@frontend-moe/warehouse-app",
+    "build:platform": "turbo build --filter=@frontend-moe/platform",
+    "test": "turbo test",
+    "test:watch": "turbo test:watch",
+    "lint": "turbo lint",
+    "type-check": "turbo type-check",
+    "clean": "turbo clean && rm -rf node_modules",
+    "clean:all": "pnpm clean && pnpm -r exec rm -rf node_modules",
+    "format": "prettier --write \"**/*.{ts,tsx,md,json}\"",
+    "prepare": "husky install",
+    "setup": "node scripts/setup.js",
+    "postinstall": "node scripts/check-setup.js"
+  },
+  "devDependencies": {
+    "turbo": "^1.13.0",
+    "@types/node": "^20.0.0",
+    "prettier": "^3.0.0",
+    "husky": "^9.0.0",
+    "lint-staged": "^15.0.0",
+    "typescript": "^5.0.0"
+  },
+  "lint-staged": {
+    "*.{ts,tsx}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{md,json}": [
+      "prettier --write"
+    ]
+  }
+}

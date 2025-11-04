@@ -1,0 +1,163 @@
+{
+  "componentName": "EnhancedSurgicalQualityAnalytics",
+  "description": "Enhanced Surgical Quality Analytics Dashboard - Comprehensive quality analysis system for surgical robotics procedures",
+  "surgicalQualityMetrics": [
+    {
+      "id": "instrument-detection-accuracy",
+      "name": "Surgical Instrument Detection",
+      "category": "Instrument Tracking",
+      "currentScore": 94.2,
+      "threshold": 85,
+      "trend": "up",
+      "change": 2.3,
+      "description": "Accuracy in identifying and tracking surgical instruments during procedures",
+      "criticalThreshold": 80,
+      "segments": [
+        {"name": "Laparoscopes", "value": 96.1, "color": "#10b981"},
+        {"name": "Graspers", "value": 94.8, "color": "#3b82f6"},
+        {"name": "Cautery", "value": 92.5, "color": "#f59e0b"},
+        {"name": "Suction", "value": 91.2, "color": "#ef4444"}
+      ],
+      "timeSeriesData": [
+        {"period": "Week 1", "value": 91.9},
+        {"period": "Week 2", "value": 92.8},
+        {"period": "Week 3", "value": 93.7},
+        {"period": "Week 4", "value": 94.2}
+      ]
+    },
+    {
+      "id": "technique-analysis-precision",
+      "name": "Surgical Technique Analysis",
+      "category": "Technique Assessment",
+      "currentScore": 88.7,
+      "threshold": 85,
+      "trend": "stable",
+      "change": 0.5,
+      "description": "Precision in analyzing surgical techniques and methodologies",
+      "criticalThreshold": 80,
+      "segments": [
+        {"name": "Minimally Invasive", "value": 91.3, "color": "#10b981"},
+        {"name": "Robotic Assisted", "value": 89.8, "color": "#3b82f6"},
+        {"name": "Traditional Open", "value": 85.2, "color": "#f59e0b"},
+        {"name": "Hybrid Approach", "value": 87.9, "color": "#8b5cf6"}
+      ]
+    },
+    {
+      "id": "patient-safety-monitoring",
+      "name": "Patient Safety Monitoring",
+      "category": "Safety Assessment",
+      "currentScore": 96.8,
+      "threshold": 95,
+      "trend": "up",
+      "change": 1.2,
+      "description": "Accuracy in monitoring patient vital signs and safety indicators",
+      "criticalThreshold": 90,
+      "segments": [
+        {"name": "Vital Signs", "value": 98.5, "color": "#10b981"},
+        {"name": "Anesthesia", "value": 97.2, "color": "#3b82f6"},
+        {"name": "Positioning", "value": 95.8, "color": "#f59e0b"},
+        {"name": "Complications", "value": 96.7, "color": "#ef4444"}
+      ]
+    },
+    {
+      "id": "sterile-field-compliance",
+      "name": "Sterile Field Compliance",
+      "category": "Compliance Monitoring",
+      "currentScore": 89.4,
+      "threshold": 90,
+      "trend": "down",
+      "change": -1.8,
+      "description": "Monitoring adherence to sterile field protocols",
+      "criticalThreshold": 85,
+      "segments": [
+        {"name": "Instrument Sterility", "value": 92.1, "color": "#10b981"},
+        {"name": "Draping Integrity", "value": 88.9, "color": "#f59e0b"},
+        {"name": "Traffic Patterns", "value": 87.2, "color": "#ef4444"},
+        {"name": "Air Quality", "value": 89.8, "color": "#3b82f6"}
+      ]
+    }
+  ],
+  "surgicalFieldMetrics": {
+    "totalProcedures": 1247,
+    "activeSurgeries": 8,
+    "instrumentTypes": 24,
+    "riskCategories": 12,
+    "qualityChecks": 156
+  },
+  "surgicalQualityErrors": [
+    {
+      "id": "SRG-001",
+      "procedureSource": "OR-3 Laparoscopic Suite",
+      "severity": "high",
+      "category": "Instrument Tracking",
+      "errorType": "Missed Detection",
+      "description": "Laparoscopic grasper not detected during tissue manipulation phase",
+      "timestamp": "2024-10-06T14:30:22Z",
+      "duration": "00:02:15",
+      "impact": "Delayed procedure documentation",
+      "surgicalImplications": "May affect surgical workflow tracking and post-op analysis",
+      "assignedSurgeon": "Dr. Sarah Martinez",
+      "status": "under-review"
+    },
+    {
+      "id": "SRG-002",
+      "procedureSource": "OR-1 Robotic Suite",
+      "severity": "medium",
+      "category": "Technique Analysis",
+      "errorType": "Classification Error",
+      "description": "Suturing technique misclassified as suboptimal during closure phase",
+      "timestamp": "2024-10-06T16:45:33Z",
+      "duration": "00:01:42",
+      "impact": "Incorrect quality score",
+      "surgicalImplications": "False quality assessment may affect surgeon performance metrics",
+      "assignedSurgeon": "Dr. Michael Chen",
+      "status": "resolved"
+    },
+    {
+      "id": "SRG-003",
+      "procedureSource": "OR-2 Cardiac Suite",
+      "severity": "critical",
+      "category": "Patient Safety",
+      "errorType": "Vital Sign Alert",
+      "description": "Delayed detection of blood pressure fluctuation during cardiac procedure",
+      "timestamp": "2024-10-06T18:12:44Z",
+      "duration": "00:00:38",
+      "impact": "Emergency protocol activation",
+      "surgicalImplications": "Critical patient safety event requiring immediate surgeon intervention",
+      "assignedSurgeon": "Dr. Robert Kim",
+      "status": "escalated"
+    }
+  ],
+  "surgicalAnalysisQuality": {
+    "overallAccuracy": 92.6,
+    "instrumentDetection": 94.2,
+    "techniqueAnalysis": 88.7,
+    "patientSafety": 96.8,
+    "sterileCompliance": 89.4,
+    "procedureEfficiency": 91.3,
+    "qualitativeScores": {
+      "surgicalPrecision": 8.7,
+      "techniqueAdherence": 8.4,
+      "safetyProtocols": 9.2,
+      "operatingEfficiency": 8.1
+    }
+  },
+  "pageTitle": "Surgical Quality Analytics",
+  "pageDescription": "Comprehensive quality analysis for surgical robotics procedures",
+  "iconMappings": {
+    "Video": "Activity",
+    "Camera": "Eye",
+    "Shield": "Heart",
+    "Alert": "AlertTriangle"
+  },
+  "termMappings": {
+    "Security": "Surgical",
+    "Threat": "Risk",
+    "Video": "Procedure",
+    "Camera": "Monitoring",
+    "Detection": "Analysis",
+    "Surveillance": "Monitoring",
+    "Face": "Instrument",
+    "Behavior": "Technique"
+  }
+}

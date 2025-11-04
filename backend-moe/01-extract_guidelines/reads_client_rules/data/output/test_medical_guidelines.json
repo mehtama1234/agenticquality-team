@@ -1,0 +1,143 @@
+{
+  "metadata": {
+    "client": "Test Medical Corp",
+    "domain": "medical",
+    "project_type": "medical_annotation",
+    "analysis_timestamp": "2025-10-02T14:58:00Z",
+    "version": "1.0"
+  },
+  "extraction_results": {
+    "requirements": {
+      "items": [
+        {
+          "id": "REQ_0001",
+          "text": "95% accuracy for medical image annotation",
+          "category": "quality_requirements",
+          "confidence": 0.95,
+          "metrics": {"accuracy_metric": 95.0}
+        },
+        {
+          "id": "REQ_0002",
+          "text": "Board-certified radiologist review required",
+          "category": "expert_requirements",
+          "confidence": 0.92,
+          "metrics": {"certification_requirement": "radiologist"}
+        },
+        {
+          "id": "REQ_0003",
+          "text": "98% precision for diagnostic findings",
+          "category": "quality_requirements",
+          "confidence": 0.88,
+          "metrics": {"precision_metric": 98.0}
+        },
+        {
+          "id": "REQ_0004",
+          "text": "Maximum 2-hour turnaround time",
+          "category": "performance_requirements",
+          "confidence": 0.90,
+          "metrics": {"turnaround_time_hours": 2.0}
+        },
+        {
+          "id": "REQ_0005",
+          "text": "HIPAA compliance mandatory",
+          "category": "compliance_requirements",
+          "confidence": 0.98,
+          "metrics": {"compliance_standard": "HIPAA"}
+        }
+      ]
+    },
+    "workflow": {
+      "stages": [
+        {
+          "stage_id": "STAGE_001",
+          "stage_name": "Image Quality Assessment",
+          "automation_level": 0.75,
+          "expert_requirements": [],
+          "quality_gates": [
+            {
+              "gate_type": "image_quality_check",
+              "threshold": 0.85
+            }
+          ]
+        },
+        {
+          "stage_id": "STAGE_002",
+          "stage_name": "Initial Annotation",
+          "automation_level": 0.60,
+          "expert_requirements": ["medical_annotator"],
+          "quality_gates": [
+            {
+              "gate_type": "annotation_completeness",
+              "threshold": 0.95
+            }
+          ]
+        },
+        {
+          "stage_id": "STAGE_003",
+          "stage_name": "Radiologist Review",
+          "automation_level": 0.20,
+          "expert_requirements": ["radiologist"],
+          "quality_gates": [
+            {
+              "gate_type": "medical_accuracy",
+              "threshold": 0.98
+            }
+          ]
+        },
+        {
+          "stage_id": "STAGE_004",
+          "stage_name": "Final Quality Check",
+          "automation_level": 0.80,
+          "expert_requirements": ["quality_reviewer"],
+          "quality_gates": [
+            {
+              "gate_type": "overall_quality",
+              "threshold": 0.95
+            }
+          ]
+        }
+      ]
+    },
+    "quality": {
+      "items": [
+        {
+          "id": "QUAL_001",
+          "text": "Medical terminology accuracy must exceed 98%",
+          "confidence": 0.94,
+          "metrics": {"terminology_accuracy": 98.0}
+        },
+        {
+          "id": "QUAL_002",
+          "text": "Inter-annotator agreement minimum 90%",
+          "confidence": 0.87,
+          "metrics": {"inter_annotator_agreement": 90.0}
+        }
+      ]
+    },
+    "agents": {
+      "items": [
+        {
+          "id": "AGENT_001",
+          "agent_type": "medical_annotator",
+          "capabilities": ["medical_image_analysis", "anatomy_identification"],
+          "certification_requirements": ["medical_training"],
+          "confidence": 0.89
+        },
+        {
+          "id": "AGENT_002",
+          "agent_type": "radiologist",
+          "capabilities": ["diagnostic_interpretation", "clinical_correlation"],
+          "certification_requirements": ["board_certified_radiologist"],
+          "confidence": 0.95
+        },
+        {
+          "id": "AGENT_003",
+          "agent_type": "quality_reviewer",
+          "capabilities": ["quality_assessment", "compliance_verification"],
+          "certification_requirements": ["quality_management"],
+          "confidence": 0.92
+        }
+      ]
+    }
+  }
+}

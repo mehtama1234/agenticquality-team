@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1920 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+        <linearGradient id="timeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#670945"/>
+      <stop offset="100%" style="stop-color:#8B0B5F"/>
+    </linearGradient>
+    
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#670945;stop-opacity:0.05"/>
+      <stop offset="100%" style="stop-color:#8B0B5F;stop-opacity:0.08"/>
+    </linearGradient>
+    
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981"/>
+      <stop offset="100%" style="stop-color:#059669"/>
+    </linearGradient>
+    
+        <filter id="timeShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+      <feOffset dx="0" dy="3" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.2"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+    <rect width="1920" height="900" fill="white"/>
+  
+    <g transform="translate(0, 0)">
+    <rect x="0" y="0" width="1920" height="100" fill="url(#bgGrad)"/>
+    <text x="960" y="45" text-anchor="middle" fill="#670945" font-size="36" font-weight="800" font-family="Arial, sans-serif">Master Architecture POC Timeline</text>
+    <text x="960" y="75" text-anchor="middle" fill="#666" font-size="20" font-family="Arial, sans-serif">6-Week Proof of Concept • 4 Major Components • Human-in-the-Loop Focus</text>
+  </g>
+  
+    <g transform="translate(100, 120)">
+        <g>
+            <rect x="0" y="0" width="240" height="40" rx="20" fill="#f0f0f0" stroke="#ddd" stroke-width="1"/>
+      <text x="120" y="27" text-anchor="middle" fill="#666" font-size="18" font-weight="600" font-family="Arial, sans-serif">Week 1</text>
+      
+            <rect x="240" y="0" width="240" height="40" rx="20" fill="#f0f0f0" stroke="#ddd" stroke-width="1"/>
+      <text x="360" y="27" text-anchor="middle" fill="#666" font-size="18" font-weight="600" font-family="Arial, sans-serif">Week 2</text>
+      
+            <rect x="480" y="0" width="240" height="40" rx="20" fill="#f0f0f0" stroke="#ddd" stroke-width="1"/>
+      <text x="600" y="27" text-anchor="middle" fill="#666" font-size="18" font-weight="600" font-family="Arial, sans-serif">Week 3</text>
+      
+            <rect x="720" y="0" width="240" height="40" rx="20" fill="#f0f0f0" stroke="#ddd" stroke-width="1"/>
+      <text x="840" y="27" text-anchor="middle" fill="#666" font-size="18" font-weight="600" font-family="Arial, sans-serif">Week 4</text>
+      
+            <rect x="960" y="0" width="240" height="40" rx="20" fill="#f0f0f0" stroke="#ddd" stroke-width="1"/>
+      <text x="1080" y="27" text-anchor="middle" fill="#666" font-size="18" font-weight="600" font-family="Arial, sans-serif">Week 5</text>
+      
+            <rect x="1200" y="0" width="240" height="40" rx="20" fill="#f0f0f0" stroke="#ddd" stroke-width="1"/>
+      <text x="1320" y="27" text-anchor="middle" fill="#666" font-size="18" font-weight="600" font-family="Arial, sans-serif">Week 6</text>
+    </g>
+    
+        <g transform="translate(0, 60)">
+                  <line x1="480" y1="0" x2="480" y2="550" stroke="#670945" stroke-width="3" stroke-dasharray="5,5"/>
+      <rect x="380" y="-30" width="200" height="25" rx="12" fill="#670945"/>
+      <text x="480" y="-12" text-anchor="middle" fill="white" font-size="14" font-weight="600" font-family="Arial, sans-serif">Foundation Complete</text>
+      
+            <line x1="1440" y1="0" x2="1440" y2="550" stroke="#10b981" stroke-width="4"/>
+      <rect x="1340" y="-30" width="200" height="25" rx="12" fill="#10b981"/>
+      <text x="1440" y="-12" text-anchor="middle" fill="white" font-size="14" font-weight="600" font-family="Arial, sans-serif">POC Demonstration</text>
+      
+            
+            <g transform="translate(0, 20)">
+        <rect x="0" y="0" width="1440" height="110" rx="15" fill="white" stroke="#670945" stroke-width="2" filter="url(#timeShadow)"/>
+        
+                <circle cx="40" cy="30" r="25" fill="url(#timeGrad)"/>
+        <text x="40" y="38" text-anchor="middle" fill="white" font-size="18" font-weight="700" font-family="Arial, sans-serif">1</text>
+        <text x="80" y="25" fill="#670945" font-size="16" font-weight="700" font-family="Arial, sans-serif">Guidelines Extraction with Human Validation</text>
+        <text x="80" y="45" fill="#666" font-size="14" font-family="Arial, sans-serif">Extract requirements → Highlight for validation → Human approves/corrects</text>
+        
+                <rect x="0" y="60" width="480" height="8" rx="4" fill="url(#timeGrad)"/>
+        
+                <g transform="translate(80, 75)">
+          <rect x="0" y="0" width="120" height="25" rx="12" fill="#F5E9F2" stroke="#670945" stroke-width="1.5"/>
+          <text x="60" y="17" text-anchor="middle" fill="#333" font-size="11" font-family="Arial, sans-serif">NLP Extraction</text>
+        </g>
+        
+        <g transform="translate(210, 75)">
+          <rect x="0" y="0" width="120" height="25" rx="12" fill="#F5E9F2" stroke="#670945" stroke-width="1.5"/>
+          <text x="60" y="17" text-anchor="middle" fill="#333" font-size="11" font-family="Arial, sans-serif">Highlight UI</text>
+        </g>
+        
+        <g transform="translate(340, 75)">
+          <rect x="0" y="0" width="130" height="25" rx="12" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="2"/>
+          <text x="65" y="17" text-anchor="middle" fill="#059669" font-size="11" font-weight="600" font-family="Arial, sans-serif">Validation Flow</text>
+        </g>
+      </g>
+      
+            <g transform="translate(0, 140)">
+        <rect x="0" y="0" width="1440" height="110" rx="15" fill="white" stroke="#670945" stroke-width="2" filter="url(#timeShadow)"/>
+        
+                <circle cx="40" cy="30" r="25" fill="url(#timeGrad)"/>
+        <text x="40" y="38" text-anchor="middle" fill="white" font-size="18" font-weight="700" font-family="Arial, sans-serif">2</text>
+        <text x="80" y="25" fill="#670945" font-size="16" font-weight="700" font-family="Arial, sans-serif">Agent Contract Specifications</text>
+        <text x="80" y="45" fill="#666" font-size="14" font-family="Arial, sans-serif">Define how agents are built and monitored</text>
+        
+                <rect x="0" y="60" width="480" height="8" rx="4" fill="url(#timeGrad)"/>
+        
+                <g transform="translate(80, 75)">
+          <rect x="0" y="0" width="140" height="25" rx="12" fill="#F5E9F2" stroke="#670945" stroke-width="1.5"/>
+          <text x="70" y="17" text-anchor="middle" fill="#333" font-size="11" font-family="Arial, sans-serif">Creation Specs</text>
+        </g>
+        
+        <g transform="translate(230, 75)">
+          <rect x="0" y="0" width="140" height="25" rx="12" fill="#F5E9F2" stroke="#670945" stroke-width="1.5"/>
+          <text x="70" y="17" text-anchor="middle" fill="#333" font-size="11" font-family="Arial, sans-serif">Monitoring Specs</text>
+        </g>
+        
+        <g transform="translate(380, 75)">
+          <rect x="0" y="0" width="90" height="25" rx="12" fill="#F5E9F2" stroke="#670945" stroke-width="1.5"/>
+          <text x="45" y="17" text-anchor="middle" fill="#333" font-size="11" font-family="Arial, sans-serif">API Docs</text>
+        </g>
+      </g>
+      
+            <g transform="translate(0, 260)">
+        <rect x="0" y="0" width="1440" height="110" rx="15" fill="white" stroke="#670945" stroke-width="2" filter="url(#timeShadow)"/>
+        
+                <circle cx="40" cy="30" r="25" fill="url(#timeGrad)"/>
+        <text x="40" y="38" text-anchor="middle" fill="white" font-size="18" font-weight="700" font-family="Arial, sans-serif">3</text>
+        <text x="80" y="25" fill="#670945" font-size="16" font-weight="700" font-family="Arial, sans-serif">Intelligent Router Components</text>
+        <text x="80" y="45" fill="#666" font-size="14" font-family="Arial, sans-serif">Task Classification → Resource Planning → Skill Matching → Routing Decision</text>
+        
+                <rect x="480" y="60" width="960" height="8" rx="4" fill="url(#timeGrad)"/>
+        <text x="960" y="55" text-anchor="middle" fill="#670945" font-size="11" font-weight="600" font-family="Arial, sans-serif">Primary Focus</text>
+        
+                <g transform="translate(500, 75)">
+          <rect x="0" y="0" width="140" height="25" rx="12" fill="#F5E9F2" stroke="#670945" stroke-width="1.5"/>
+          <text x="70" y="17" text-anchor="middle" fill="#333" font-size="11" font-family="Arial, sans-serif">5D Classification</text>
+        </g>
+        
+        <g transform="translate(650, 75)">
+          <rect x="0" y="0" width="130" height="25" rx="12" fill="#F5E9F2" stroke="#670945" stroke-width="1.5"/>
+          <text x="65" y="17" text-anchor="middle" fill="#333" font-size="11" font-family="Arial, sans-serif">Skill Matching</text>
+        </g>
+        
+        <g transform="translate(790, 75)">
+          <rect x="0" y="0" width="140" height="25" rx="12" fill="#F5E9F2" stroke="#670945" stroke-width="1.5"/>
+          <text x="70" y="17" text-anchor="middle" fill="#333" font-size="11" font-family="Arial, sans-serif">Routing Engine</text>
+        </g>
+        
+        <g transform="translate(1280, 75)">
+          <rect x="0" y="0" width="140" height="25" rx="12" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="2"/>
+          <text x="70" y="17" text-anchor="middle" fill="#059669" font-size="11" font-weight="600" font-family="Arial, sans-serif">Working Demo</text>
+        </g>
+      </g>
+      
+            <g transform="translate(0, 380)">
+        <rect x="0" y="0" width="1440" height="110" rx="15" fill="white" stroke="#670945" stroke-width="2" filter="url(#timeShadow)"/>
+        
+                <circle cx="40" cy="30" r="25" fill="url(#timeGrad)"/>
+        <text x="40" y="38" text-anchor="middle" fill="white" font-size="18" font-weight="700" font-family="Arial, sans-serif">4</text>
+        <text x="80" y="25" fill="#670945" font-size="16" font-weight="700" font-family="Arial, sans-serif">Quality Aggregator &amp; Monitoring</text>
+        <text x="80" y="45" fill="#666" font-size="14" font-family="Arial, sans-serif">Error Tracking → Correction History → Confidence Scores (Face box, Motion blur)</text>
+        
+                <rect x="480" y="60" width="960" height="8" rx="4" fill="url(#timeGrad)"/>
+        <text x="960" y="55" text-anchor="middle" fill="#670945" font-size="11" font-weight="600" font-family="Arial, sans-serif">Primary Focus</text>
+        
+                <g transform="translate(500, 75)">
+          <rect x="0" y="0" width="120" height="25" rx="12" fill="#F5E9F2" stroke="#670945" stroke-width="1.5"/>
+          <text x="60" y="17" text-anchor="middle" fill="#333" font-size="11" font-family="Arial, sans-serif">Error Tracking</text>
+        </g>
+        
+        <g transform="translate(630, 75)">
+          <rect x="0" y="0" width="140" height="25" rx="12" fill="#F5E9F2" stroke="#670945" stroke-width="1.5"/>
+          <text x="70" y="17" text-anchor="middle" fill="#333" font-size="11" font-family="Arial, sans-serif">Confidence Scores</text>
+        </g>
+        
+        <g transform="translate(780, 75)">
+          <rect x="0" y="0" width="120" height="25" rx="12" fill="#F5E9F2" stroke="#670945" stroke-width="1.5"/>
+          <text x="60" y="17" text-anchor="middle" fill="#333" font-size="11" font-family="Arial, sans-serif">Quality Agents</text>
+        </g>
+        
+        <g transform="translate(910, 75)">
+          <rect x="0" y="0" width="140" height="25" rx="12" fill="#F5E9F2" stroke="#670945" stroke-width="1.5"/>
+          <text x="70" y="17" text-anchor="middle" fill="#333" font-size="11" font-family="Arial, sans-serif">Monitoring Dashboard</text>
+        </g>
+      </g>
+      
+            <g transform="translate(0, 500)">
+        <rect x="0" y="0" width="1440" height="40" rx="20" fill="url(#bgGrad)" stroke="#670945" stroke-width="1"/>
+        <text x="720" y="27" text-anchor="middle" fill="#670945" font-size="16" font-weight="600" font-family="Arial, sans-serif">Integration &amp; End-to-End Demonstration</text>
+        
+                <rect x="960" y="15" width="480" height="8" rx="4" fill="url(#greenGrad)"/>
+      </g>
+    </g>
+  </g>
+  
+    <g transform="translate(100, 760)">
+    <rect x="0" y="0" width="1720" height="100" rx="15" fill="white" stroke="#670945" stroke-width="1"/>
+    
+    <text x="20" y="30" fill="#670945" font-size="18" font-weight="600" font-family="Arial, sans-serif">POC Deliverables:</text>
+    
+    <g transform="translate(20, 50)">
+            <rect x="0" y="0" width="10" height="30" fill="#670945" rx="2"/>
+      <text x="20" y="10" fill="#670945" font-size="14" font-weight="600" font-family="Arial, sans-serif">Week 2:</text>
+      <text x="20" y="25" fill="#666" font-size="13" font-family="Arial, sans-serif">Guidelines extraction with validation UI, Agent contracts published</text>
+      
+            <rect x="500" y="0" width="10" height="30" fill="#670945" rx="2"/>
+      <text x="520" y="10" fill="#670945" font-size="14" font-weight="600" font-family="Arial, sans-serif">Week 4:</text>
+      <text x="520" y="25" fill="#666" font-size="13" font-family="Arial, sans-serif">Basic routing working, Quality monitoring active</text>
+      
+            <rect x="1000" y="0" width="10" height="30" fill="#10b981" rx="2"/>
+      <text x="1020" y="10" fill="#10b981" font-size="14" font-weight="600" font-family="Arial, sans-serif">Week 6:</text>
+      <text x="1020" y="25" fill="#666" font-size="13" font-family="Arial, sans-serif">Complete human-in-the-loop demo with confidence scoring</text>
+    </g>
+  </g>
+</svg>

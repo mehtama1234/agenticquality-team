@@ -1,0 +1,524 @@
+<svg viewBox="0 0 2400 1600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="2400" height="1600" fill="#ffffff"/>
+  
+  <!-- Definitions -->
+  <defs>
+    <!-- Shadow filter -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2"/>
+      <feOffset dx="1" dy="1" result="offsetblur"/>
+      <feFlood flood-color="#000000" flood-opacity="0.08"/>
+      <feComposite in2="offsetblur" operator="in"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Gradient for dynamics -->
+    <linearGradient id="dynamicGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff4444;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#22c55e;stop-opacity:0.2" />
+    </linearGradient>
+    
+    <!-- Arrow markers -->
+    <marker id="arrowPurple" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#670945"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#2962ff"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#22c55e"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#ef4444"/>
+    </marker>
+    <marker id="arrowOrange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#ff8c00"/>
+    </marker>
+    
+    <!-- Animated pulse for live updates -->
+    <circle id="pulse" r="5" fill="#ff4444">
+      <animate attributeName="r" values="5;10;5" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </defs>
+  
+  <!-- Title -->
+  <text x="1200" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#670945" text-anchor="middle">Dynamic MoE Workflow with Live Adjustments &amp; Registry Ecosystem</text>
+  
+  <!-- Row 1: Steps 1-4 (uniform height) -->
+  <g transform="translate(50, 70)">
+    <!-- Step 1: Guidelines -->
+    <rect x="0" y="0" width="300" height="200" fill="#f5f0ff" stroke="#670945" stroke-width="3" rx="10" filter="url(#shadow)"/>
+    <circle cx="25" cy="25" r="18" fill="#670945"/>
+    <text x="25" y="31" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="150" y="30" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#670945" text-anchor="middle">Client Guidelines</text>
+    
+    <rect x="15" y="50" width="270" height="30" fill="#ffffff" stroke="#670945" stroke-width="1" rx="5"/>
+    <text x="150" y="70" font-family="Arial, sans-serif" font-size="12" fill="#670945" text-anchor="middle">Legal Contract Requirements</text>
+    
+    <text x="15" y="100" font-family="Arial, sans-serif" font-size="11" fill="#666">• 99% accuracy on money</text>
+    <text x="15" y="118" font-family="Arial, sans-serif" font-size="11" fill="#666">• Buyer/seller labels required</text>
+    <text x="15" y="136" font-family="Arial, sans-serif" font-size="11" fill="#666">• 156 specific rules</text>
+    <text x="15" y="154" font-family="Arial, sans-serif" font-size="11" fill="#666">• 24-hour SLA</text>
+    <rect x="15" y="165" width="270" height="20" fill="#670945" rx="10" opacity="0.2"/>
+    <text x="150" y="179" font-family="Arial, sans-serif" font-size="10" fill="#670945" text-anchor="middle" font-weight="bold">95% minimum quality requirement</text>
+    
+    <!-- Arrow -->
+    <path d="M 300 100 L 360 100" stroke="#670945" stroke-width="2" fill="none" marker-end="url(#arrowPurple)"/>
+    
+    <!-- Step 2: Extraction -->
+    <rect x="370" y="0" width="300" height="200" fill="#f0fff0" stroke="#22c55e" stroke-width="3" rx="10" filter="url(#shadow)"/>
+    <circle cx="395" cy="25" r="18" fill="#22c55e"/>
+    <text x="395" y="31" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="520" y="30" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#22c55e" text-anchor="middle">Workflow Extraction</text>
+    
+    <text x="385" y="55" font-family="Arial, sans-serif" font-size="11" fill="#333" font-weight="bold">AI extracts:</text>
+    <text x="385" y="75" font-family="Arial, sans-serif" font-size="10" fill="#666">• 3 stages identified</text>
+    <text x="385" y="90" font-family="Arial, sans-serif" font-size="10" fill="#666">• 9 sub-tasks mapped</text>
+    <text x="385" y="105" font-family="Arial, sans-serif" font-size="10" fill="#666">• Skills required per stage</text>
+    
+    <text x="385" y="125" font-family="Arial, sans-serif" font-size="11" fill="#333" font-weight="bold">Human adds:</text>
+    <text x="385" y="145" font-family="Arial, sans-serif" font-size="10" fill="#ff4444">• Legal expertise Stage 2</text>
+    <text x="385" y="160" font-family="Arial, sans-serif" font-size="10" fill="#ff4444">• Amendment handling</text>
+    
+    <rect x="385" y="170" width="270" height="20" fill="#22c55e" rx="10" opacity="0.2"/>
+    <text x="520" y="184" font-family="Arial, sans-serif" font-size="10" fill="#22c55e" text-anchor="middle" font-weight="bold">Complete workflow ready</text>
+    
+    <!-- Arrow -->
+    <path d="M 670 100 L 730 100" stroke="#22c55e" stroke-width="2" fill="none" marker-end="url(#arrowGreen)"/>
+    
+    <!-- Step 3: Router Plans (Expanded) -->
+    <rect x="740" y="0" width="700" height="200" fill="#f0f5ff" stroke="#2962ff" stroke-width="3" rx="10" filter="url(#shadow)"/>
+    <circle cx="765" cy="25" r="18" fill="#2962ff"/>
+    <text x="765" y="31" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="1090" y="30" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#2962ff" text-anchor="middle">Router Queries Registries &amp; Plans</text>
+    
+    <!-- Three columns inside -->
+    <g transform="translate(755, 50)">
+      <!-- Registry Query -->
+      <rect x="0" y="0" width="220" height="130" fill="#ffffff" stroke="#8b0a5e" stroke-width="1" rx="5"/>
+      <text x="110" y="15" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#8b0a5e" text-anchor="middle">AI Registry Query</text>
+      <text x="10" y="35" font-family="Arial, sans-serif" font-size="9" fill="#666">Need: Legal + 95%+ acc</text>
+      <text x="10" y="50" font-family="Arial, sans-serif" font-size="9" fill="#22c55e">✓ Legal_OCR (96%)</text>
+      <text x="10" y="65" font-family="Arial, sans-serif" font-size="9" fill="#22c55e">✓ Table_Expert (94%)</text>
+      <text x="10" y="80" font-family="Arial, sans-serif" font-size="9" fill="#22c55e">✓ Legal_NLP (97%)</text>
+      <text x="10" y="95" font-family="Arial, sans-serif" font-size="9" fill="#ff8c00">✓ 2 Human experts</text>
+      <text x="10" y="110" font-family="Arial, sans-serif" font-size="9" fill="#666">Total: 8 candidates</text>
+      
+      <!-- Contract Review -->
+      <rect x="230" y="0" width="220" height="130" fill="#ffffff" stroke="#670945" stroke-width="1" rx="5"/>
+      <text x="340" y="15" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#670945" text-anchor="middle">Contract Check</text>
+      <text x="240" y="35" font-family="Arial, sans-serif" font-size="9" fill="#666">Legal_OCR:</text>
+      <text x="240" y="48" font-family="Arial, sans-serif" font-size="8" fill="#666">• Accuracy: 96% ✓</text>
+      <text x="240" y="60" font-family="Arial, sans-serif" font-size="8" fill="#666">• Cost: $0.12/page</text>
+      <text x="240" y="72" font-family="Arial, sans-serif" font-size="8" fill="#22c55e">• MoE compatible</text>
+      
+      <text x="240" y="90" font-family="Arial, sans-serif" font-size="9" fill="#666">Table_Expert:</text>
+      <text x="240" y="103" font-family="Arial, sans-serif" font-size="8" fill="#ffc107">• Nested: -15% ⚠</text>
+      <text x="240" y="115" font-family="Arial, sans-serif" font-size="8" fill="#666">• Fallback ready</text>
+      
+      <!-- MoE Plan -->
+      <rect x="460" y="0" width="210" height="130" fill="#ffffff" stroke="#2962ff" stroke-width="1" rx="5"/>
+      <text x="565" y="15" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#2962ff" text-anchor="middle">MoE Ensemble</text>
+      <text x="470" y="35" font-family="Arial, sans-serif" font-size="9" fill="#666">Stage 1:</text>
+      <text x="470" y="48" font-family="Arial, sans-serif" font-size="8" fill="#666">L_OCR(0.6)+T_Exp(0.3)</text>
+      <text x="470" y="63" font-family="Arial, sans-serif" font-size="9" fill="#666">Stage 2:</text>
+      <text x="470" y="76" font-family="Arial, sans-serif" font-size="8" fill="#666">L_NLP(0.5)+Human(0.5)</text>
+      <text x="470" y="91" font-family="Arial, sans-serif" font-size="9" fill="#666">Stage 3:</text>
+      <text x="470" y="104" font-family="Arial, sans-serif" font-size="8" fill="#666">Multi-agent consensus</text>
+      <text x="470" y="120" font-family="Arial, sans-serif" font-size="9" fill="#22c55e" font-weight="bold">Expected: 97.3%</text>
+    </g>
+    
+    <!-- Arrow -->
+    <path d="M 1440 100 L 1500 100" stroke="#2962ff" stroke-width="2" fill="none" marker-end="url(#arrowBlue)"/>
+    
+    <!-- Step 4: Activation -->
+    <rect x="1510" y="0" width="300" height="200" fill="#fffbf0" stroke="#ffc107" stroke-width="3" rx="10" filter="url(#shadow)"/>
+    <circle cx="1535" cy="25" r="18" fill="#ffc107"/>
+    <text x="1535" y="31" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+    <text x="1660" y="30" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#ffc107" text-anchor="middle">Resources Activated</text>
+    
+    <rect x="1525" y="50" width="270" height="25" fill="#ffffff" stroke="#ffc107" stroke-width="1" rx="5"/>
+    <text x="1660" y="67" font-family="Arial, sans-serif" font-size="10" fill="#ffc107" text-anchor="middle">6 AI + 3 Humans spinning up</text>
+    
+    <text x="1525" y="95" font-family="Arial, sans-serif" font-size="10" fill="#666">✓ Contracts activated</text>
+    <text x="1525" y="110" font-family="Arial, sans-serif" font-size="10" fill="#666">✓ SLAs in effect</text>
+    <text x="1525" y="125" font-family="Arial, sans-serif" font-size="10" fill="#666">✓ Cost meters running</text>
+    <text x="1525" y="140" font-family="Arial, sans-serif" font-size="10" fill="#666">✓ Quality thresholds set</text>
+    
+    <rect x="1525" y="155" width="270" height="30" fill="#ffc107" rx="15" opacity="0.2"/>
+    <text x="1660" y="173" font-family="Arial, sans-serif" font-size="10" fill="#ffc107" text-anchor="middle">Performance tracking: LIVE</text>
+    <use href="#pulse" x="1770" y="170"/>
+  </g>
+  
+  <!-- Registry Ecosystem (Right side) -->
+  <g transform="translate(1870, 70)">
+    <rect x="0" y="0" width="480" height="200" fill="#f0f0ff" stroke="#8b0a5e" stroke-width="3" rx="10" filter="url(#shadow)"/>
+    <text x="240" y="25" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#8b0a5e" text-anchor="middle">AI Agent Registry Ecosystem</text>
+    
+    <!-- Teams feeding registry -->
+    <g transform="translate(15, 45)">
+      <!-- AI Dev Team -->
+      <rect x="0" y="0" width="220" height="60" fill="#ffffff" stroke="#2962ff" stroke-width="1" rx="5"/>
+      <text x="110" y="15" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#2962ff" text-anchor="middle">AI Development Team</text>
+      <text x="10" y="30" font-family="Arial, sans-serif" font-size="9" fill="#666">• Building Table_Expert_v3</text>
+      <text x="10" y="43" font-family="Arial, sans-serif" font-size="9" fill="#666">• Improving Legal_NLP to 98%</text>
+      <text x="10" y="56" font-family="Arial, sans-serif" font-size="9" fill="#22c55e">→ 12 agents in pipeline</text>
+      
+      <!-- Quality Team -->
+      <rect x="230" y="0" width="220" height="60" fill="#ffffff" stroke="#ff4444" stroke-width="1" rx="5"/>
+      <text x="340" y="15" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ff4444" text-anchor="middle">Quality Certification Team</text>
+      <text x="240" y="30" font-family="Arial, sans-serif" font-size="9" fill="#666">• Testing Nested_Table_v2</text>
+      <text x="240" y="43" font-family="Arial, sans-serif" font-size="9" fill="#666">• Verifying 96% claim</text>
+      <text x="240" y="56" font-family="Arial, sans-serif" font-size="9" fill="#ff4444">✗ Rejected 3 agents today</text>
+      
+      <!-- Ops Team -->
+      <rect x="0" y="70" width="220" height="60" fill="#ffffff" stroke="#22c55e" stroke-width="1" rx="5"/>
+      <text x="110" y="85" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#22c55e" text-anchor="middle">Operations Team</text>
+      <text x="10" y="100" font-family="Arial, sans-serif" font-size="9" fill="#666">• Monitoring usage patterns</text>
+      <text x="10" y="113" font-family="Arial, sans-serif" font-size="9" fill="#666">• Requesting table specialist</text>
+      <text x="10" y="126" font-family="Arial, sans-serif" font-size="9" fill="#ffc107">! Deprecated 5 old agents</text>
+      
+      <!-- Client Success -->
+      <rect x="230" y="70" width="220" height="60" fill="#ffffff" stroke="#ffc107" stroke-width="1" rx="5"/>
+      <text x="340" y="85" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffc107" text-anchor="middle">Client Success Team</text>
+      <text x="240" y="100" font-family="Arial, sans-serif" font-size="9" fill="#666">• New requirement: 99.5%</text>
+      <text x="240" y="113" font-family="Arial, sans-serif" font-size="9" fill="#666">• Domain: Financial docs</text>
+      <text x="240" y="126" font-family="Arial, sans-serif" font-size="9" fill="#ff4444">→ Urgent capability gap</text>
+    </g>
+  </g>
+  
+  <!-- Row 2: Processing and Quality -->
+  <g transform="translate(50, 300)">
+    <!-- Step 5: MoE Processing -->
+    <rect x="0" y="0" width="500" height="280" fill="#fff5f0" stroke="#670945" stroke-width="3" rx="10" filter="url(#shadow)"/>
+    <circle cx="25" cy="25" r="18" fill="#670945"/>
+    <text x="25" y="31" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+    <text x="250" y="30" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#670945" text-anchor="middle">MoE Processing</text>
+    
+    <!-- Document -->
+    <rect x="15" y="50" width="120" height="50" fill="#ffffff" stroke="#670945" stroke-width="1" rx="5"/>
+    <text x="75" y="70" font-family="Arial, sans-serif" font-size="11" fill="#670945" text-anchor="middle">Legal Contract</text>
+    <text x="75" y="88" font-family="Arial, sans-serif" font-size="10" fill="#666" text-anchor="middle">200 pages</text>
+    
+    <!-- Parallel arrows -->
+    <path d="M 135 75 L 180 60" stroke="#670945" stroke-width="2" fill="none" marker-end="url(#arrowPurple)"/>
+    <path d="M 135 75 L 180 75" stroke="#670945" stroke-width="2" fill="none" marker-end="url(#arrowPurple)"/>
+    <path d="M 135 75 L 180 90" stroke="#670945" stroke-width="2" fill="none" marker-end="url(#arrowPurple)"/>
+    
+    <!-- Expert processing -->
+    <g transform="translate(190, 50)">
+      <rect x="0" y="0" width="150" height="50" fill="#2962ff" rx="5" opacity="0.2"/>
+      <text x="75" y="15" font-family="Arial, sans-serif" font-size="10" fill="#2962ff" text-anchor="middle" font-weight="bold">Legal_OCR (0.6)</text>
+      <text x="10" y="30" font-family="Arial, sans-serif" font-size="9" fill="#333">Found: 15 parties</text>
+      <text x="10" y="43" font-family="Arial, sans-serif" font-size="9" fill="#22c55e">Contract: 96% ✓</text>
+      
+      <rect x="0" y="55" width="150" height="50" fill="#22c55e" rx="5" opacity="0.2"/>
+      <text x="75" y="70" font-family="Arial, sans-serif" font-size="10" fill="#22c55e" text-anchor="middle" font-weight="bold">Table_Expert (0.3)</text>
+      <text x="10" y="85" font-family="Arial, sans-serif" font-size="9" fill="#333">Found: 5 in tables</text>
+      <text x="10" y="98" font-family="Arial, sans-serif" font-size="9" fill="#ffc107">Performance: 92%</text>
+      
+      <rect x="0" y="110" width="150" height="50" fill="#ffc107" rx="5" opacity="0.2"/>
+      <text x="75" y="125" font-family="Arial, sans-serif" font-size="10" fill="#ffc107" text-anchor="middle" font-weight="bold">General_OCR (0.1)</text>
+      <text x="10" y="140" font-family="Arial, sans-serif" font-size="9" fill="#333">Found: 2 more</text>
+      <text x="10" y="153" font-family="Arial, sans-serif" font-size="9" fill="#22c55e">As expected: 89%</text>
+    </g>
+    
+    <!-- Consensus -->
+    <rect x="350" y="90" width="130" height="80" fill="#670945" rx="10" opacity="0.2"/>
+    <text x="415" y="110" font-family="Arial, sans-serif" font-size="11" fill="#670945" text-anchor="middle" font-weight="bold">MoE Consensus</text>
+    <text x="415" y="130" font-family="Arial, sans-serif" font-size="10" fill="#333" text-anchor="middle">22 parties total</text>
+    <text x="415" y="150" font-family="Arial, sans-serif" font-size="11" fill="#670945" text-anchor="middle" font-weight="bold">96.3% combined</text>
+    
+    <!-- Human validation -->
+    <rect x="15" y="180" width="465" height="80" fill="#ffffff" stroke="#ff8c00" stroke-width="1" rx="5"/>
+    <text x="247" y="200" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ff8c00" text-anchor="middle">Human Validation</text>
+    <text x="25" y="220" font-family="Arial, sans-serif" font-size="10" fill="#333">Legal Expert reviewing...</text>
+    <text x="25" y="238" font-family="Arial, sans-serif" font-size="10" fill="#22c55e">Result: 21 correct, 1 typo fixed</text>
+    <text x="25" y="256" font-family="Arial, sans-serif" font-size="10" fill="#666">Time: 12 min (within SLA)</text>
+    <rect x="350" y="215" width="120" height="35" fill="#22c55e" rx="17" opacity="0.3"/>
+    <text x="410" y="237" font-family="Arial, sans-serif" font-size="11" fill="#22c55e" text-anchor="middle" font-weight="bold">99.5% final</text>
+    
+    <!-- Step 6: Quality Monitoring (Expanded) -->
+    <rect x="520" y="0" width="900" height="280" fill="#fff0f0" stroke="#ff4444" stroke-width="3" rx="10" filter="url(#shadow)"/>
+    <circle cx="545" cy="25" r="18" fill="#ff4444"/>
+    <text x="545" y="31" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+    <text x="970" y="30" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#ff4444" text-anchor="middle">Quality Aggregator: Contract Monitoring</text>
+    
+    <!-- Quality Agents Grid -->
+    <g transform="translate(535, 50)">
+      <!-- Text Quality -->
+      <rect x="0" y="0" width="200" height="100" fill="#ffffff" stroke="#ff4444" stroke-width="1" rx="5"/>
+      <text x="100" y="15" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ff4444" text-anchor="middle">Text_Quality_Expert</text>
+      <rect x="10" y="25" width="180" height="30" fill="#f0f0f0" rx="3"/>
+      <text x="15" y="40" font-family="Arial, sans-serif" font-size="9" fill="#666">Checking vs Legal_OCR contract</text>
+      <text x="15" y="52" font-family="Arial, sans-serif" font-size="9" fill="#22c55e" font-weight="bold">Result: 98.2% ✓ Exceeds 96%</text>
+      <text x="10" y="70" font-family="Arial, sans-serif" font-size="9" fill="#666">• OCR: 98.2% ✓</text>
+      <text x="10" y="83" font-family="Arial, sans-serif" font-size="9" fill="#666">• Format: 97.8% ✓</text>
+      
+      <!-- Legal Quality -->
+      <rect x="210" y="0" width="200" height="100" fill="#ffffff" stroke="#ff4444" stroke-width="1" rx="5"/>
+      <text x="310" y="15" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ff4444" text-anchor="middle">Legal_Quality_Expert</text>
+      <rect x="220" y="25" width="180" height="30" fill="#f0f0f0" rx="3"/>
+      <text x="225" y="40" font-family="Arial, sans-serif" font-size="9" fill="#666">Checking guideline compliance</text>
+      <text x="225" y="52" font-family="Arial, sans-serif" font-size="9" fill="#22c55e" font-weight="bold">Money values: 99.8% ✓</text>
+      <text x="220" y="70" font-family="Arial, sans-serif" font-size="9" fill="#666">• Terms: 99.1% ✓</text>
+      <text x="220" y="83" font-family="Arial, sans-serif" font-size="9" fill="#ffc107">• Labels: 94.2% ⚠</text>
+      
+      <!-- Structure Quality -->
+      <rect x="420" y="0" width="200" height="100" fill="#ffffff" stroke="#ff4444" stroke-width="1" rx="5"/>
+      <text x="520" y="15" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ff4444" text-anchor="middle">Structure_Quality_Expert</text>
+      <rect x="430" y="25" width="180" height="30" fill="#f0f0f0" rx="3"/>
+      <text x="435" y="40" font-family="Arial, sans-serif" font-size="9" fill="#666">Checking vs Table contract</text>
+      <text x="435" y="52" font-family="Arial, sans-serif" font-size="9" fill="#ff4444" font-weight="bold">Result: 87.3% ✗ Below 94%</text>
+      <text x="430" y="70" font-family="Arial, sans-serif" font-size="9" fill="#666">• Simple: 94.1% ✓</text>
+      <text x="430" y="83" font-family="Arial, sans-serif" font-size="9" fill="#ff4444">• Nested: 73.2% ✗</text>
+      
+      <!-- Compliance -->
+      <rect x="630" y="0" width="240" height="100" fill="#ffffff" stroke="#ff4444" stroke-width="1" rx="5"/>
+      <text x="750" y="15" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ff4444" text-anchor="middle">Compliance_Quality_Expert</text>
+      <rect x="640" y="25" width="220" height="30" fill="#f0f0f0" rx="3"/>
+      <text x="645" y="40" font-family="Arial, sans-serif" font-size="9" fill="#666">Checking 156 client rules</text>
+      <text x="645" y="52" font-family="Arial, sans-serif" font-size="9" fill="#ffc107" font-weight="bold">Result: 152/156 ⚠ 4 violations</text>
+      <text x="640" y="70" font-family="Arial, sans-serif" font-size="9" fill="#666">• Missing buyer/seller on 4 entities</text>
+      <text x="640" y="83" font-family="Arial, sans-serif" font-size="9" fill="#666">• Otherwise compliant</text>
+    </g>
+    
+    <!-- Consensus and Alert -->
+    <rect x="535" y="160" width="600" height="40" fill="#670945" rx="20" opacity="0.2"/>
+    <text x="835" y="185" font-family="Arial, sans-serif" font-size="11" fill="#670945" text-anchor="middle" font-weight="bold">Weighted Quality: 96.8% (Passes) but Table_Expert contract violation detected</text>
+    
+    <!-- Contract Violation Alert -->
+    <rect x="535" y="210" width="280" height="50" fill="#ff4444" rx="10" opacity="0.3"/>
+    <text x="675" y="230" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ff4444" text-anchor="middle">CONTRACT VIOLATION ALERT</text>
+    <text x="545" y="248" font-family="Arial, sans-serif" font-size="10" fill="#333">Table_Expert: 87.3% vs 94% promised</text>
+    
+    <!-- Registry Update -->
+    <rect x="825" y="210" width="280" height="50" fill="#ff8c00" rx="10" opacity="0.3"/>
+    <text x="965" y="230" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ff8c00" text-anchor="middle">REGISTRY UPDATE</text>
+    <text x="835" y="248" font-family="Arial, sans-serif" font-size="10" fill="#333">Table_Expert → 87.3% performance</text>
+    
+    <!-- Dynamic Adjustments Box -->
+    <rect x="1440" y="0" width="550" height="280" fill="url(#dynamicGradient)" stroke="#22c55e" stroke-width="3" rx="10" filter="url(#shadow)"/>
+    <circle cx="1465" cy="25" r="18" fill="#22c55e"/>
+    <text x="1465" y="31" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">7</text>
+    <text x="1715" y="30" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#22c55e" text-anchor="middle">Dynamic Adjustments &amp; Spin-ups</text>
+    
+    <g transform="translate(1455, 50)">
+      <!-- Contract Failure Response -->
+      <rect x="0" y="0" width="250" height="100" fill="#ffffff" stroke="#ff4444" stroke-width="1" rx="5"/>
+      <text x="125" y="15" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ff4444" text-anchor="middle">Contract Failure Response</text>
+      <text x="10" y="35" font-family="Arial, sans-serif" font-size="9" fill="#666">Table_Expert failing (87% vs 94%)</text>
+      <text x="10" y="50" font-family="Arial, sans-serif" font-size="9" fill="#333" font-weight="bold">Actions triggered:</text>
+      <text x="10" y="65" font-family="Arial, sans-serif" font-size="9" fill="#22c55e">✓ Query: "nested table specialist"</text>
+      <text x="10" y="80" font-family="Arial, sans-serif" font-size="9" fill="#22c55e">✓ Found: Nested_Table_v2 (96%)</text>
+      <text x="10" y="95" font-family="Arial, sans-serif" font-size="9" fill="#22c55e">✓ Spinning up NOW</text>
+      
+      <!-- Client Change -->
+      <rect x="270" y="0" width="250" height="100" fill="#ffffff" stroke="#ffc107" stroke-width="1" rx="5"/>
+      <text x="395" y="15" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffc107" text-anchor="middle">Client Requirement Change</text>
+      <text x="280" y="35" font-family="Arial, sans-serif" font-size="9" fill="#666">New: "Need 99.5% on financials"</text>
+      <text x="280" y="50" font-family="Arial, sans-serif" font-size="9" fill="#333" font-weight="bold">System response:</text>
+      <text x="280" y="65" font-family="Arial, sans-serif" font-size="9" fill="#22c55e">✓ Re-query all registries</text>
+      <text x="280" y="80" font-family="Arial, sans-serif" font-size="9" fill="#22c55e">✓ Add Financial_Expert_v3</text>
+      <text x="280" y="95" font-family="Arial, sans-serif" font-size="9" fill="#22c55e">✓ Increase human validators</text>
+      
+      <!-- Human Fatigue -->
+      <rect x="0" y="110" width="250" height="90" fill="#ffffff" stroke="#ff8c00" stroke-width="1" rx="5"/>
+      <text x="125" y="125" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ff8c00" text-anchor="middle">Human Worker Adjustment</text>
+      <text x="10" y="145" font-family="Arial, sans-serif" font-size="9" fill="#666">Legal Expert: 97% → 92% (6hr)</text>
+      <text x="10" y="160" font-family="Arial, sans-serif" font-size="9" fill="#333" font-weight="bold">Hot swap initiated:</text>
+      <text x="10" y="175" font-family="Arial, sans-serif" font-size="9" fill="#22c55e">✓ Fresh expert assigned</text>
+      <text x="10" y="190" font-family="Arial, sans-serif" font-size="9" fill="#22c55e">✓ Fatigued worker → break</text>
+      
+      <!-- Live Spin-up Status -->
+      <rect x="270" y="110" width="250" height="90" fill="#22c55e" rx="10" opacity="0.3"/>
+      <text x="395" y="130" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#22c55e" text-anchor="middle">Active Spin-ups</text>
+      <text x="280" y="150" font-family="Arial, sans-serif" font-size="9" fill="#333">• Nested_Table_v2: Loading...</text>
+      <text x="280" y="165" font-family="Arial, sans-serif" font-size="9" fill="#333">• Financial_Expert_v3: Ready</text>
+      <text x="280" y="180" font-family="Arial, sans-serif" font-size="9" fill="#333">• 2 human validators: Notified</text>
+      <use href="#pulse" x="500" y="155"/>
+    </g>
+  </g>
+  
+  <!-- Row 3: Registry Population Details -->
+  <g transform="translate(50, 610)">
+    <rect x="0" y="0" width="2000" height="200" fill="#f9f9f9" stroke="#8b0a5e" stroke-width="3" rx="10" filter="url(#shadow)"/>
+    <text x="1000" y="25" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#8b0a5e" text-anchor="middle">Registry Population &amp; Capability Development Pipeline</text>
+    
+    <!-- Pipeline Flow -->
+    <g transform="translate(30, 45)">
+      <!-- Gap Identified -->
+      <rect x="0" y="0" width="300" height="130" fill="#ffffff" stroke="#ff4444" stroke-width="2" rx="5"/>
+      <text x="150" y="20" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ff4444" text-anchor="middle">Capability Gaps Identified</text>
+      <rect x="10" y="30" width="280" height="90" fill="#fff0f0" rx="5"/>
+      <text x="15" y="50" font-family="Arial, sans-serif" font-size="10" fill="#333">Today's gaps:</text>
+      <text x="15" y="68" font-family="Arial, sans-serif" font-size="10" fill="#ff4444">• Nested tables: No specialist</text>
+      <text x="15" y="84" font-family="Arial, sans-serif" font-size="10" fill="#ff4444">• Financial docs: Need 99.5%</text>
+      <text x="15" y="100" font-family="Arial, sans-serif" font-size="10" fill="#ff4444">• Medical forms: 3 failures</text>
+      <text x="15" y="116" font-family="Arial, sans-serif" font-size="10" fill="#ffc107">• Night shift: Coverage gap</text>
+      
+      <path d="M 300 65 L 370 65" stroke="#ff4444" stroke-width="2" fill="none" marker-end="url(#arrowRed)"/>
+      
+      <!-- Development -->
+      <rect x="380" y="0" width="300" height="130" fill="#ffffff" stroke="#2962ff" stroke-width="2" rx="5"/>
+      <text x="530" y="20" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2962ff" text-anchor="middle">AI Development Response</text>
+      <rect x="390" y="30" width="280" height="90" fill="#f0f5ff" rx="5"/>
+      <text x="395" y="50" font-family="Arial, sans-serif" font-size="10" fill="#333">In development:</text>
+      <text x="395" y="68" font-family="Arial, sans-serif" font-size="10" fill="#2962ff">• Nested_Table_v3 (ETA: 2d)</text>
+      <text x="395" y="84" font-family="Arial, sans-serif" font-size="10" fill="#2962ff">• Financial_Ultra (ETA: 1w)</text>
+      <text x="395" y="100" font-family="Arial, sans-serif" font-size="10" fill="#22c55e">• Medical_Form_v2 (Testing)</text>
+      <text x="395" y="116" font-family="Arial, sans-serif" font-size="10" fill="#666">• 9 more in pipeline</text>
+      
+      <path d="M 680 65 L 750 65" stroke="#2962ff" stroke-width="2" fill="none" marker-end="url(#arrowBlue)"/>
+      
+      <!-- Quality Testing -->
+      <rect x="760" y="0" width="300" height="130" fill="#ffffff" stroke="#ff4444" stroke-width="2" rx="5"/>
+      <text x="910" y="20" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ff4444" text-anchor="middle">Quality Certification</text>
+      <rect x="770" y="30" width="280" height="90" fill="#fff0f0" rx="5"/>
+      <text x="775" y="50" font-family="Arial, sans-serif" font-size="10" fill="#333">Testing now:</text>
+      <text x="775" y="68" font-family="Arial, sans-serif" font-size="10" fill="#22c55e">✓ Medical_Form_v2: 97.2%</text>
+      <text x="775" y="84" font-family="Arial, sans-serif" font-size="10" fill="#ffc107">⚡ Table_Nested_v2: 94.8%</text>
+      <text x="775" y="100" font-family="Arial, sans-serif" font-size="10" fill="#ff4444">✗ Legal_Fast: 89.1% (fail)</text>
+      <text x="775" y="116" font-family="Arial, sans-serif" font-size="10" fill="#666">Certification rate: 67%</text>
+      
+      <path d="M 1060 65 L 1130 65" stroke="#ff4444" stroke-width="2" fill="none" marker-end="url(#arrowRed)"/>
+      
+      <!-- Registry Update -->
+      <rect x="1140" y="0" width="300" height="130" fill="#ffffff" stroke="#22c55e" stroke-width="2" rx="5"/>
+      <text x="1290" y="20" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#22c55e" text-anchor="middle">Registry Updates</text>
+      <rect x="1150" y="30" width="280" height="90" fill="#f0fff0" rx="5"/>
+      <text x="1155" y="50" font-family="Arial, sans-serif" font-size="10" fill="#333">Today's updates:</text>
+      <text x="1155" y="68" font-family="Arial, sans-serif" font-size="10" fill="#22c55e">+ Medical_Form_v2 added</text>
+      <text x="1155" y="84" font-family="Arial, sans-serif" font-size="10" fill="#ffc107">↑ Legal_OCR → 98% rating</text>
+      <text x="1155" y="100" font-family="Arial, sans-serif" font-size="10" fill="#ff4444">↓ Table_Expert → 87.3%</text>
+      <text x="1155" y="116" font-family="Arial, sans-serif" font-size="10" fill="#666">- 5 deprecated agents</text>
+      
+      <path d="M 1440 65 L 1510 65" stroke="#22c55e" stroke-width="2" fill="none" marker-end="url(#arrowGreen)"/>
+      
+      <!-- Production -->
+      <rect x="1520" y="0" width="300" height="130" fill="#ffffff" stroke="#670945" stroke-width="2" rx="5"/>
+      <text x="1670" y="20" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#670945" text-anchor="middle">Production Deployment</text>
+      <rect x="1530" y="30" width="280" height="90" fill="#f5f0ff" rx="5"/>
+      <text x="1535" y="50" font-family="Arial, sans-serif" font-size="10" fill="#333">Live in production:</text>
+      <text x="1535" y="68" font-family="Arial, sans-serif" font-size="10" fill="#22c55e">• 183 AI agents active</text>
+      <text x="1535" y="84" font-family="Arial, sans-serif" font-size="10" fill="#666">• 87 in standby mode</text>
+      <text x="1535" y="100" font-family="Arial, sans-serif" font-size="10" fill="#666">• Avg response: 120ms</text>
+      <text x="1535" y="116" font-family="Arial, sans-serif" font-size="10" fill="#22c55e">• 99.7% availability</text>
+    </g>
+  </g>
+  
+  <!-- Row 4: Learning and Feedback -->
+  <g transform="translate(50, 840)">
+    <!-- Step 8: System Learning -->
+    <rect x="0" y="0" width="600" height="200" fill="#f0f5ff" stroke="#2962ff" stroke-width="3" rx="10" filter="url(#shadow)"/>
+    <circle cx="25" cy="25" r="18" fill="#2962ff"/>
+    <text x="25" y="31" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">8</text>
+    <text x="300" y="30" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#2962ff" text-anchor="middle">Pattern Learning &amp; Evolution</text>
+    
+    <g transform="translate(15, 50)">
+      <!-- Patterns -->
+      <rect x="0" y="0" width="270" height="130" fill="#ffffff" stroke="#2962ff" stroke-width="1" rx="5"/>
+      <text x="135" y="15" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#2962ff" text-anchor="middle">Patterns Discovered</text>
+      <text x="10" y="35" font-family="Arial, sans-serif" font-size="9" fill="#666">• 3-expert ensemble +4.1% quality</text>
+      <text x="10" y="50" font-family="Arial, sans-serif" font-size="9" fill="#666">• Nested tables need specialist</text>
+      <text x="10" y="65" font-family="Arial, sans-serif" font-size="9" fill="#666">• Night shift needs +20% coverage</text>
+      <text x="10" y="80" font-family="Arial, sans-serif" font-size="9" fill="#666">• Legal_OCR exceeds promises</text>
+      <text x="10" y="95" font-family="Arial, sans-serif" font-size="9" fill="#666">• Batch processing +23% speed</text>
+      <text x="10" y="115" font-family="Arial, sans-serif" font-size="9" fill="#22c55e" font-weight="bold">12 new rules created this week</text>
+      
+      <!-- Updates -->
+      <rect x="290" y="0" width="270" height="130" fill="#ffffff" stroke="#2962ff" stroke-width="1" rx="5"/>
+      <text x="425" y="15" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#2962ff" text-anchor="middle">System Updates</text>
+      <text x="300" y="35" font-family="Arial, sans-serif" font-size="9" fill="#666">Contract updates:</text>
+      <text x="310" y="50" font-family="Arial, sans-serif" font-size="9" fill="#666">• Legal_OCR: 96% → 98%</text>
+      <text x="310" y="65" font-family="Arial, sans-serif" font-size="9" fill="#666">• Added nested limitation</text>
+      <text x="300" y="85" font-family="Arial, sans-serif" font-size="9" fill="#666">Routing updates:</text>
+      <text x="310" y="100" font-family="Arial, sans-serif" font-size="9" fill="#666">• Default to 3-expert MoE</text>
+      <text x="310" y="115" font-family="Arial, sans-serif" font-size="9" fill="#666">• Night shift special rules</text>
+    </g>
+    
+    <!-- Performance Dashboard -->
+    <rect x="650" y="0" width="700" height="200" fill="#ffffff" stroke="#22c55e" stroke-width="3" rx="10" filter="url(#shadow)"/>
+    <text x="1000" y="30" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#22c55e" text-anchor="middle">Live Performance Dashboard</text>
+    
+    <g transform="translate(670, 50)">
+      <!-- Metrics -->
+      <rect x="0" y="0" width="320" height="130" fill="#f0fff0" rx="5"/>
+      <text x="160" y="20" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#22c55e" text-anchor="middle">Current Performance</text>
+      <text x="10" y="40" font-family="Arial, sans-serif" font-size="10" fill="#333">Overall Quality: 96.8% ✓</text>
+      <text x="170" y="40" font-family="Arial, sans-serif" font-size="10" fill="#666">(Target: 95%)</text>
+      <text x="10" y="58" font-family="Arial, sans-serif" font-size="10" fill="#333">Active workflows: 847</text>
+      <text x="170" y="58" font-family="Arial, sans-serif" font-size="10" fill="#666">(Capacity: 1,200)</text>
+      <text x="10" y="76" font-family="Arial, sans-serif" font-size="10" fill="#333">Cost per workflow: $142</text>
+      <text x="170" y="76" font-family="Arial, sans-serif" font-size="10" fill="#22c55e">(Saved: $58)</text>
+      <text x="10" y="94" font-family="Arial, sans-serif" font-size="10" fill="#333">SLA compliance: 99.2%</text>
+      <text x="10" y="112" font-family="Arial, sans-serif" font-size="10" fill="#333">Contract violations: 2 today</text>
+      
+      <!-- Improvements -->
+      <rect x="340" y="0" width="320" height="130" fill="#f0f5ff" rx="5"/>
+      <text x="500" y="20" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2962ff" text-anchor="middle">Improvements This Week</text>
+      <text x="350" y="40" font-family="Arial, sans-serif" font-size="10" fill="#333">Quality: 92.3% → 96.8% (+4.5%)</text>
+      <text x="350" y="58" font-family="Arial, sans-serif" font-size="10" fill="#333">Speed: 6.2hr → 4.5hr avg (-27%)</text>
+      <text x="350" y="76" font-family="Arial, sans-serif" font-size="10" fill="#333">Cost: -$72K saved</text>
+      <text x="350" y="94" font-family="Arial, sans-serif" font-size="10" fill="#333">New agents added: 8</text>
+      <text x="350" y="112" font-family="Arial, sans-serif" font-size="10" fill="#333">Patterns discovered: 17</text>
+    </g>
+    
+    <!-- Human Workforce Status -->
+    <rect x="1400" y="0" width="600" height="200" fill="#fff5f0" stroke="#ff8c00" stroke-width="3" rx="10" filter="url(#shadow)"/>
+    <text x="1700" y="30" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#ff8c00" text-anchor="middle">Human Workforce Management</text>
+    
+    <g transform="translate(1420, 50)">
+      <rect x="0" y="0" width="270" height="130" fill="#ffffff" stroke="#ff8c00" stroke-width="1" rx="5"/>
+      <text x="135" y="15" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ff8c00" text-anchor="middle">Current Status</text>
+      <text x="10" y="35" font-family="Arial, sans-serif" font-size="9" fill="#333">Active workers: 42/156</text>
+      <text x="10" y="50" font-family="Arial, sans-serif" font-size="9" fill="#333">Legal experts: 8 (2 on break)</text>
+      <text x="10" y="65" font-family="Arial, sans-serif" font-size="9" fill="#333">QA specialists: 4 (all busy)</text>
+      <text x="10" y="80" font-family="Arial, sans-serif" font-size="9" fill="#333">Junior annotators: 30</text>
+      <text x="10" y="95" font-family="Arial, sans-serif" font-size="9" fill="#ffc107">Fatigue alerts: 3 workers</text>
+      <text x="10" y="110" font-family="Arial, sans-serif" font-size="9" fill="#22c55e">Avg accuracy: 96.7%</text>
+      
+      <rect x="290" y="0" width="270" height="130" fill="#ffffff" stroke="#ff8c00" stroke-width="1" rx="5"/>
+      <text x="425" y="15" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ff8c00" text-anchor="middle">Workforce Optimization</text>
+      <text x="300" y="35" font-family="Arial, sans-serif" font-size="9" fill="#333">Shift adjustments:</text>
+      <text x="310" y="50" font-family="Arial, sans-serif" font-size="9" fill="#666">• Night: +5 workers added</text>
+      <text x="310" y="65" font-family="Arial, sans-serif" font-size="9" fill="#666">• Peak: Standby team ready</text>
+      <text x="300" y="85" font-family="Arial, sans-serif" font-size="9" fill="#333">Training:</text>
+      <text x="310" y="100" font-family="Arial, sans-serif" font-size="9" fill="#666">• 12 learning table handling</text>
+      <text x="310" y="115" font-family="Arial, sans-serif" font-size="9" fill="#666">• 5 getting legal certification</text>
+    </g>
+  </g>
+  
+  <!-- Feedback Loops -->
+  <g>
+    <!-- Quality to Router -->
+    <path d="M 970 580 Q 970 650 600 650 Q 600 580 600 580" 
+          stroke="#ff4444" stroke-width="4" fill="none" stroke-dasharray="8,4" marker-end="url(#arrowRed)"/>
+    <text x="785" y="640" font-family="Arial, sans-serif" font-size="11" fill="#ff4444" text-anchor="middle" font-weight="bold">Contract violations</text>
+    
+    <!-- Pattern to Router -->
+    <path d="M 300 840 Q 300 700 1090 700 Q 1090 270 1090 270" 
+          stroke="#2962ff" stroke-width="4" fill="none" stroke-dasharray="8,4" marker-end="url(#arrowBlue)"/>
+    <text x="700" y="690" font-family="Arial, sans-serif" font-size="11" fill="#2962ff" text-anchor="middle" font-weight="bold">Pattern updates</text>
+    
+    <!-- Registry Population -->
+    <path d="M 1050 810 Q 1050 760 1050 810" 
+          stroke="#8b0a5e" stroke-width="4" fill="none" stroke-dasharray="8,4" marker-end="url(#arrowPurple)"/>
+    <text x="950" y="785" font-family="Arial, sans-serif" font-size="11" fill="#8b0a5e">Registry evolution</text>
+    
+    <!-- Dynamic to Quality -->
+    <path d="M 1715 580 Q 1715 630 1170 630 Q 1170 580 1170 580" 
+          stroke="#22c55e" stroke-width="4" fill="none" stroke-dasharray="8,4" marker-end="url(#arrowGreen)"/>
+    <text x="1442" y="620" font-family="Arial, sans-serif" font-size="11" fill="#22c55e" text-anchor="middle" font-weight="bold">Adjusted resources</text>
+  </g>
+  
+  <!-- Footer Summary -->
+  <rect x="50" y="1070" width="2000" height="80" fill="#670945" rx="40" opacity="0.1"/>
+  <text x="1050" y="1100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#670945" text-anchor="middle">Dynamic MoE System</text>
+  <text x="1050" y="1125" font-family="Arial, sans-serif" font-size="12" fill="#333" text-anchor="middle">Contracts enable promises • Registries enable discovery • Quality agents enforce SLAs • Violations trigger adjustments • System continuously evolves</text>
+</svg>

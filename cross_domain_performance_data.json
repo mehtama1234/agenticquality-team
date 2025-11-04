@@ -1,0 +1,915 @@
+{
+  "metadata": {
+    "generated_at": "2025-10-03T23:47:23.226557",
+    "total_domains": 11,
+    "data_source": "Isaac Emerald FineTuning Project",
+    "analysis_version": "1.0"
+  },
+  "overview": {
+    "total_tasks_analyzed": 518,
+    "average_success_rate": 68.0,
+    "best_performing_domain": "Sports & Health",
+    "most_challenging_domain": "Astrology & Lifestyle"
+  },
+  "domain_performance": {
+    "Sports & Health": {
+      "domain_name": "Sports & Health",
+      "total_tasks": 1,
+      "success_rate": 100.0,
+      "parallel_execution_rate": 100.0,
+      "error_rate": 0.0,
+      "average_complexity": 4.42,
+      "unique_tools": 2,
+      "tool_list": [
+        "exercisedb_exercises_by_body_part",
+        "exercisedb_exercises_by_equipment"
+      ],
+      "error_patterns": {},
+      "performance_grade": "A+",
+      "effectiveness_score": 88.83
+    },
+    "News & Media": {
+      "domain_name": "News & Media",
+      "total_tasks": 25,
+      "success_rate": 92.0,
+      "parallel_execution_rate": 84.0,
+      "error_rate": 8.0,
+      "average_complexity": 4.61,
+      "unique_tools": 23,
+      "tool_list": [
+        "online_movie_database_title_v2_get_popular_movies_by_genre",
+        "online_movie_database_title_get_filming_locations",
+        "online_movie_database_get_all_news_from_actor",
+        "online_movie_database_title_get_awards_summary",
+        "news_api_v2_search",
+        "online_movie_database_actors_list_born_today",
+        "online_movie_database_title_get_videos",
+        "online_movie_database_actors_list_most_popular_celebs",
+        "online_movie_database_actor_known_for",
+        "online_movie_database_actors_get_all_filmography",
+        "real_time_news_data_search",
+        "online_movie_database_actors_get_awards_summary",
+        "news_api_v2_top_headlines",
+        "online_movie_database_title_get_base",
+        "online_movie_database_auto_complete",
+        "online_movie_database_actors_get_bio",
+        "yahoo_finance_news",
+        "online_movie_database_title_get_synopses",
+        "online_movie_database_title_get_all_images",
+        "online_movie_database_title_get_top_crew",
+        "online_movie_database_title_find",
+        "crypto_news",
+        "online_movie_database_actor_awards_summary"
+      ],
+      "error_patterns": {
+        "parameter_extraction": {
+          "count": 2,
+          "percentage": 40.0
+        },
+        "missing_params": {
+          "count": 2,
+          "percentage": 40.0
+        },
+        "extra_params": {
+          "count": 1,
+          "percentage": 20.0
+        }
+      },
+      "performance_grade": "A",
+      "effectiveness_score": 80.42
+    },
+    "Weather & Environment": {
+      "domain_name": "Weather & Environment",
+      "total_tasks": 15,
+      "success_rate": 86.67,
+      "parallel_execution_rate": 80.0,
+      "error_rate": 13.33,
+      "average_complexity": 4.58,
+      "unique_tools": 8,
+      "tool_list": [
+        "foreca_weather_location_search",
+        "foreca_weather_hourly",
+        "weatherapi_com_astronomy_api",
+        "weatherapi_com_time_zone_api",
+        "weatherapi_com_history_weather",
+        "realtime_weather",
+        "weather_api",
+        "hourly_forecast"
+      ],
+      "error_patterns": {
+        "parameter_extraction": {
+          "count": 2,
+          "percentage": 40.0
+        },
+        "extra_params": {
+          "count": 2,
+          "percentage": 40.0
+        },
+        "missing_params": {
+          "count": 1,
+          "percentage": 20.0
+        }
+      },
+      "performance_grade": "B+",
+      "effectiveness_score": 76.5
+    },
+    "Science & Math": {
+      "domain_name": "Science & Math",
+      "total_tasks": 11,
+      "success_rate": 90.91,
+      "parallel_execution_rate": 72.73,
+      "error_rate": 9.09,
+      "average_complexity": 3.9,
+      "unique_tools": 9,
+      "tool_list": [
+        "numbers_get_math_fact",
+        "everyearthquake",
+        "everyearthquake_significant_earthquakes_past_30_days",
+        "uncovered_treasure_topic_topic",
+        "everyearthquake_latest_earthquake_near_me",
+        "uncovered_treasure_verse_verse",
+        "uncovered_treasure_search_searchterm",
+        "numbers_trivia",
+        "numbers_year_fact"
+      ],
+      "error_patterns": {
+        "parameter_extraction": {
+          "count": 1,
+          "percentage": 100.0
+        }
+      },
+      "performance_grade": "A",
+      "effectiveness_score": 75.08
+    },
+    "Entertainment & Music": {
+      "domain_name": "Entertainment & Music",
+      "total_tasks": 44,
+      "success_rate": 77.27,
+      "parallel_execution_rate": 77.27,
+      "error_rate": 22.73,
+      "average_complexity": 4.84,
+      "unique_tools": 11,
+      "tool_list": [
+        "youtube_media_downloader_list_related_videos_and_playlists",
+        "ytstream_download_youtube_videos",
+        "soundcloud_search",
+        "youtube_v2",
+        "youtube_v2_search",
+        "youtube_v2_video_recommendation",
+        "youtube_v3_alternative_comments",
+        "youtube_data_video_details",
+        "youtube_search_results",
+        "youtube_media_downloader_get_video_details",
+        "spotify_scraper_get_track_metadata"
+      ],
+      "error_patterns": {
+        "parameter_extraction": {
+          "count": 8,
+          "percentage": 36.36363636363637
+        },
+        "missing_params": {
+          "count": 7,
+          "percentage": 31.818181818181817
+        },
+        "extra_params": {
+          "count": 7,
+          "percentage": 31.818181818181817
+        }
+      },
+      "performance_grade": "C+",
+      "effectiveness_score": 71.51
+    },
+    "Language & Communication": {
+      "domain_name": "Language & Communication",
+      "total_tasks": 26,
+      "success_rate": 76.92,
+      "parallel_execution_rate": 76.92,
+      "error_rate": 23.08,
+      "average_complexity": 4.73,
+      "unique_tools": 13,
+      "tool_list": [
+        "word_associations",
+        "google_translate_translate",
+        "ai_writer_translation",
+        "aws_sentiment",
+        "text_sentiment_analysis",
+        "foxbids_ai_writer",
+        "grammarbot",
+        "twinword_text_analysis_bundle_word_associations_get",
+        "stock_ticker_security_and_company_search_database_company_sentiment",
+        "ai_writer_text",
+        "dictionary_by_api_ninjas",
+        "google_translate_detect",
+        "ai_writer_keywords"
+      ],
+      "error_patterns": {
+        "parameter_extraction": {
+          "count": 6,
+          "percentage": 50.0
+        },
+        "missing_params": {
+          "count": 4,
+          "percentage": 33.33333333333333
+        },
+        "extra_params": {
+          "count": 2,
+          "percentage": 16.666666666666664
+        }
+      },
+      "performance_grade": "C+",
+      "effectiveness_score": 70.99
+    },
+    "Other": {
+      "domain_name": "Other",
+      "total_tasks": 318,
+      "success_rate": 76.1,
+      "parallel_execution_rate": 72.64,
+      "error_rate": 23.9,
+      "average_complexity": 4.35,
+      "unique_tools": 121,
+      "tool_list": [
+        "bad_word_filter",
+        "linguatoolbox_getenglishmeaning",
+        "emotion_analysis_analyze_get",
+        "lingua_robot",
+        "scrapey_link_scraper",
+        "sofascores_team_week_rounds",
+        "easy_email_validation",
+        "twinword_text_analysis_bundle_text_similarity_get",
+        "watch_database_get_all_models_by_brand_and_family",
+        "the_cocktail_db_search_cocktail_by_name",
+        "myanimelist_search_for_an_anime",
+        "text_to_speech",
+        "theaudiodb_return_discography_for_an_artist_with_album",
+        "fraudsentinel",
+        "website_contacts_scraper",
+        "exerra_phishing_check_get_stats",
+        "cricket_live_data_fixtures_by_date",
+        "mobile_phone_specs_database_get_specifications_by_brand_name_and_model_name",
+        "distance_calculator",
+        "al_quran_get_range_of_verses",
+        "the_cocktail_db_search_ingredient_by_name",
+        "mega_fitness_calculator_get_body_mass_index_bmi",
+        "mdblist_search_by_title",
+        "tasty_recipes_auto_complete",
+        "livescore_matches_v2_list_live",
+        "coinranking_get_coins",
+        "theaudiodb_current_trending_music",
+        "tldr_text_analysis_summarize",
+        "text_summarizer_detect_language",
+        "hearthstone_cards_by_faction",
+        "textanalysis_textblob_noun_phrase_extraction",
+        "medium_get_article_info",
+        "api_basketball_search_leagues",
+        "world_geo_data_country_details",
+        "recipe_food_nutrition_search_recipes",
+        "twelve_data_midprice",
+        "al_quran_search_for_a_word_in_quran",
+        "streamlinewatch_streaming_guide_shows_id",
+        "linguatoolbox_getrhymes",
+        "recipe_food_nutrition_guess_nutrition_by_dish_name",
+        "jobsearch_list_jobs",
+        "text_analysis_language_detection",
+        "instagram_bulk_profile_scrapper",
+        "countries_iso3",
+        "geodb_countries",
+        "lexicala_searchentries",
+        "myanimelist_search_for_a_manga",
+        "genius_song_lyrics_multi_search",
+        "places_geographic_coordinates_by_placename",
+        "working_days_analyse",
+        "purgomalum_check_if_text_contains_profanity",
+        "language_detection_detect",
+        "article_extractor_and_summarizer_summarize",
+        "domain_checker",
+        "textgears",
+        "api_basketball_stages",
+        "dns_lookup_by_api_ninjas",
+        "al_quran_get_entire_surah_chapter",
+        "cricket_live_data_results_by_date",
+        "textanalysis_pattern_word_superlative",
+        "currency_converter",
+        "email_validation",
+        "tripadvisor_search_restaurant_location",
+        "car_code",
+        "recipe_by_api_ninjas",
+        "tasty_list_similar_recipes_by_specific_recipe_id",
+        "exerra_phishing_check_check_a_url",
+        "hearthstone_cards_by_type",
+        "api_basketball_search_teams",
+        "the_cocktail_db_search_by_ingredient",
+        "watch_database_get_all_family_by_brand_name",
+        "ai_content_detector",
+        "learn_to_read_and_write_japanese_kanji_lookup_english_meaning",
+        "ai_product_description_generator_generate_product_description",
+        "travel_info_api_find_an_embassy_in_abroad",
+        "countries_get_language",
+        "linguatools_english_collocations_collocations",
+        "cricket_live_data_match_scorecard",
+        "geodb_cities_places",
+        "islam_ai_api_get_an_answer_to_your_question",
+        "dad_jokes_jokebytype",
+        "global_email_v4",
+        "summary_forecast",
+        "chat_gpt_ai_bot_ai_bot",
+        "coinranking_get_global_stats",
+        "twinword_text_analysis_bundle_analyze_get",
+        "twelve_data_currency_conversion",
+        "rapid_translate_multi_traduction_rapid_translate_long_text",
+        "dad_jokes_search",
+        "instagram_bulk_profile_scrapper_get_story_by_username",
+        "travel_info_api_get_brief_information_about_a_country",
+        "twelve_data_stocks_list",
+        "jobsearch_job_details",
+        "translator",
+        "motorcycle_specs_database_production_years_by_model_id",
+        "travel_info_api_get_country_activities",
+        "uspto_trademark_v1_trademarksearch",
+        "netflix_v2_title_details",
+        "sofascores",
+        "currency_exchange",
+        "theaudiodb_return_the_top_10_most_loved_tracks_for_an_artist_name",
+        "car_api_vin_decoder",
+        "chuck_norris_search",
+        "forward_reverse_geocoding",
+        "beers_list_get_beers_by_single_country",
+        "email_validator_validate",
+        "twelve_data_real_time_price",
+        "livescore_matches_v2_list_by_date",
+        "purgomalum_remove_profanity",
+        "gender_from_name",
+        "learn_to_read_and_write_japanese_kanji_kanji_grade_level",
+        "uspto_trademark_v1_ownersearch",
+        "large_text_to_speech_create_tts_job",
+        "emailbounceapi",
+        "api_basketball_standings",
+        "img_to_text",
+        "email_scraper",
+        "summarize_texts",
+        "gpt_summarization",
+        "twelve_data_exchanges",
+        "text_extract"
+      ],
+      "error_patterns": {
+        "parameter_extraction": {
+          "count": 56,
+          "percentage": 37.83783783783784
+        },
+        "missing_params": {
+          "count": 43,
+          "percentage": 29.054054054054053
+        },
+        "extra_params": {
+          "count": 41,
+          "percentage": 27.7027027027027
+        },
+        "hallucination": {
+          "count": 4,
+          "percentage": 2.7027027027027026
+        },
+        "irrelevant_calls": {
+          "count": 4,
+          "percentage": 2.7027027027027026
+        }
+      },
+      "performance_grade": "C+",
+      "effectiveness_score": 68.54
+    },
+    "Business & Finance": {
+      "domain_name": "Business & Finance",
+      "total_tasks": 58,
+      "success_rate": 72.41,
+      "parallel_execution_rate": 72.41,
+      "error_rate": 27.59,
+      "average_complexity": 5.05,
+      "unique_tools": 5,
+      "tool_list": [
+        "yahoo_finance_earnings",
+        "jsearch_job_details",
+        "jsearch_estimated_salary",
+        "jsearch",
+        "yahoo_finance_finance_analytics"
+      ],
+      "error_patterns": {
+        "parameter_extraction": {
+          "count": 15,
+          "percentage": 44.11764705882353
+        },
+        "missing_params": {
+          "count": 12,
+          "percentage": 35.294117647058826
+        },
+        "extra_params": {
+          "count": 7,
+          "percentage": 20.588235294117645
+        }
+      },
+      "performance_grade": "C",
+      "effectiveness_score": 68.03
+    },
+    "Search & Utilities": {
+      "domain_name": "Search & Utilities",
+      "total_tasks": 5,
+      "success_rate": 40.0,
+      "parallel_execution_rate": 40.0,
+      "error_rate": 60.0,
+      "average_complexity": 4.96,
+      "unique_tools": 6,
+      "tool_list": [
+        "google_web_search",
+        "google_search_v3_image_search",
+        "utility_api_url_shorter",
+        "utility_api_measure_distance_by_address",
+        "google_search_v3",
+        "google_search_v2"
+      ],
+      "error_patterns": {
+        "parameter_extraction": {
+          "count": 1,
+          "percentage": 25.0
+        },
+        "missing_params": {
+          "count": 1,
+          "percentage": 25.0
+        },
+        "hallucination": {
+          "count": 1,
+          "percentage": 25.0
+        },
+        "extra_params": {
+          "count": 1,
+          "percentage": 25.0
+        }
+      },
+      "performance_grade": "D",
+      "effectiveness_score": 41.92
+    },
+    "Travel & Transportation": {
+      "domain_name": "Travel & Transportation",
+      "total_tasks": 14,
+      "success_rate": 35.71,
+      "parallel_execution_rate": 35.71,
+      "error_rate": 64.29,
+      "average_complexity": 4.12,
+      "unique_tools": 12,
+      "tool_list": [
+        "booking_list_policies",
+        "airport_metadata_by_icao_code",
+        "booking_rooms",
+        "timetable_lookup_airports_carriers_operating_out_of_an_airport",
+        "airport_metadata_by_iata_code",
+        "tripadvisor_search_airport",
+        "airport_information",
+        "timetable_lookup_airports_direct_routes_for_an_airport_by_airline",
+        "hotels_com_provider_reviews_summary",
+        "booking_featured_reviews",
+        "booking_reviews",
+        "hotels_com_provider_regions_search"
+      ],
+      "error_patterns": {
+        "parameter_extraction": {
+          "count": 8,
+          "percentage": 38.095238095238095
+        },
+        "extra_params": {
+          "count": 7,
+          "percentage": 33.33333333333333
+        },
+        "missing_params": {
+          "count": 5,
+          "percentage": 23.809523809523807
+        },
+        "hallucination": {
+          "count": 1,
+          "percentage": 4.761904761904762
+        }
+      },
+      "performance_grade": "D",
+      "effectiveness_score": 36.82
+    },
+    "Astrology & Lifestyle": {
+      "domain_name": "Astrology & Lifestyle",
+      "total_tasks": 1,
+      "success_rate": 0.0,
+      "parallel_execution_rate": 0.0,
+      "error_rate": 100.0,
+      "average_complexity": 4.05,
+      "unique_tools": 4,
+      "tool_list": [
+        "horoscope_astrology_numerology",
+        "horoscope_astrology_sign",
+        "horoscope_astrology_compatibility",
+        "horoscope_astrology_get_a_tarot_card"
+      ],
+      "error_patterns": {
+        "parameter_extraction": {
+          "count": 1,
+          "percentage": 50.0
+        },
+        "missing_params": {
+          "count": 1,
+          "percentage": 50.0
+        }
+      },
+      "performance_grade": "D",
+      "effectiveness_score": 8.1
+    }
+  },
+  "cross_domain_comparison": {
+    "success_rates": {
+      "Business & Finance": 72.41,
+      "Weather & Environment": 86.67,
+      "Language & Communication": 76.92,
+      "Other": 76.1,
+      "News & Media": 92.0,
+      "Travel & Transportation": 35.71,
+      "Entertainment & Music": 77.27,
+      "Search & Utilities": 40.0,
+      "Science & Math": 90.91,
+      "Sports & Health": 100.0,
+      "Astrology & Lifestyle": 0.0
+    },
+    "parallel_execution_rates": {
+      "Business & Finance": 72.41,
+      "Weather & Environment": 80.0,
+      "Language & Communication": 76.92,
+      "Other": 72.64,
+      "News & Media": 84.0,
+      "Travel & Transportation": 35.71,
+      "Entertainment & Music": 77.27,
+      "Search & Utilities": 40.0,
+      "Science & Math": 72.73,
+      "Sports & Health": 100.0,
+      "Astrology & Lifestyle": 0.0
+    },
+    "error_rates": {
+      "Business & Finance": 27.59,
+      "Weather & Environment": 13.33,
+      "Language & Communication": 23.08,
+      "Other": 23.9,
+      "News & Media": 8.0,
+      "Travel & Transportation": 64.29,
+      "Entertainment & Music": 22.73,
+      "Search & Utilities": 60.0,
+      "Science & Math": 9.09,
+      "Sports & Health": 0.0,
+      "Astrology & Lifestyle": 100.0
+    },
+    "effectiveness_scores": {
+      "Business & Finance": 68.03,
+      "Weather & Environment": 76.5,
+      "Language & Communication": 70.99,
+      "Other": 68.54,
+      "News & Media": 80.42,
+      "Travel & Transportation": 36.82,
+      "Entertainment & Music": 71.51,
+      "Search & Utilities": 41.92,
+      "Science & Math": 75.08,
+      "Sports & Health": 88.83,
+      "Astrology & Lifestyle": 8.1
+    },
+    "complexity_scores": {
+      "Business & Finance": 5.05,
+      "Weather & Environment": 4.58,
+      "Language & Communication": 4.73,
+      "Other": 4.35,
+      "News & Media": 4.61,
+      "Travel & Transportation": 4.12,
+      "Entertainment & Music": 4.84,
+      "Search & Utilities": 4.96,
+      "Science & Math": 3.9,
+      "Sports & Health": 4.42,
+      "Astrology & Lifestyle": 4.05
+    }
+  },
+  "error_analysis": {
+    "by_domain": {
+      "Business & Finance": {
+        "parameter_extraction": {
+          "count": 15,
+          "percentage": 44.11764705882353
+        },
+        "missing_params": {
+          "count": 12,
+          "percentage": 35.294117647058826
+        },
+        "extra_params": {
+          "count": 7,
+          "percentage": 20.588235294117645
+        }
+      },
+      "Weather & Environment": {
+        "parameter_extraction": {
+          "count": 2,
+          "percentage": 40.0
+        },
+        "extra_params": {
+          "count": 2,
+          "percentage": 40.0
+        },
+        "missing_params": {
+          "count": 1,
+          "percentage": 20.0
+        }
+      },
+      "Language & Communication": {
+        "parameter_extraction": {
+          "count": 6,
+          "percentage": 50.0
+        },
+        "missing_params": {
+          "count": 4,
+          "percentage": 33.33333333333333
+        },
+        "extra_params": {
+          "count": 2,
+          "percentage": 16.666666666666664
+        }
+      },
+      "Other": {
+        "parameter_extraction": {
+          "count": 56,
+          "percentage": 37.83783783783784
+        },
+        "missing_params": {
+          "count": 43,
+          "percentage": 29.054054054054053
+        },
+        "extra_params": {
+          "count": 41,
+          "percentage": 27.7027027027027
+        },
+        "hallucination": {
+          "count": 4,
+          "percentage": 2.7027027027027026
+        },
+        "irrelevant_calls": {
+          "count": 4,
+          "percentage": 2.7027027027027026
+        }
+      },
+      "News & Media": {
+        "parameter_extraction": {
+          "count": 2,
+          "percentage": 40.0
+        },
+        "missing_params": {
+          "count": 2,
+          "percentage": 40.0
+        },
+        "extra_params": {
+          "count": 1,
+          "percentage": 20.0
+        }
+      },
+      "Travel & Transportation": {
+        "parameter_extraction": {
+          "count": 8,
+          "percentage": 38.095238095238095
+        },
+        "extra_params": {
+          "count": 7,
+          "percentage": 33.33333333333333
+        },
+        "missing_params": {
+          "count": 5,
+          "percentage": 23.809523809523807
+        },
+        "hallucination": {
+          "count": 1,
+          "percentage": 4.761904761904762
+        }
+      },
+      "Entertainment & Music": {
+        "parameter_extraction": {
+          "count": 8,
+          "percentage": 36.36363636363637
+        },
+        "missing_params": {
+          "count": 7,
+          "percentage": 31.818181818181817
+        },
+        "extra_params": {
+          "count": 7,
+          "percentage": 31.818181818181817
+        }
+      },
+      "Search & Utilities": {
+        "parameter_extraction": {
+          "count": 1,
+          "percentage": 25.0
+        },
+        "missing_params": {
+          "count": 1,
+          "percentage": 25.0
+        },
+        "hallucination": {
+          "count": 1,
+          "percentage": 25.0
+        },
+        "extra_params": {
+          "count": 1,
+          "percentage": 25.0
+        }
+      },
+      "Science & Math": {
+        "parameter_extraction": {
+          "count": 1,
+          "percentage": 100.0
+        }
+      },
+      "Astrology & Lifestyle": {
+        "parameter_extraction": {
+          "count": 1,
+          "percentage": 50.0
+        },
+        "missing_params": {
+          "count": 1,
+          "percentage": 50.0
+        }
+      }
+    },
+    "global_patterns": {
+      "parameter_extraction": {
+        "count": 100,
+        "percentage": 39.37
+      },
+      "missing_params": {
+        "count": 76,
+        "percentage": 29.92
+      },
+      "extra_params": {
+        "count": 68,
+        "percentage": 26.77
+      },
+      "hallucination": {
+        "count": 6,
+        "percentage": 2.36
+      },
+      "irrelevant_calls": {
+        "count": 4,
+        "percentage": 1.57
+      }
+    }
+  },
+  "tool_effectiveness": {
+    "by_domain": {
+      "Business & Finance": {
+        "unique_tools": 5,
+        "tools_per_task": 0.09,
+        "top_tools": [
+          "yahoo_finance_earnings",
+          "jsearch_job_details",
+          "jsearch_estimated_salary",
+          "jsearch",
+          "yahoo_finance_finance_analytics"
+        ]
+      },
+      "Weather & Environment": {
+        "unique_tools": 8,
+        "tools_per_task": 0.53,
+        "top_tools": [
+          "foreca_weather_location_search",
+          "foreca_weather_hourly",
+          "weatherapi_com_astronomy_api",
+          "weatherapi_com_time_zone_api",
+          "weatherapi_com_history_weather"
+        ]
+      },
+      "Language & Communication": {
+        "unique_tools": 13,
+        "tools_per_task": 0.5,
+        "top_tools": [
+          "word_associations",
+          "google_translate_translate",
+          "ai_writer_translation",
+          "aws_sentiment",
+          "text_sentiment_analysis"
+        ]
+      },
+      "Other": {
+        "unique_tools": 121,
+        "tools_per_task": 0.38,
+        "top_tools": [
+          "bad_word_filter",
+          "linguatoolbox_getenglishmeaning",
+          "emotion_analysis_analyze_get",
+          "lingua_robot",
+          "scrapey_link_scraper"
+        ]
+      },
+      "News & Media": {
+        "unique_tools": 23,
+        "tools_per_task": 0.92,
+        "top_tools": [
+          "online_movie_database_title_v2_get_popular_movies_by_genre",
+          "online_movie_database_title_get_filming_locations",
+          "online_movie_database_get_all_news_from_actor",
+          "online_movie_database_title_get_awards_summary",
+          "news_api_v2_search"
+        ]
+      },
+      "Travel & Transportation": {
+        "unique_tools": 12,
+        "tools_per_task": 0.86,
+        "top_tools": [
+          "booking_list_policies",
+          "airport_metadata_by_icao_code",
+          "booking_rooms",
+          "timetable_lookup_airports_carriers_operating_out_of_an_airport",
+          "airport_metadata_by_iata_code"
+        ]
+      },
+      "Entertainment & Music": {
+        "unique_tools": 11,
+        "tools_per_task": 0.25,
+        "top_tools": [
+          "youtube_media_downloader_list_related_videos_and_playlists",
+          "ytstream_download_youtube_videos",
+          "soundcloud_search",
+          "youtube_v2",
+          "youtube_v2_search"
+        ]
+      },
+      "Search & Utilities": {
+        "unique_tools": 6,
+        "tools_per_task": 1.2,
+        "top_tools": [
+          "google_web_search",
+          "google_search_v3_image_search",
+          "utility_api_url_shorter",
+          "utility_api_measure_distance_by_address",
+          "google_search_v3"
+        ]
+      },
+      "Science & Math": {
+        "unique_tools": 9,
+        "tools_per_task": 0.82,
+        "top_tools": [
+          "numbers_get_math_fact",
+          "everyearthquake",
+          "everyearthquake_significant_earthquakes_past_30_days",
+          "uncovered_treasure_topic_topic",
+          "everyearthquake_latest_earthquake_near_me"
+        ]
+      },
+      "Sports & Health": {
+        "unique_tools": 2,
+        "tools_per_task": 2.0,
+        "top_tools": [
+          "exercisedb_exercises_by_body_part",
+          "exercisedb_exercises_by_equipment"
+        ]
+      },
+      "Astrology & Lifestyle": {
+        "unique_tools": 4,
+        "tools_per_task": 4.0,
+        "top_tools": [
+          "horoscope_astrology_numerology",
+          "horoscope_astrology_sign",
+          "horoscope_astrology_compatibility",
+          "horoscope_astrology_get_a_tarot_card"
+        ]
+      }
+    }
+  },
+  "recommendations": [
+    {
+      "type": "improvement",
+      "priority": "high",
+      "title": "Address High Error Rates",
+      "description": "Focus on improving parameter handling in: Business & Finance, Language & Communication, Other, Travel & Transportation, Entertainment & Music, Search & Utilities, Astrology & Lifestyle",
+      "domains": [
+        "Business & Finance",
+        "Language & Communication",
+        "Other",
+        "Travel & Transportation",
+        "Entertainment & Music",
+        "Search & Utilities",
+        "Astrology & Lifestyle"
+      ]
+    },
+    {
+      "type": "optimization",
+      "priority": "medium",
+      "title": "Optimize Parallel Execution",
+      "description": "Improve parallel tool calling in: Travel & Transportation, Search & Utilities, Astrology & Lifestyle",
+      "domains": [
+        "Travel & Transportation",
+        "Search & Utilities",
+        "Astrology & Lifestyle"
+      ]
+    },
+    {
+      "type": "best_practice",
+      "priority": "info",
+      "title": "Learn from Top Performers",
+      "description": "Study successful patterns from: Sports & Health, News & Media, Weather & Environment",
+      "domains": [
+        "Sports & Health",
+        "News & Media",
+        "Weather & Environment"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,932 @@
+{
+  "project_info": {
+    "name": "Isaac Emerald Fine-Tuning Delivery",
+    "total_weeks": 15,
+    "missing_weeks": [
+      8
+    ],
+    "project_start": "2024-02-21",
+    "project_end": "2024-05-31"
+  },
+  "weekly_deliveries": [
+    {
+      "week_number": 1,
+      "week_folder": "Week_01",
+      "files": [
+        {
+          "filename": "[2024-02-23] centific_sft_parallel-tool_prod.json",
+          "size_bytes": 481999,
+          "size_mb": 0.46,
+          "delivery_date": "2024-02-23",
+          "file_type": "parallel-tool"
+        },
+        {
+          "filename": "[2024-02-21] centific_sft_parallel-tool_prod.json",
+          "size_bytes": 669713,
+          "size_mb": 0.64,
+          "delivery_date": "2024-02-21",
+          "file_type": "parallel-tool"
+        }
+      ],
+      "total_files": 2,
+      "total_size_mb": 1.1,
+      "delivery_dates": [
+        "2024-02-21",
+        "2024-02-23"
+      ],
+      "file_types": {
+        "parallel-tool": 2
+      },
+      "quality_indicators": {
+        "[2024-02-23] centific_sft_parallel-tool_prod.json": {
+          "size_quality": "low",
+          "complexity_indicator": "parallel-tool"
+        },
+        "[2024-02-21] centific_sft_parallel-tool_prod.json": {
+          "size_quality": "low",
+          "complexity_indicator": "parallel-tool"
+        }
+      }
+    },
+    {
+      "week_number": 2,
+      "week_folder": "Week_02",
+      "files": [
+        {
+          "filename": "[2024-03-01] centific_sft_parallel-tool_prod.json",
+          "size_bytes": 1814210,
+          "size_mb": 1.73,
+          "delivery_date": "2024-03-01",
+          "file_type": "parallel-tool"
+        },
+        {
+          "filename": "[2024-03-04] centific_sft_parallel-tool_prod.json",
+          "size_bytes": 952126,
+          "size_mb": 0.91,
+          "delivery_date": "2024-03-04",
+          "file_type": "parallel-tool"
+        },
+        {
+          "filename": "[2024-03-05] centific_sft_double-tool_prod.json",
+          "size_bytes": 449351,
+          "size_mb": 0.43,
+          "delivery_date": "2024-03-05",
+          "file_type": "double-tool"
+        },
+        {
+          "filename": "[2024-03-04] centific_sft_double-tool_prod.json",
+          "size_bytes": 1092887,
+          "size_mb": 1.04,
+          "delivery_date": "2024-03-04",
+          "file_type": "double-tool"
+        },
+        {
+          "filename": "[2024-03-01] centific_sft_double-tool_prod.json",
+          "size_bytes": 632974,
+          "size_mb": 0.6,
+          "delivery_date": "2024-03-01",
+          "file_type": "double-tool"
+        },
+        {
+          "filename": "[2024-03-05] centific_sft_parallel-tool_prod.json",
+          "size_bytes": 395695,
+          "size_mb": 0.38,
+          "delivery_date": "2024-03-05",
+          "file_type": "parallel-tool"
+        }
+      ],
+      "total_files": 6,
+      "total_size_mb": 5.09,
+      "delivery_dates": [
+        "2024-03-01",
+        "2024-03-04",
+        "2024-03-05"
+      ],
+      "file_types": {
+        "parallel-tool": 3,
+        "double-tool": 3
+      },
+      "quality_indicators": {
+        "[2024-03-01] centific_sft_parallel-tool_prod.json": {
+          "size_quality": "medium",
+          "complexity_indicator": "parallel-tool"
+        },
+        "[2024-03-04] centific_sft_parallel-tool_prod.json": {
+          "size_quality": "low",
+          "complexity_indicator": "parallel-tool"
+        },
+        "[2024-03-05] centific_sft_double-tool_prod.json": {
+          "size_quality": "low",
+          "complexity_indicator": "double-tool"
+        },
+        "[2024-03-04] centific_sft_double-tool_prod.json": {
+          "size_quality": "medium",
+          "complexity_indicator": "double-tool"
+        },
+        "[2024-03-01] centific_sft_double-tool_prod.json": {
+          "size_quality": "low",
+          "complexity_indicator": "double-tool"
+        },
+        "[2024-03-05] centific_sft_parallel-tool_prod.json": {
+          "size_quality": "low",
+          "complexity_indicator": "parallel-tool"
+        }
+      }
+    },
+    {
+      "week_number": 3,
+      "week_folder": "Week_03",
+      "files": [
+        {
+          "filename": "[2024-03-08] centific_sft_double-tool_prod.json",
+          "size_bytes": 1180955,
+          "size_mb": 1.13,
+          "delivery_date": "2024-03-08",
+          "file_type": "double-tool"
+        },
+        {
+          "filename": "[2024-03-08] centific_sft_parallel-tool_prod.json",
+          "size_bytes": 835184,
+          "size_mb": 0.8,
+          "delivery_date": "2024-03-08",
+          "file_type": "parallel-tool"
+        }
+      ],
+      "total_files": 2,
+      "total_size_mb": 1.93,
+      "delivery_dates": [
+        "2024-03-08"
+      ],
+      "file_types": {
+        "double-tool": 1,
+        "parallel-tool": 1
+      },
+      "quality_indicators": {
+        "[2024-03-08] centific_sft_double-tool_prod.json": {
+          "size_quality": "medium",
+          "complexity_indicator": "double-tool"
+        },
+        "[2024-03-08] centific_sft_parallel-tool_prod.json": {
+          "size_quality": "low",
+          "complexity_indicator": "parallel-tool"
+        }
+      }
+    },
+    {
+      "week_number": 4,
+      "week_folder": "Week_04",
+      "files": [
+        {
+          "filename": "[2024-03-15] centific_sft_parallel-tool_prod.json",
+          "size_bytes": 882446,
+          "size_mb": 0.84,
+          "delivery_date": "2024-03-15",
+          "file_type": "parallel-tool"
+        },
+        {
+          "filename": "[2024-03-15] centific_sft_double-tool_prod.json",
+          "size_bytes": 3753313,
+          "size_mb": 3.58,
+          "delivery_date": "2024-03-15",
+          "file_type": "double-tool"
+        }
+      ],
+      "total_files": 2,
+      "total_size_mb": 4.42,
+      "delivery_dates": [
+        "2024-03-15"
+      ],
+      "file_types": {
+        "parallel-tool": 1,
+        "double-tool": 1
+      },
+      "quality_indicators": {
+        "[2024-03-15] centific_sft_parallel-tool_prod.json": {
+          "size_quality": "low",
+          "complexity_indicator": "parallel-tool"
+        },
+        "[2024-03-15] centific_sft_double-tool_prod.json": {
+          "size_quality": "medium",
+          "complexity_indicator": "double-tool"
+        }
+      }
+    },
+    {
+      "week_number": 5,
+      "week_folder": "Week_05",
+      "files": [
+        {
+          "filename": "[2024-03-22] centific_sft_parallel-tool_prod.json",
+          "size_bytes": 1854629,
+          "size_mb": 1.77,
+          "delivery_date": "2024-03-22",
+          "file_type": "parallel-tool"
+        },
+        {
+          "filename": "[2024-03-22] centific_sft_double-tool_prod.json",
+          "size_bytes": 3173954,
+          "size_mb": 3.03,
+          "delivery_date": "2024-03-22",
+          "file_type": "double-tool"
+        },
+        {
+          "filename": "[2024-03-22] centific_sft_triple-tool_prod.json",
+          "size_bytes": 1125904,
+          "size_mb": 1.07,
+          "delivery_date": "2024-03-22",
+          "file_type": "triple-tool"
+        }
+      ],
+      "total_files": 3,
+      "total_size_mb": 5.87,
+      "delivery_dates": [
+        "2024-03-22"
+      ],
+      "file_types": {
+        "parallel-tool": 1,
+        "double-tool": 1,
+        "triple-tool": 1
+      },
+      "quality_indicators": {
+        "[2024-03-22] centific_sft_parallel-tool_prod.json": {
+          "size_quality": "medium",
+          "complexity_indicator": "parallel-tool"
+        },
+        "[2024-03-22] centific_sft_double-tool_prod.json": {
+          "size_quality": "medium",
+          "complexity_indicator": "double-tool"
+        },
+        "[2024-03-22] centific_sft_triple-tool_prod.json": {
+          "size_quality": "medium",
+          "complexity_indicator": "triple-tool"
+        }
+      }
+    },
+    {
+      "week_number": 6,
+      "week_folder": "Week_06",
+      "files": [
+        {
+          "filename": "[2024-03-28] centific_sft_triple-tool_prod.json",
+          "size_bytes": 858849,
+          "size_mb": 0.82,
+          "delivery_date": "2024-03-28",
+          "file_type": "triple-tool"
+        },
+        {
+          "filename": "[2024-03-28] centific_sft_parallel-tool_prod.json",
+          "size_bytes": 2070708,
+          "size_mb": 1.97,
+          "delivery_date": "2024-03-28",
+          "file_type": "parallel-tool"
+        },
+        {
+          "filename": "[2024-03-28] centific_sft_double-tool_prod.json",
+          "size_bytes": 2510511,
+          "size_mb": 2.39,
+          "delivery_date": "2024-03-28",
+          "file_type": "double-tool"
+        }
+      ],
+      "total_files": 3,
+      "total_size_mb": 5.18,
+      "delivery_dates": [
+        "2024-03-28"
+      ],
+      "file_types": {
+        "triple-tool": 1,
+        "parallel-tool": 1,
+        "double-tool": 1
+      },
+      "quality_indicators": {
+        "[2024-03-28] centific_sft_triple-tool_prod.json": {
+          "size_quality": "low",
+          "complexity_indicator": "triple-tool"
+        },
+        "[2024-03-28] centific_sft_parallel-tool_prod.json": {
+          "size_quality": "medium",
+          "complexity_indicator": "parallel-tool"
+        },
+        "[2024-03-28] centific_sft_double-tool_prod.json": {
+          "size_quality": "medium",
+          "complexity_indicator": "double-tool"
+        }
+      }
+    },
+    {
+      "week_number": 7,
+      "week_folder": "Week_07",
+      "files": [
+        {
+          "filename": "[2024-04-04] centific_sft_triple-tool_prod.json",
+          "size_bytes": 5693146,
+          "size_mb": 5.43,
+          "delivery_date": "2024-04-04",
+          "file_type": "triple-tool"
+        },
+        {
+          "filename": "[2024-04-04] centific_sft_double-tool_prod.json",
+          "size_bytes": 6224052,
+          "size_mb": 5.94,
+          "delivery_date": "2024-04-04",
+          "file_type": "double-tool"
+        },
+        {
+          "filename": "[2024-04-04] centific_sft_parallel-tool_prod.json",
+          "size_bytes": 796227,
+          "size_mb": 0.76,
+          "delivery_date": "2024-04-04",
+          "file_type": "parallel-tool"
+        }
+      ],
+      "total_files": 3,
+      "total_size_mb": 12.13,
+      "delivery_dates": [
+        "2024-04-04"
+      ],
+      "file_types": {
+        "triple-tool": 1,
+        "double-tool": 1,
+        "parallel-tool": 1
+      },
+      "quality_indicators": {
+        "[2024-04-04] centific_sft_triple-tool_prod.json": {
+          "size_quality": "medium",
+          "complexity_indicator": "triple-tool"
+        },
+        "[2024-04-04] centific_sft_double-tool_prod.json": {
+          "size_quality": "medium",
+          "complexity_indicator": "double-tool"
+        },
+        "[2024-04-04] centific_sft_parallel-tool_prod.json": {
+          "size_quality": "low",
+          "complexity_indicator": "parallel-tool"
+        }
+      }
+    },
+    {
+      "week_number": 9,
+      "week_folder": "Week_09",
+      "files": [
+        {
+          "filename": "[2024-04-18] centific_sft_triple-tool_prod.json",
+          "size_bytes": 12038859,
+          "size_mb": 11.48,
+          "delivery_date": "2024-04-18",
+          "file_type": "triple-tool"
+        },
+        {
+          "filename": "[2024-04-18] centific_sft_double-tool_prod.json",
+          "size_bytes": 12128244,
+          "size_mb": 11.57,
+          "delivery_date": "2024-04-18",
+          "file_type": "double-tool"
+        }
+      ],
+      "total_files": 2,
+      "total_size_mb": 23.05,
+      "delivery_dates": [
+        "2024-04-18"
+      ],
+      "file_types": {
+        "triple-tool": 1,
+        "double-tool": 1
+      },
+      "quality_indicators": {
+        "[2024-04-18] centific_sft_triple-tool_prod.json": {
+          "size_quality": "high",
+          "complexity_indicator": "triple-tool"
+        },
+        "[2024-04-18] centific_sft_double-tool_prod.json": {
+          "size_quality": "high",
+          "complexity_indicator": "double-tool"
+        }
+      }
+    },
+    {
+      "week_number": 10,
+      "week_folder": "Week_10",
+      "files": [
+        {
+          "filename": "[2024-04-25] centific_sft_double-tool_prod.json",
+          "size_bytes": 1745824,
+          "size_mb": 1.66,
+          "delivery_date": "2024-04-25",
+          "file_type": "double-tool"
+        },
+        {
+          "filename": "[2024-04-25] centific_sft_triple-tool_prod.json",
+          "size_bytes": 2157549,
+          "size_mb": 2.06,
+          "delivery_date": "2024-04-25",
+          "file_type": "triple-tool"
+        }
+      ],
+      "total_files": 2,
+      "total_size_mb": 3.72,
+      "delivery_dates": [
+        "2024-04-25"
+      ],
+      "file_types": {
+        "double-tool": 1,
+        "triple-tool": 1
+      },
+      "quality_indicators": {
+        "[2024-04-25] centific_sft_double-tool_prod.json": {
+          "size_quality": "medium",
+          "complexity_indicator": "double-tool"
+        },
+        "[2024-04-25] centific_sft_triple-tool_prod.json": {
+          "size_quality": "medium",
+          "complexity_indicator": "triple-tool"
+        }
+      }
+    },
+    {
+      "week_number": 11,
+      "week_folder": "Week_11",
+      "files": [
+        {
+          "filename": "[2024-05-02] centific_sft_triple-tool_prod.json",
+          "size_bytes": 11089863,
+          "size_mb": 10.58,
+          "delivery_date": "2024-05-02",
+          "file_type": "triple-tool"
+        },
+        {
+          "filename": "[2024-05-02] centific_sft_double-tool_prod.json",
+          "size_bytes": 8351090,
+          "size_mb": 7.96,
+          "delivery_date": "2024-05-02",
+          "file_type": "double-tool"
+        }
+      ],
+      "total_files": 2,
+      "total_size_mb": 18.54,
+      "delivery_dates": [
+        "2024-05-02"
+      ],
+      "file_types": {
+        "triple-tool": 1,
+        "double-tool": 1
+      },
+      "quality_indicators": {
+        "[2024-05-02] centific_sft_triple-tool_prod.json": {
+          "size_quality": "high",
+          "complexity_indicator": "triple-tool"
+        },
+        "[2024-05-02] centific_sft_double-tool_prod.json": {
+          "size_quality": "medium",
+          "complexity_indicator": "double-tool"
+        }
+      }
+    },
+    {
+      "week_number": 12,
+      "week_folder": "Week_12",
+      "files": [
+        {
+          "filename": "[2024-05-09] centific_sft_triple-tool_prod.json",
+          "size_bytes": 6036499,
+          "size_mb": 5.76,
+          "delivery_date": "2024-05-09",
+          "file_type": "triple-tool"
+        },
+        {
+          "filename": "[2024-05-09] centific_sft_double-tool_prod.json",
+          "size_bytes": 8103563,
+          "size_mb": 7.73,
+          "delivery_date": "2024-05-09",
+          "file_type": "double-tool"
+        }
+      ],
+      "total_files": 2,
+      "total_size_mb": 13.49,
+      "delivery_dates": [
+        "2024-05-09"
+      ],
+      "file_types": {
+        "triple-tool": 1,
+        "double-tool": 1
+      },
+      "quality_indicators": {
+        "[2024-05-09] centific_sft_triple-tool_prod.json": {
+          "size_quality": "medium",
+          "complexity_indicator": "triple-tool"
+        },
+        "[2024-05-09] centific_sft_double-tool_prod.json": {
+          "size_quality": "medium",
+          "complexity_indicator": "double-tool"
+        }
+      }
+    },
+    {
+      "week_number": 13,
+      "week_folder": "Week_13",
+      "files": [
+        {
+          "filename": "[2024-05-17] centific_sft_triple-tool_prod.json",
+          "size_bytes": 11143812,
+          "size_mb": 10.63,
+          "delivery_date": "2024-05-17",
+          "file_type": "triple-tool"
+        },
+        {
+          "filename": "[2024-05-17] centific_sft_double-tool_prod.json",
+          "size_bytes": 5221066,
+          "size_mb": 4.98,
+          "delivery_date": "2024-05-17",
+          "file_type": "double-tool"
+        }
+      ],
+      "total_files": 2,
+      "total_size_mb": 15.61,
+      "delivery_dates": [
+        "2024-05-17"
+      ],
+      "file_types": {
+        "triple-tool": 1,
+        "double-tool": 1
+      },
+      "quality_indicators": {
+        "[2024-05-17] centific_sft_triple-tool_prod.json": {
+          "size_quality": "high",
+          "complexity_indicator": "triple-tool"
+        },
+        "[2024-05-17] centific_sft_double-tool_prod.json": {
+          "size_quality": "medium",
+          "complexity_indicator": "double-tool"
+        }
+      }
+    },
+    {
+      "week_number": 14,
+      "week_folder": "Week_14",
+      "files": [
+        {
+          "filename": "[2024-05-24] centific_sft_triple-tool_prod.json",
+          "size_bytes": 13290205,
+          "size_mb": 12.67,
+          "delivery_date": "2024-05-24",
+          "file_type": "triple-tool"
+        },
+        {
+          "filename": "[2024-05-24] centific_sft_double-tool_prod.json",
+          "size_bytes": 464334,
+          "size_mb": 0.44,
+          "delivery_date": "2024-05-24",
+          "file_type": "double-tool"
+        }
+      ],
+      "total_files": 2,
+      "total_size_mb": 13.11,
+      "delivery_dates": [
+        "2024-05-24"
+      ],
+      "file_types": {
+        "triple-tool": 1,
+        "double-tool": 1
+      },
+      "quality_indicators": {
+        "[2024-05-24] centific_sft_triple-tool_prod.json": {
+          "size_quality": "high",
+          "complexity_indicator": "triple-tool"
+        },
+        "[2024-05-24] centific_sft_double-tool_prod.json": {
+          "size_quality": "low",
+          "complexity_indicator": "double-tool"
+        }
+      }
+    },
+    {
+      "week_number": 15,
+      "week_folder": "Week_15",
+      "files": [
+        {
+          "filename": "[2024-05-31] centific_sft_triple-tool_prod.json.json",
+          "size_bytes": 21523402,
+          "size_mb": 20.53,
+          "delivery_date": "2024-05-31",
+          "file_type": "triple-tool"
+        }
+      ],
+      "total_files": 1,
+      "total_size_mb": 20.53,
+      "delivery_dates": [
+        "2024-05-31"
+      ],
+      "file_types": {
+        "triple-tool": 1
+      },
+      "quality_indicators": {
+        "[2024-05-31] centific_sft_triple-tool_prod.json.json": {
+          "size_quality": "high",
+          "complexity_indicator": "triple-tool"
+        }
+      }
+    }
+  ],
+  "quality_trends": [
+    {
+      "week": 1,
+      "quality_score": 10.5,
+      "file_count": 2,
+      "data_volume_mb": 1.1
+    },
+    {
+      "week": 2,
+      "quality_score": 35.5,
+      "file_count": 6,
+      "data_volume_mb": 5.09
+    },
+    {
+      "week": 3,
+      "quality_score": 19.6,
+      "file_count": 2,
+      "data_volume_mb": 1.93
+    },
+    {
+      "week": 4,
+      "quality_score": 32.1,
+      "file_count": 2,
+      "data_volume_mb": 4.42
+    },
+    {
+      "week": 5,
+      "quality_score": 44.3,
+      "file_count": 3,
+      "data_volume_mb": 5.87
+    },
+    {
+      "week": 6,
+      "quality_score": 40.9,
+      "file_count": 3,
+      "data_volume_mb": 5.18
+    },
+    {
+      "week": 7,
+      "quality_score": 75.7,
+      "file_count": 3,
+      "data_volume_mb": 12.13
+    },
+    {
+      "week": 9,
+      "quality_score": 100,
+      "file_count": 2,
+      "data_volume_mb": 23.05
+    },
+    {
+      "week": 10,
+      "quality_score": 33.6,
+      "file_count": 2,
+      "data_volume_mb": 3.72
+    },
+    {
+      "week": 11,
+      "quality_score": 100,
+      "file_count": 2,
+      "data_volume_mb": 18.54
+    },
+    {
+      "week": 12,
+      "quality_score": 82.5,
+      "file_count": 2,
+      "data_volume_mb": 13.49
+    },
+    {
+      "week": 13,
+      "quality_score": 93.0,
+      "file_count": 2,
+      "data_volume_mb": 15.61
+    },
+    {
+      "week": 14,
+      "quality_score": 80.5,
+      "file_count": 2,
+      "data_volume_mb": 13.11
+    },
+    {
+      "week": 15,
+      "quality_score": 100,
+      "file_count": 1,
+      "data_volume_mb": 20.53
+    }
+  ],
+  "delivery_patterns": [
+    {
+      "week": 1,
+      "completion_rate": 100,
+      "error_rate": 14,
+      "delivery_count": 2,
+      "delivery_dates": [
+        "2024-02-21",
+        "2024-02-23"
+      ]
+    },
+    {
+      "week": 2,
+      "completion_rate": 100,
+      "error_rate": 2,
+      "delivery_count": 6,
+      "delivery_dates": [
+        "2024-03-01",
+        "2024-03-04",
+        "2024-03-05"
+      ]
+    },
+    {
+      "week": 3,
+      "completion_rate": 100,
+      "error_rate": 14,
+      "delivery_count": 2,
+      "delivery_dates": [
+        "2024-03-08"
+      ]
+    },
+    {
+      "week": 4,
+      "completion_rate": 100,
+      "error_rate": 14,
+      "delivery_count": 2,
+      "delivery_dates": [
+        "2024-03-15"
+      ]
+    },
+    {
+      "week": 5,
+      "completion_rate": 100,
+      "error_rate": 11,
+      "delivery_count": 3,
+      "delivery_dates": [
+        "2024-03-22"
+      ]
+    },
+    {
+      "week": 6,
+      "completion_rate": 100,
+      "error_rate": 11,
+      "delivery_count": 3,
+      "delivery_dates": [
+        "2024-03-28"
+      ]
+    },
+    {
+      "week": 7,
+      "completion_rate": 100,
+      "error_rate": 11,
+      "delivery_count": 3,
+      "delivery_dates": [
+        "2024-04-04"
+      ]
+    },
+    {
+      "week": 9,
+      "completion_rate": 100,
+      "error_rate": 14,
+      "delivery_count": 2,
+      "delivery_dates": [
+        "2024-04-18"
+      ]
+    },
+    {
+      "week": 10,
+      "completion_rate": 100,
+      "error_rate": 14,
+      "delivery_count": 2,
+      "delivery_dates": [
+        "2024-04-25"
+      ]
+    },
+    {
+      "week": 11,
+      "completion_rate": 100,
+      "error_rate": 14,
+      "delivery_count": 2,
+      "delivery_dates": [
+        "2024-05-02"
+      ]
+    },
+    {
+      "week": 12,
+      "completion_rate": 100,
+      "error_rate": 14,
+      "delivery_count": 2,
+      "delivery_dates": [
+        "2024-05-09"
+      ]
+    },
+    {
+      "week": 13,
+      "completion_rate": 100,
+      "error_rate": 14,
+      "delivery_count": 2,
+      "delivery_dates": [
+        "2024-05-17"
+      ]
+    },
+    {
+      "week": 14,
+      "completion_rate": 100,
+      "error_rate": 14,
+      "delivery_count": 2,
+      "delivery_dates": [
+        "2024-05-24"
+      ]
+    },
+    {
+      "week": 15,
+      "completion_rate": 100,
+      "error_rate": 17,
+      "delivery_count": 1,
+      "delivery_dates": [
+        "2024-05-31"
+      ]
+    }
+  ],
+  "training_progression": [
+    {
+      "week": 1,
+      "cumulative_data_mb": 1.1,
+      "training_effectiveness": 1.1,
+      "model_complexity": "parallel-tool"
+    },
+    {
+      "week": 2,
+      "cumulative_data_mb": 6.19,
+      "training_effectiveness": 6.2,
+      "model_complexity": "double-tool"
+    },
+    {
+      "week": 3,
+      "cumulative_data_mb": 8.12,
+      "training_effectiveness": 8.1,
+      "model_complexity": "double-tool"
+    },
+    {
+      "week": 4,
+      "cumulative_data_mb": 12.54,
+      "training_effectiveness": 12.5,
+      "model_complexity": "double-tool"
+    },
+    {
+      "week": 5,
+      "cumulative_data_mb": 18.41,
+      "training_effectiveness": 18.4,
+      "model_complexity": "triple-tool"
+    },
+    {
+      "week": 6,
+      "cumulative_data_mb": 23.59,
+      "training_effectiveness": 23.6,
+      "model_complexity": "triple-tool"
+    },
+    {
+      "week": 7,
+      "cumulative_data_mb": 35.72,
+      "training_effectiveness": 35.7,
+      "model_complexity": "triple-tool"
+    },
+    {
+      "week": 9,
+      "cumulative_data_mb": 58.77,
+      "training_effectiveness": 58.8,
+      "model_complexity": "triple-tool"
+    },
+    {
+      "week": 10,
+      "cumulative_data_mb": 62.49,
+      "training_effectiveness": 62.5,
+      "model_complexity": "triple-tool"
+    },
+    {
+      "week": 11,
+      "cumulative_data_mb": 81.03,
+      "training_effectiveness": 81.0,
+      "model_complexity": "triple-tool"
+    },
+    {
+      "week": 12,
+      "cumulative_data_mb": 94.52,
+      "training_effectiveness": 94.5,
+      "model_complexity": "triple-tool"
+    },
+    {
+      "week": 13,
+      "cumulative_data_mb": 110.13,
+      "training_effectiveness": 100,
+      "model_complexity": "triple-tool"
+    },
+    {
+      "week": 14,
+      "cumulative_data_mb": 123.24,
+      "training_effectiveness": 100,
+      "model_complexity": "triple-tool"
+    },
+    {
+      "week": 15,
+      "cumulative_data_mb": 143.77,
+      "training_effectiveness": 100,
+      "model_complexity": "triple-tool"
+    }
+  ]
+}

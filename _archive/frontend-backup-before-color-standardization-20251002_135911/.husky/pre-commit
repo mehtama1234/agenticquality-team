@@ -1,0 +1,12 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+# Run type checking (allow to fail for now due to existing errors)
+echo "🔍 Running TypeScript type checking..."
+npx tsc --noEmit || true
+
+# Run linting on staged files only
+echo "📝 Running ESLint on staged files..."
+npx lint-staged
+
+echo "✅ Pre-commit checks completed!"

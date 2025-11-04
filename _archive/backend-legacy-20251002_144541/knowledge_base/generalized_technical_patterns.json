@@ -1,0 +1,22 @@
+[
+  {
+    "specification_type": "indexing_specification",
+    "pattern_category": "data_positioning",
+    "abstract_pattern": "Zero-indexed, upper-bound exclusive character positioning",
+    "validation_rules": [
+      "validate_zero_based_indexing",
+      "validate_exclusive_bounds"
+    ],
+    "common_variations": [
+      "one_indexed_variant",
+      "inclusive_bounds_variant",
+      "offset_based_variant"
+    ],
+    "implementation_complexity": "medium",
+    "parsing_difficulty": "medium",
+    "validation_requirements": [],
+    "reliability_score": 0.85,
+    "extraction_success_rate": 0.9,
+    "refinement_iterations": 1
+  }
+]

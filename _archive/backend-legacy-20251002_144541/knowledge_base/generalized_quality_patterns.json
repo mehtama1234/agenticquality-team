@@ -1,0 +1,135 @@
+[
+  {
+    "domain": "data_annotation",
+    "category": "language_quality",
+    "pattern_type": "threshold_based",
+    "structure_template": {
+      "has_category": true,
+      "has_description": true,
+      "has_measurement_type": true,
+      "has_threshold": true
+    },
+    "typical_thresholds": [
+      70.0
+    ],
+    "measurement_types": [
+      "error_rate_based"
+    ],
+    "confidence": 0.9,
+    "frequency_observed": 1,
+    "domains_seen": [
+      "data_annotation"
+    ],
+    "extraction_complexity": "medium",
+    "table_parsing_required": true,
+    "multi_method_extraction_needed": true,
+    "created_at": "2025-10-01T23:17:18.299575",
+    "last_updated": "2025-10-01T23:17:18.299584"
+  },
+  {
+    "domain": "data_annotation",
+    "category": "content_completeness",
+    "pattern_type": "threshold_based",
+    "structure_template": {
+      "has_category": true,
+      "has_description": true,
+      "has_measurement_type": true,
+      "has_threshold": true
+    },
+    "typical_thresholds": [
+      95.0
+    ],
+    "measurement_types": [
+      "error_rate_based"
+    ],
+    "confidence": 0.9,
+    "frequency_observed": 1,
+    "domains_seen": [
+      "data_annotation"
+    ],
+    "extraction_complexity": "medium",
+    "table_parsing_required": true,
+    "multi_method_extraction_needed": true,
+    "created_at": "2025-10-01T23:17:18.299614",
+    "last_updated": "2025-10-01T23:17:18.299615"
+  },
+  {
+    "domain": "data_annotation_pii",
+    "category": "language_quality",
+    "pattern_type": "threshold_based",
+    "structure_template": {
+      "has_category": true,
+      "has_description": true,
+      "has_measurement_type": true,
+      "has_threshold": true
+    },
+    "typical_thresholds": [
+      70.0
+    ],
+    "measurement_types": [
+      "error_rate_based"
+    ],
+    "confidence": 0.9,
+    "frequency_observed": 3,
+    "domains_seen": [
+      "data_annotation_pii"
+    ],
+    "extraction_complexity": "medium",
+    "table_parsing_required": true,
+    "multi_method_extraction_needed": true,
+    "created_at": "2025-10-01T23:17:58.715474",
+    "last_updated": "2025-10-01T23:17:58.715483"
+  },
+  {
+    "domain": "data_annotation_pii",
+    "category": "content_completeness",
+    "pattern_type": "threshold_based",
+    "structure_template": {
+      "has_category": true,
+      "has_description": true,
+      "has_measurement_type": true,
+      "has_threshold": true
+    },
+    "typical_thresholds": [
+      95.0
+    ],
+    "measurement_types": [
+      "error_rate_based"
+    ],
+    "confidence": 0.9,
+    "frequency_observed": 1,
+    "domains_seen": [
+      "data_annotation_pii"
+    ],
+    "extraction_complexity": "medium",
+    "table_parsing_required": true,
+    "multi_method_extraction_needed": true,
+    "created_at": "2025-10-01T23:17:58.715506",
+    "last_updated": "2025-10-01T23:17:58.715507"
+  },
+  {
+    "domain": "data_annotation_pii",
+    "category": "task_alignment",
+    "pattern_type": "threshold_based",
+    "structure_template": {
+      "has_category": true,
+      "has_description": false,
+      "has_measurement_type": false,
+      "has_threshold": true
+    },
+    "typical_thresholds": [
+      95.0
+    ],
+    "measurement_types": [],
+    "confidence": 0.9,
+    "frequency_observed": 1,
+    "domains_seen": [
+      "data_annotation_pii"
+    ],
+    "extraction_complexity": "medium",
+    "table_parsing_required": true,
+    "multi_method_extraction_needed": true,
+    "created_at": "2025-10-01T23:17:58.715517",
+    "last_updated": "2025-10-01T23:17:58.715518"
+  }
+]

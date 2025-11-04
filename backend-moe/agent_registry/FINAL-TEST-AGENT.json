@@ -1,0 +1,30 @@
+{
+  "id": "FINAL-TEST-AGENT",
+  "name": "Final Test",
+  "version": "1.0.0",
+  "team": "test_team",
+  "maintainers": [
+    "test@example.com"
+  ],
+  "description": "Final test agent",
+  "long_description": "Final comprehensive test",
+  "purpose_statement": "I help verify everything works",
+  "problems_solved": [
+    "Final testing"
+  ],
+  "category": "test",
+  "tags": [],
+  "input_types": [
+    "text"
+  ],
+  "output_types": [
+    "text"
+  ],
+  "min_confidence_threshold": 0.7,
+  "requires_gpu": false,
+  "estimated_memory_mb": 512,
+  "moe_capabilities": null,
+  "created_with": "manual",
+  "llm_model": null,
+  "template_id": null
+}

@@ -1,0 +1,12 @@
+# pnpm workspace configuration
+# This file tells pnpm where to find all packages in the monorepo
+
+packages:
+  # Applications (deployable)
+  - 'apps/*'
+
+  # Shared packages
+  - 'packages/*'
+
+  # Configuration packages
+  - 'configs/*'

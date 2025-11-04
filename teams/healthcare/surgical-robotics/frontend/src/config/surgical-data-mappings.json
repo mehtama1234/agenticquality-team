@@ -1,0 +1,160 @@
+{
+  "terminology_mappings": {
+    "security": "surgical",
+    "Security": "Surgical",
+    "threat": "surgical_risk",
+    "Threat": "Surgical_Risk",
+    "threats": "surgical_risks",
+    "Threats": "Surgical_Risks",
+    "attack": "complication",
+    "Attack": "Complication",
+    "attacks": "complications",
+    "Attacks": "Complications",
+    "breach": "incident",
+    "Breach": "Incident",
+    "breaches": "incidents",
+    "Breaches": "Incidents",
+    "malware": "infection_risk",
+    "Malware": "Infection_Risk",
+    "vulnerability": "risk_factor",
+    "Vulnerability": "Risk_Factor",
+    "vulnerabilities": "risk_factors",
+    "Vulnerabilities": "Risk_Factors",
+    "intrusion": "deviation",
+    "Intrusion": "Deviation",
+    "intrusions": "deviations",
+    "Intrusions": "Deviations",
+    "firewall": "safety_protocol",
+    "Firewall": "Safety_Protocol",
+    "surveillance": "monitoring",
+    "Surveillance": "Monitoring",
+    "camera": "sensor",
+    "Camera": "Sensor",
+    "cameras": "sensors",
+    "Cameras": "Sensors",
+    "video": "procedure",
+    "Video": "Procedure",
+    "videos": "procedures",
+    "Videos": "Procedures"
+  },
+
+  "component_title_mappings": {
+    "Security Camera Dashboard": "Surgical Robotics Dashboard",
+    "Security Video Analysis": "Surgical Procedure Analysis",
+    "Threat Detection": "Risk Assessment",
+    "Video Processing": "Procedure Recording",
+    "Security Analytics": "Surgical Analytics",
+    "Live Monitoring": "Real-time Patient Monitoring",
+    "Alert Management": "Clinical Alert Management",
+    "Incident Response": "Emergency Response",
+    "Compliance Tracking": "Medical Compliance",
+    "Quality Control": "Surgical Quality Assurance",
+    "Risk Assessment": "Patient Risk Assessment",
+    "System Health": "Equipment Health Monitoring"
+  },
+
+  "data_context_mappings": {
+    "security_cameras": "surgical_robots",
+    "security_events": "surgical_events",
+    "threat_levels": "risk_levels",
+    "security_zones": "operating_zones",
+    "camera_feeds": "robot_feeds",
+    "surveillance_data": "monitoring_data",
+    "security_alerts": "clinical_alerts",
+    "incident_reports": "procedure_reports",
+    "threat_classification": "risk_classification",
+    "security_metrics": "surgical_metrics",
+    "video_analytics": "procedure_analytics",
+    "detection_algorithms": "monitoring_algorithms",
+    "security_protocols": "surgical_protocols",
+    "access_control": "sterile_field_control",
+    "perimeter_monitoring": "patient_monitoring",
+    "anomaly_detection": "deviation_detection"
+  },
+
+  "agent_type_mappings": {
+    "threat-classifier": "risk-assessor",
+    "security-validator": "safety-validator",
+    "intrusion-detector": "anomaly-detector",
+    "video-analyzer": "procedure-analyzer",
+    "alert-manager": "clinical-alert-manager",
+    "compliance-checker": "medical-compliance-checker",
+    "incident-responder": "emergency-responder",
+    "quality-controller": "surgical-quality-controller"
+  },
+
+  "metric_name_mappings": {
+    "Threat Detection Rate": "Risk Detection Rate",
+    "False Positive Rate": "False Alert Rate",
+    "Security Incidents": "Surgical Incidents",
+    "Camera Uptime": "Robot Uptime",
+    "Alert Response Time": "Clinical Response Time",
+    "System Coverage": "Monitoring Coverage",
+    "Detection Accuracy": "Assessment Accuracy",
+    "Compliance Score": "Safety Compliance Score"
+  },
+
+  "ui_text_mappings": {
+    "Monitor what's happening with your security cameras": "Monitor surgical procedures and robotic systems",
+    "See what's happening and get alerts about unusual activity": "Monitor procedures and receive alerts about deviations or complications",
+    "Loading security video analysis...": "Loading surgical procedure analysis...",
+    "No security video data available": "No surgical procedure data available",
+    "Real-time security monitoring": "Real-time surgical monitoring",
+    "Threat detection in progress": "Risk assessment in progress",
+    "Security system operational": "Surgical system operational",
+    "All cameras functioning normally": "All robots functioning normally",
+    "No active threats detected": "No active risks detected",
+    "System performing optimally": "Equipment performing optimally"
+  },
+
+  "navigation_mappings": {
+    "threat-detection": "risk-assessment",
+    "live-monitoring": "patient-monitoring",
+    "alert-management": "clinical-alerts",
+    "incident-response": "emergency-response",
+    "compliance-tracking": "medical-compliance",
+    "video-processing": "procedure-recording",
+    "security-analytics": "surgical-analytics",
+    "security-video-quality-agents": "surgical-procedure-quality-agents",
+    "security-workflow-operations": "surgical-workflow-operations",
+    "security-timeline-studio": "surgical-timeline-studio",
+    "security-stakeholder-review": "medical-stakeholder-review",
+    "security-workflow-builder": "surgical-workflow-builder",
+    "security-progressive-interface": "surgical-progressive-interface"
+  },
+
+  "icon_mappings": {
+    "Shield": "Stethoscope",
+    "Eye": "Activity",
+    "Video": "Monitor",
+    "Target": "Crosshair",
+    "AlertTriangle": "AlertTriangle",
+    "Lock": "Heart",
+    "Camera": "MonitorSpeaker"
+  },
+
+  "color_scheme": {
+    "primary": "purple",
+    "secondary": "blue",
+    "accent": "green",
+    "warning": "yellow",
+    "danger": "red",
+    "success": "emerald"
+  },
+
+  "domain_context": {
+    "original_domain": "security-video",
+    "target_domain": "surgical-robotics",
+    "industry": "healthcare",
+    "specialty": "surgical_robotics",
+    "compliance_standards": ["HIPAA", "FDA", "ISO_13485"],
+    "key_metrics": [
+      "patient_safety_score",
+      "surgical_precision",
+      "procedure_success_rate",
+      "robot_uptime",
+      "sterile_field_integrity",
+      "clinical_response_time"
+    ]
+  }
+}

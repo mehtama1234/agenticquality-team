@@ -1,0 +1,80 @@
+[
+  {
+    "workflow_type": "batch_processing",
+    "phase_structure": [
+      "pilot",
+      "benchmarking",
+      "production"
+    ],
+    "key_stages": [
+      {
+        "stage": "pilot",
+        "purpose": "validation"
+      },
+      {
+        "stage": "benchmarking",
+        "purpose": "quality_baseline"
+      },
+      {
+        "stage": "production",
+        "purpose": "full_volume"
+      }
+    ],
+    "quality_gates": [
+      "sample_size_validation",
+      "statistical_confidence"
+    ],
+    "handoff_points": [
+      "pilot_to_benchmark",
+      "benchmark_to_production"
+    ],
+    "complexity_factors": [
+      "multi_phase_execution",
+      "statistical_sampling"
+    ],
+    "automation_potential": 0.7,
+    "bottleneck_indicators": [
+      "qa_validation",
+      "sample_calculation"
+    ]
+  },
+  {
+    "workflow_type": "multi_pass_annotation",
+    "phase_structure": [
+      "annotation",
+      "qa",
+      "aggregation"
+    ],
+    "key_stages": [
+      {
+        "stage": "production_annotation",
+        "purpose": "primary_labeling"
+      },
+      {
+        "stage": "qa_annotation",
+        "purpose": "quality_validation"
+      },
+      {
+        "stage": "aggregation",
+        "purpose": "consensus_building"
+      }
+    ],
+    "quality_gates": [
+      "inter_annotator_agreement",
+      "threshold_validation"
+    ],
+    "handoff_points": [
+      "production_to_qa",
+      "qa_to_final"
+    ],
+    "complexity_factors": [
+      "disagreement_resolution",
+      "consensus_algorithms"
+    ],
+    "automation_potential": 0.6,
+    "bottleneck_indicators": [
+      "annotator_coordination",
+      "disagreement_analysis"
+    ]
+  }
+]

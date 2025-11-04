@@ -1,0 +1,235 @@
+{
+  "branding": {
+    "title": "Surgical Robotics AI Platform",
+    "subtitle": "Precision healthcare with intelligent surgical assistance",
+    "icon": "Shield",
+    "primaryColor": "purple"
+  },
+
+  "navigation": {
+    "categories": [
+      {
+        "id": "patient-care",
+        "label": "Patient Care",
+        "icon": "Heart",
+        "color": "text-green-700"
+      },
+      {
+        "id": "surgical-assistance",
+        "label": "Surgical Assistance",
+        "icon": "Brain",
+        "color": "text-blue-700"
+      },
+      {
+        "id": "quality-assurance",
+        "label": "Quality Assurance",
+        "icon": "Target",
+        "color": "text-purple-700"
+      },
+      {
+        "id": "system-management",
+        "label": "System Management",
+        "icon": "Monitor",
+        "color": "text-gray-700"
+      }
+    ],
+
+    "items": [
+      {
+        "id": "showcase",
+        "label": "Demo Showcase",
+        "icon": "Stethoscope",
+        "category": "patient-care",
+        "description": "Interactive demonstrations of surgical robotics capabilities",
+        "badge": "DEMO"
+      },
+      {
+        "id": "dashboard",
+        "label": "Surgery Dashboard",
+        "icon": "BarChart3",
+        "category": "patient-care",
+        "description": "Real-time surgical monitoring and patient data",
+        "badge": "LIVE"
+      },
+      {
+        "id": "threat-detection",
+        "label": "Risk Assessment",
+        "icon": "AlertTriangle",
+        "category": "patient-care",
+        "description": "AI-powered surgical risk identification and patient monitoring",
+        "badge": "RISK"
+      },
+      {
+        "id": "live-monitoring",
+        "label": "Patient Monitoring",
+        "icon": "Activity",
+        "category": "patient-care",
+        "description": "Continuous patient surveillance with multi-parameter monitoring",
+        "badge": "LIVE"
+      },
+      {
+        "id": "quality",
+        "label": "Quality Analysis",
+        "icon": "Target",
+        "category": "quality-assurance",
+        "description": "Comprehensive surgical quality assessment and analytics",
+        "badge": "QUALITY"
+      },
+      {
+        "id": "quality-agents",
+        "label": "Quality Agents",
+        "icon": "Bot",
+        "category": "quality-assurance",
+        "description": "AI quality assessment agents for surgical procedures",
+        "badge": "AI"
+      },
+      {
+        "id": "quality-analytics",
+        "label": "Quality Analytics",
+        "icon": "BarChart3",
+        "category": "quality-assurance",
+        "description": "Advanced analytics for surgical quality metrics",
+        "badge": "ANALYTICS"
+      },
+      {
+        "id": "quality-builder",
+        "label": "Quality Builder",
+        "icon": "Settings",
+        "category": "quality-assurance",
+        "description": "Configure and customize quality assessment protocols",
+        "badge": "CONFIG"
+      },
+      {
+        "id": "risk",
+        "label": "Risk Compliance",
+        "icon": "Shield",
+        "category": "patient-care",
+        "description": "Medical risk management and regulatory compliance",
+        "badge": "COMPLIANCE"
+      },
+      {
+        "id": "alert-management",
+        "label": "Clinical Alerts",
+        "icon": "Bell",
+        "category": "patient-care",
+        "description": "Centralized alert processing and escalation workflows",
+        "badge": "ALERTS"
+      },
+      {
+        "id": "incident-response",
+        "label": "Emergency Response",
+        "icon": "Zap",
+        "category": "patient-care",
+        "description": "Automated incident detection and response protocols",
+        "badge": "EMERGENCY"
+      },
+      {
+        "id": "compliance-tracking",
+        "label": "Medical Compliance",
+        "icon": "FileCheck",
+        "category": "system-management",
+        "description": "Medical regulatory compliance monitoring and audit trails",
+        "badge": "AUDIT"
+      },
+      {
+        "id": "human-agents",
+        "label": "Clinical Team Analytics",
+        "icon": "Users",
+        "category": "system-management",
+        "description": "Clinical team performance and workflow analytics",
+        "badge": "TEAM"
+      },
+      {
+        "id": "video-processing",
+        "label": "Procedure Recording",
+        "icon": "Video",
+        "category": "surgical-assistance",
+        "description": "Advanced surgical procedure recording and documentation",
+        "badge": "RECORDING"
+      },
+      {
+        "id": "security-analytics",
+        "label": "Surgical Analytics",
+        "icon": "TrendingUp",
+        "category": "surgical-assistance",
+        "description": "Deep surgical insights and predictive modeling",
+        "badge": "INSIGHTS"
+      },
+      {
+        "id": "security-video-quality-agents",
+        "label": "Procedure Quality Agents",
+        "icon": "Eye",
+        "category": "quality-assurance",
+        "description": "Specialized agents for surgical procedure quality monitoring",
+        "badge": "AGENTS"
+      },
+      {
+        "id": "security-workflow-operations",
+        "label": "Surgical Workflow Operations",
+        "icon": "Workflow",
+        "category": "surgical-assistance",
+        "description": "Real-time surgical workflow management and optimization",
+        "badge": "WORKFLOW"
+      },
+      {
+        "id": "security-timeline-studio",
+        "label": "Surgical Timeline Studio",
+        "icon": "Clock",
+        "category": "surgical-assistance",
+        "description": "Comprehensive surgical timeline analysis and visualization",
+        "badge": "TIMELINE"
+      },
+      {
+        "id": "security-stakeholder-review",
+        "label": "Medical Stakeholder Review",
+        "icon": "UserCheck",
+        "category": "system-management",
+        "description": "Multi-stakeholder review system for surgical procedures",
+        "badge": "REVIEW"
+      },
+      {
+        "id": "security-workflow-builder",
+        "label": "Surgical Workflow Builder",
+        "icon": "Wrench",
+        "category": "surgical-assistance",
+        "description": "Design and configure custom surgical workflows",
+        "badge": "BUILDER"
+      },
+      {
+        "id": "security-progressive-interface",
+        "label": "Surgical Progressive Interface",
+        "icon": "Layers",
+        "category": "surgical-assistance",
+        "description": "Advanced progressive disclosure interface for surgical data",
+        "badge": "INTERFACE"
+      },
+      {
+        "id": "system-health",
+        "label": "Equipment Health",
+        "icon": "Monitor",
+        "category": "system-management",
+        "description": "Robotic system monitoring and equipment diagnostics",
+        "badge": "HEALTH"
+      }
+    ]
+  },
+
+  "statusIndicators": [
+    {
+      "label": "Surgical: Active",
+      "color": "green"
+    },
+    {
+      "label": "AI: Operational",
+      "color": "blue"
+    },
+    {
+      "label": "Patients: 3 Active",
+      "color": "purple"
+    },
+    {
+      "label": "Robotics: Live",
+      "color": "orange"
+    }
+  ]
+}

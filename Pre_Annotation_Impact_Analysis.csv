@@ -1,0 +1,26 @@
+Agent Name,Modality,Pre-Annotation Function,Workload Reduction %,Quality Improvement %,Time Savings (min),Automation Level,Human Oversight Required,Cost per Task,ROI %,Implementation Complexity
+Legal_NER_Expert_v3,Text/Legal,Auto-identifies legal entities and relationships,85%,34.5%,45,High,Low,$2.50,156.4%,Medium
+Medical_Annotation_Validator,Image/Medical,Pre-validates DICOM compliance and image quality,92%,28.7%,15,High,Medium,$5.20,187.3%,High
+Player_Detector_YOLO,Video/Sports,Real-time object detection and tracking initialization,78%,28.7%,35,Medium,Medium,$8.90,134.2%,Medium
+Spanglish_Expert_Validator,Audio/Multi-Language,Automated language transition detection,88%,34.5%,20,High,Low,$3.10,198.7%,Medium
+Spelling_Error_Detector,Text/General,Automatic spelling correction and validation,95%,15.2%,5,Very High,Very Low,$0.10,245.8%,Low
+Category_Classification_Agent,Text/General,Content category pre-classification,65%,12.8%,25,Medium,High,$4.20,89.3%,Medium
+Cultural_Reference_Validator,Text/Knowledge,Cultural reference flagging and validation,25%,8.4%,35,Low,Very High,$12.50,-15.2%,High
+Age_Appropriateness_Checker,Content/Policy,Policy compliance pre-screening,20%,5.1%,40,Low,Very High,$15.80,-22.1%,High
+Rewrite_Quality_Assessor,Text/Semantic,Semantic consistency evaluation,55%,18.9%,30,Medium,Medium,$6.70,87.4%,Medium
+Video_Annotation_Consistency_Checker,Video/General,Inter-annotator agreement analysis,82%,28.7%,22,High,Low,$4.50,156.8%,Medium
+RadiologyQA_Agent_v4,Image/Medical,Medical image abnormality pre-screening,89%,45.6%,18,High,Medium,$7.20,234.5%,High
+Audio_Transcription_QA,Audio/Medical,Medical terminology validation,91%,32.1%,12,High,Low,$3.80,189.7%,Medium
+Cross_Modal_Quality_Monitor,Multi-Modal,System-wide quality pre-validation,94%,38.9%,Variable,Very High,Low,$2.90,267.3%,Very High
+Action_Classifier_137,Video/Sports,Sports action pre-classification,75%,22.4%,28,Medium,Medium,$5.60,123.8%,Medium
+HW_Legal_Expert_2847,Text/Legal,Corporate structure pre-analysis,83%,29.3%,42,High,Medium,$6.20,145.7%,Medium
+Emergency_Alert_Agent,Image/Medical,Critical condition pre-screening,96%,67.8%,8,Very High,Low,$8.90,456.2%,High
+Format_Validation_Engine,Data/General,Data structure pre-validation,100%,25.6%,2,Perfect,None,$0.05,567.8%,Low
+Missing_Fields_Detector,Data/General,Completeness pre-checking,100%,31.2%,3,Perfect,None,$0.08,489.3%,Low
+Tool_Integration_Monitor,System/Integration,API health pre-monitoring,70%,15.7%,Variable,Medium,Medium,$12.30,67.4%,Very High
+Botanix_Spanglish_Specialist,Audio/Language,Spanglish content pre-processing,86%,34.5%,25,High,Low,$4.10,178.9%,Medium
+Video_Keyframe_Extractor,Video/Processing,Optimal frame pre-selection,93%,42.1%,35,Very High,Very Low,$3.20,289.4%,Medium
+MangoTeA_Safety_Compliance,Video/Safety,Safety protocol pre-validation,89%,28.4%,18,High,Medium,$5.70,167.3%,High
+Workflow_Bottleneck_Detector,Process/Optimization,Process inefficiency pre-identification,87%,34.5%,Variable,High,Low,$1.50,456.7%,High
+Quality_Rubric_Processor,Process/Quality,Rubric consistency pre-validation,91%,26.8%,Variable,High,Low,$2.80,234.1%,Medium
+Error_Pattern_Analyzer,Analytics/Quality,Error pattern pre-detection,79%,31.5%,Variable,Medium,Medium,$3.90,189.5%,High

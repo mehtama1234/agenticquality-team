@@ -1,0 +1,33 @@
+# Domain-Specific Requirements
+# Add your domain-specific Python packages here
+
+# Common packages you might need:
+# pandas>=1.5.0          # Data manipulation
+# numpy>=1.21.0          # Numerical computing
+# scikit-learn>=1.1.0    # Machine learning
+# requests>=2.28.0       # HTTP requests
+# pydantic>=1.10.0       # Data validation
+# fastapi>=0.95.0        # Web framework
+# uvicorn>=0.18.0        # ASGI server
+
+# Domain-specific examples:
+# Medical domain:
+# dicom>=1.4.0          # Medical imaging
+# pydicom>=2.3.0        # DICOM file handling
+
+# Financial domain:
+# yfinance>=0.1.87      # Financial data
+# pandas-datareader>=0.10.0  # Market data
+
+# NLP/Text domain:
+# spacy>=3.4.0          # Natural language processing
+# transformers>=4.21.0  # Pre-trained models
+# nltk>=3.7             # Text processing
+
+# Computer Vision domain:
+# opencv-python>=4.6.0  # Computer vision
+# pillow>=9.2.0         # Image processing
+# torch>=1.12.0         # Deep learning
+# torchvision>=0.13.0   # Computer vision models
+
+# Add your specific requirements below:

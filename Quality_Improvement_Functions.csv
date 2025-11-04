@@ -1,0 +1,26 @@
+Agent Name,Modality,Quality Function,Error Detection Type,Prevention Capability,Correction Capability,Validation Method,Quality Metrics Improved,Before Agent Quality %,After Agent Quality %,Quality Delta %,Error Reduction Rate,False Positive Rate,False Negative Rate
+Legal_NER_Expert_v3,Text/Legal,Entity relationship validation,Missing contract obligations,High,Medium,Business rule engine,Completeness & Accuracy,76.3%,94.2%,17.9%,85%,3.2%,1.8%
+Medical_Annotation_Validator,Image/Medical,DICOM compliance validation,Regulatory non-compliance,Very High,High,FDA certification protocols,Regulatory Compliance,71.2%,98.7%,27.5%,92%,1.1%,0.3%
+Player_Detector_YOLO,Video/Sports,Tracking consistency validation,Lost player tracking,Medium,High,Temporal consistency algorithms,Tracking Accuracy,65.4%,91.4%,26.0%,78%,4.1%,2.3%
+Spanglish_Expert_Validator,Audio/Multi-Language,Code-switching accuracy validation,Language transition errors,High,High,Linguistic expert validation,Language Accuracy,61.2%,95.8%,34.6%,88%,2.1%,1.4%
+Spelling_Error_Detector,Text/General,Orthographic validation,Spelling and typos,Very High,Very High,Dictionary and context checking,Text Quality,80.8%,95.0%,14.2%,95%,0.8%,0.5%
+Category_Classification_Agent,Text/General,Content classification validation,Category misclassification,Medium,Medium,Machine learning classification,Classification Accuracy,60.0%,75.0%,15.0%,65%,8.2%,5.7%
+Cultural_Reference_Validator,Text/Knowledge,Cultural accuracy validation,Cultural misreferences,Low,Low,Human expert verification,Cultural Appropriateness,70.0%,78.0%,8.0%,25%,15.2%,12.8%
+Age_Appropriateness_Checker,Content/Policy,Policy compliance validation,Age rating violations,Low,Low,Human policy review,Policy Compliance,85.0%,90.0%,5.0%,20%,18.7%,15.3%
+Rewrite_Quality_Assessor,Text/Semantic,Semantic preservation validation,Meaning loss in rewrites,Medium,Medium,Semantic similarity analysis,Semantic Fidelity,49.1%,68.0%,18.9%,55%,7.3%,4.9%
+Video_Annotation_Consistency_Checker,Video/General,Inter-annotator consistency validation,Annotation disagreement,High,High,Statistical agreement analysis,Annotation Consistency,66.0%,94.7%,28.7%,82%,2.8%,1.5%
+RadiologyQA_Agent_v4,Image/Medical,Medical image analysis validation,Missed abnormalities,High,Medium,Computer vision + expert review,Diagnostic Accuracy,51.1%,96.7%,45.6%,89%,1.8%,0.7%
+Audio_Transcription_QA,Audio/Medical,Medical terminology validation,Medical transcription errors,High,High,Medical dictionary validation,Transcription Accuracy,65.7%,97.8%,32.1%,91%,1.4%,0.9%
+Cross_Modal_Quality_Monitor,Multi-Modal,System-wide quality validation,Cross-modal inconsistencies,Very High,High,Multi-modal correlation analysis,Overall System Quality,60.5%,99.4%,38.9%,94%,0.6%,0.2%
+Action_Classifier_137,Video/Sports,Sports action validation,Action misclassification,Medium,Medium,Action recognition algorithms,Action Classification,69.6%,92.0%,22.4%,75%,4.5%,3.2%
+HW_Legal_Expert_2847,Text/Legal,Corporate structure validation,Entity relationship errors,High,Medium,Corporate database verification,Entity Accuracy,62.4%,91.7%,29.3%,83%,3.1%,1.8%
+Emergency_Alert_Agent,Image/Medical,Critical condition validation,Life-threatening condition detection,Very High,High,Emergency protocol activation,Emergency Response,31.4%,99.2%,67.8%,96%,0.8%,0.1%
+Format_Validation_Engine,Data/General,Data structure validation,Format inconsistencies,Perfect,Perfect,Schema validation,Data Integrity,74.4%,100.0%,25.6%,100%,0.0%,0.0%
+Missing_Fields_Detector,Data/General,Data completeness validation,Missing required data,Perfect,Perfect,Field presence checking,Data Completeness,68.8%,100.0%,31.2%,100%,0.0%,0.0%
+Tool_Integration_Monitor,System/Integration,API performance validation,Integration failures,Medium,Medium,Health check monitoring,System Reliability,84.3%,100.0%,15.7%,70%,5.8%,3.4%
+Botanix_Spanglish_Specialist,Audio/Language,Spanglish processing validation,Code-switching errors,High,High,Bilingual expert validation,Language Processing,60.2%,94.7%,34.5%,86%,2.3%,1.6%
+Video_Keyframe_Extractor,Video/Processing,Frame selection validation,Suboptimal frame selection,Very High,High,Content analysis algorithms,Frame Quality,55.8%,97.9%,42.1%,93%,1.2%,0.8%
+MangoTeA_Safety_Compliance,Video/Safety,Safety protocol validation,Safety standard violations,High,Medium,NYCT compliance checking,Safety Compliance,68.7%,97.1%,28.4%,89%,2.1%,1.4%
+Workflow_Bottleneck_Detector,Process/Optimization,Process efficiency validation,Workflow inefficiencies,High,High,Performance analytics,Process Efficiency,61.3%,95.8%,34.5%,87%,3.2%,1.8%
+Quality_Rubric_Processor,Process/Quality,Rubric consistency validation,Rule conflicts and inconsistencies,High,Medium,Logic validation engines,Rubric Integrity,66.0%,92.8%,26.8%,91%,2.7%,1.9%
+Error_Pattern_Analyzer,Analytics/Quality,Pattern recognition validation,Recurring error patterns,Medium,Medium,Statistical pattern analysis,Error Prevention,55.4%,86.9%,31.5%,79%,6.1%,4.2%

@@ -1,0 +1,153 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar for medical interfaces */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1f2937;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+/* Medical interface specific styles */
+.medical-interface {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Animation for AI processing indicators */
+@keyframes pulse-medical {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.ai-processing {
+  animation: pulse-medical 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Glow effects for critical findings */
+.critical-finding {
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.5);
+}
+
+.urgent-finding {
+  box-shadow: 0 0 15px rgba(245, 158, 11, 0.5);
+}
+
+/* Smooth zoom transitions for image viewers */
+.image-viewer {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Voice recording indicator */
+@keyframes voice-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.voice-active {
+  animation: voice-pulse 1s ease-in-out infinite;
+}
+
+/* Collaborative cursor styles */
+.collab-cursor {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1000;
+}
+
+.collab-cursor::after {
+  content: '';
+  width: 0;
+  height: 0;
+  border-left: 8px solid;
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  position: absolute;
+}
+
+/* Medical grade dark theme */
+.medical-dark {
+  --background: 0 0% 3.9%;
+  --foreground: 0 0% 98%;
+  --card: 0 0% 3.9%;
+  --card-foreground: 0 0% 98%;
+  --popover: 0 0% 3.9%;
+  --popover-foreground: 0 0% 98%;
+  --primary: 0 0% 98%;
+  --primary-foreground: 0 0% 9%;
+  --secondary: 0 0% 14.9%;
+  --secondary-foreground: 0 0% 98%;
+  --muted: 0 0% 14.9%;
+  --muted-foreground: 0 0% 63.9%;
+  --accent: 0 0% 14.9%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 0 0% 14.9%;
+  --input: 0 0% 14.9%;
+  --ring: 0 0% 83.1%;
+  --chart-1: 220 70% 50%;
+  --chart-2: 160 60% 45%;
+  --chart-3: 30 80% 55%;
+  --chart-4: 280 65% 60%;
+  --chart-5: 340 75% 55%;
+}
+
+/* Responsive design for medical workstations */
+@media (min-width: 1920px) {
+  .medical-interface {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 2560px) {
+  .medical-interface {
+    font-size: 16px;
+  }
+}
+
+/* High contrast mode for accessibility */
+@media (prefers-contrast: high) {
+  .medical-interface {
+    --critical-color: #ff0000;
+    --warning-color: #ffff00;
+    --success-color: #00ff00;
+  }
+}
+
+/* Reduced motion for sensitive users */
+@media (prefers-reduced-motion: reduce) {
+  .ai-processing,
+  .voice-active,
+  .image-viewer {
+    animation: none;
+    transition: none;
+  }
+}

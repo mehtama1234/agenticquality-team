@@ -1,0 +1,30 @@
+{
+  "id": "TEST-AI-TESTBOT",
+  "name": "Test Bot",
+  "version": "1.0.0",
+  "team": "test_team",
+  "maintainers": [
+    "test@example.com"
+  ],
+  "description": "Test bot for registry",
+  "long_description": "A test bot for registry verification",
+  "purpose_statement": "I help test the registry system",
+  "problems_solved": [
+    "Registry testing"
+  ],
+  "category": "test",
+  "tags": [],
+  "input_types": [
+    "text"
+  ],
+  "output_types": [
+    "text"
+  ],
+  "min_confidence_threshold": 0.7,
+  "requires_gpu": false,
+  "estimated_memory_mb": 512,
+  "moe_capabilities": null,
+  "created_with": "manual",
+  "llm_model": null,
+  "template_id": null
+}
