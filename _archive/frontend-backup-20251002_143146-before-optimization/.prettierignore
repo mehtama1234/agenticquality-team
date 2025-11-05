@@ -1,0 +1,16 @@
+# Ignore artifacts
+dist
+node_modules
+coverage
+
+# Ignore files
+*.min.js
+*.min.css
+*.map
+.env*
+.gitignore
+
+# Ignore directories
+.git
+.husky
+public

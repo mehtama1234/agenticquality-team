@@ -1,0 +1,169 @@
+{
+  "dataSource": {
+    "type": "mock",
+    "endpoint": "ws://localhost:8080/live-metrics",
+    "topics": [
+      "quality.metrics",
+      "workflow.throughput",
+      "system.health",
+      "events.alerts"
+    ],
+    "reconnectInterval": 5000,
+    "bufferSize": 100,
+    "compressionEnabled": true,
+    "authToken": "${AUTH_TOKEN}"
+  },
+  "mockConfig": {
+    "updateInterval": 2000,
+    "volatility": 0.1,
+    "trends": {
+      "enabled": true,
+      "cycleDuration": 300000
+    },
+    "metrics": {
+      "throughput": {
+        "min": 400,
+        "max": 600,
+        "baseline": 480,
+        "volatility": 10
+      },
+      "queueDepth": {
+        "min": 0,
+        "max": 50,
+        "baseline": 15,
+        "volatility": 3
+      },
+      "avgProcessingTime": {
+        "min": 1.0,
+        "max": 5.0,
+        "baseline": 2.5,
+        "volatility": 0.2
+      },
+      "successRate": {
+        "min": 95.0,
+        "max": 100.0,
+        "baseline": 98.5,
+        "volatility": 0.5
+      },
+      "errorRate": {
+        "min": 0.0,
+        "max": 5.0,
+        "baseline": 1.5,
+        "volatility": 0.25
+      },
+      "confidence": {
+        "min": 90.0,
+        "max": 100.0,
+        "baseline": 95.0,
+        "volatility": 1.0
+      },
+      "systemLoad": {
+        "min": 50,
+        "max": 90,
+        "baseline": 70,
+        "volatility": 5
+      },
+      "networkLatency": {
+        "min": 20,
+        "max": 100,
+        "baseline": 45,
+        "volatility": 5
+      },
+      "memoryUsage": {
+        "min": 60,
+        "max": 95,
+        "baseline": 75,
+        "volatility": 3
+      },
+      "cpuUsage": {
+        "min": 40,
+        "max": 85,
+        "baseline": 65,
+        "volatility": 4
+      }
+    }
+  },
+  "realTimeConfig": {
+    "reconnectInterval": 5000,
+    "bufferSize": 100,
+    "compressionEnabled": true,
+    "maxRetries": 5
+  },
+  "eventTemplates": [
+    {
+      "type": "quality-alert",
+      "priority": "high",
+      "frequency": 0.05,
+      "titleTemplates": [
+        "Quality threshold breach detected",
+        "Accuracy below minimum threshold",
+        "Critical quality issue identified"
+      ],
+      "descriptionTemplates": [
+        "Annotation accuracy dropped to {value}% for {agent}",
+        "Quality score below {threshold}% threshold",
+        "Immediate review required for {category}"
+      ]
+    },
+    {
+      "type": "system-update",
+      "priority": "medium",
+      "frequency": 0.15,
+      "titleTemplates": [
+        "System performance update",
+        "Workflow optimization completed",
+        "Resource allocation adjusted"
+      ],
+      "descriptionTemplates": [
+        "Throughput increased by {percentage}%",
+        "Queue processing time improved",
+        "Load balancing optimization active"
+      ]
+    },
+    {
+      "type": "workflow-completion",
+      "priority": "low",
+      "frequency": 0.3,
+      "titleTemplates": [
+        "Workflow batch completed",
+        "Processing milestone reached",
+        "Annotation batch finished"
+      ],
+      "descriptionTemplates": [
+        "Processed {count} annotations successfully",
+        "Batch {id} completed with {accuracy}% accuracy",
+        "Quality review completed for {items} items"
+      ]
+    },
+    {
+      "type": "agent-status",
+      "priority": "medium",
+      "frequency": 0.2,
+      "titleTemplates": [
+        "Agent performance update",
+        "AI agent optimization",
+        "Processing capacity changed"
+      ],
+      "descriptionTemplates": [
+        "Agent {id} throughput: {value}/min",
+        "Confidence level improved to {percentage}%",
+        "Agent rebalancing completed"
+      ]
+    },
+    {
+      "type": "infrastructure-alert",
+      "priority": "high",
+      "frequency": 0.03,
+      "titleTemplates": [
+        "Infrastructure monitoring alert",
+        "Resource utilization warning",
+        "System capacity concern"
+      ],
+      "descriptionTemplates": [
+        "CPU usage at {percentage}% capacity",
+        "Memory utilization approaching limit",
+        "Network latency spike detected"
+      ]
+    }
+  ]
+}

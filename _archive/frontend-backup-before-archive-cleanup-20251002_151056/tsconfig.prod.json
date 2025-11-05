@@ -1,0 +1,38 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "strict": false,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "skipLibCheck": true,
+    "noImplicitAny": false
+  },
+  "include": [
+    "src",
+    "components/navigation",
+    "components/quality",
+    "components/pipeline-showcase",
+    "components/agents",
+    "components/workflow",
+    "components/ui",
+    "components/shared",
+    "components/AnimatedMetricCounter.tsx",
+    "contexts",
+    "App.tsx"
+  ],
+  "exclude": [
+    "_archive/**/*",
+    "**/_archive/**/*",
+    "components/pipeline/**/*",
+    "components/explainability/**/*",
+    "components/workflow-builder/**/*",
+    "components/projects/**/*",
+    "components/marketplace/**/*",
+    "components/advanced-visualizations/**/*",
+    "components/enhanced-existing/**/*",
+    "data/**/*",
+    "node_modules",
+    "dist"
+  ]
+}

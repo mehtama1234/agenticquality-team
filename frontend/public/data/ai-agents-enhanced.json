@@ -1,0 +1,963 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2024-10-02T21:57:00Z",
+    "description": "Enhanced AI agents data with comprehensive performance metrics and marketplace features",
+    "totalAgents": 7,
+    "categories": ["processing", "quality", "orchestrator"]
+  },
+  "enhancedMockAgents": [
+    {
+      "id": "category-classifier",
+      "name": "Smart Product Categorizer",
+      "type": "processing",
+      "description": "I help e-commerce teams organize products 4x faster by automatically categorizing items with 96.8% accuracy, reducing manual catalog management from hours to minutes.",
+      "icon": "Target",
+      "status": "active",
+      "featured": true,
+      "rating": 4.9,
+      "uses": 14000,
+      "downloads": 12543,
+      "capabilities": [
+        {
+          "name": "Category Assignment",
+          "description": "Assigns products to specific marketplace categories",
+          "icon": "Target",
+          "performance": {
+            "speed": 180,
+            "accuracy": 96.8
+          }
+        },
+        {
+          "name": "Multi-Category Resolution",
+          "description": "Handles products that fit multiple categories",
+          "icon": "GitBranch",
+          "performance": {
+            "speed": 120,
+            "accuracy": 94.2
+          }
+        },
+        {
+          "name": "Category Confidence Scoring",
+          "description": "Provides confidence scores for classifications",
+          "icon": "BarChart3",
+          "performance": {
+            "speed": 250,
+            "accuracy": 98.1
+          }
+        }
+      ],
+      "integrations": {
+        "inputs": ["Product Data", "Images", "Descriptions"],
+        "outputs": ["Browse Nodes", "Confidence Scores", "Alternative Categories"],
+        "linkedRubrics": ["category-accuracy", "classification-speed"]
+      },
+      "performance": {
+        "uptime": 99.2,
+        "processedToday": 14000,
+        "avgProcessingTime": 2.1,
+        "successRate": 96.8,
+        "trend": "up",
+        "last24Hours": [
+          { "timestamp": "00:00", "value": 96.2 },
+          { "timestamp": "04:00", "value": 96.8 },
+          { "timestamp": "08:00", "value": 97.1 },
+          { "timestamp": "12:00", "value": 96.8 },
+          { "timestamp": "16:00", "value": 97.3 },
+          { "timestamp": "20:00", "value": 96.8 }
+        ],
+        "last7Days": [
+          { "timestamp": "2024-09-24", "value": 96.1 },
+          { "timestamp": "2024-09-25", "value": 96.5 },
+          { "timestamp": "2024-09-26", "value": 96.8 },
+          { "timestamp": "2024-09-27", "value": 97.0 },
+          { "timestamp": "2024-09-28", "value": 96.8 },
+          { "timestamp": "2024-09-29", "value": 97.2 },
+          { "timestamp": "2024-09-30", "value": 96.8 }
+        ],
+        "resourceUsage": {
+          "cpu": 72,
+          "memory": 65,
+          "storage": 45,
+          "bandwidth": 23.4
+        },
+        "sla": {
+          "availability": 99.2,
+          "responseTime": 2100,
+          "errorRate": 3.2,
+          "throughput": 180,
+          "compliance": "green"
+        },
+        "alerts": 1,
+        "warningsCount": 3
+      },
+      "configuration": {
+        "model": "CategoryNetV4",
+        "threshold": 0.78,
+        "batchSize": 100
+      },
+      "roi": "$15M/year",
+      "costSavings": "340% throughput increase",
+      "learningMetrics": {
+        "learningVelocity": 0.92,
+        "adaptability": 0.88,
+        "knowledgeTransfer": 0.85,
+        "errorReduction": 0.78,
+        "humanFeedbackIncorporation": 0.91
+      },
+      "crossProjectPerformance": {
+        "projectsUsed": 34,
+        "averageImpact": 0.82,
+        "successRate": 0.94,
+        "commonUseCase": "E-commerce product categorization and catalog management"
+      },
+      "collaboration": {
+        "worksWellWith": ["Product Title Optimizer", "Inventory Tracker", "Quality Validator"],
+        "conflictsWith": [],
+        "handoffEfficiency": 0.89,
+        "teamImpact": 0.85
+      },
+      "explainability": {
+        "decisionTransparency": 0.87,
+        "assumptionClarity": 0.83,
+        "confidenceCalibration": 0.92,
+        "humanInterpretability": 0.88
+      }
+    },
+    {
+      "id": "title-validator",
+      "name": "Product Title Optimizer",
+      "type": "quality",
+      "description": "I help sellers create compliant product titles that increase visibility by 65% while ensuring 100% marketplace policy compliance, preventing costly listing rejections.",
+      "icon": "Eye",
+      "status": "active",
+      "rating": 4.7,
+      "uses": 2300,
+      "downloads": 8967,
+      "capabilities": [
+        {
+          "name": "Misleading Content Detection",
+          "description": "Identifies potentially misleading product titles",
+          "icon": "AlertTriangle",
+          "performance": {
+            "speed": 120,
+            "accuracy": 94.2
+          }
+        },
+        {
+          "name": "Keyword Stuffing Analysis",
+          "description": "Detects excessive keyword usage in titles",
+          "icon": "Search",
+          "performance": {
+            "speed": 200,
+            "accuracy": 96.1
+          }
+        },
+        {
+          "name": "Policy Compliance Check",
+          "description": "Validates titles against marketplace policies",
+          "icon": "Shield",
+          "performance": {
+            "speed": 150,
+            "accuracy": 92.8
+          }
+        }
+      ],
+      "integrations": {
+        "inputs": ["Product Titles", "Marketplace Policies", "Historical Violations"],
+        "outputs": ["Compliance Scores", "Policy Flags", "Improvement Suggestions"],
+        "linkedRubrics": ["title-accuracy", "policy-compliance"]
+      },
+      "performance": {
+        "uptime": 98.8,
+        "processedToday": 2300,
+        "avgProcessingTime": 0.8,
+        "successRate": 94.2,
+        "trend": "up",
+        "last24Hours": [
+          { "timestamp": "00:00", "value": 94.1 },
+          { "timestamp": "04:00", "value": 94.5 },
+          { "timestamp": "08:00", "value": 94.8 },
+          { "timestamp": "12:00", "value": 94.2 },
+          { "timestamp": "16:00", "value": 94.0 },
+          { "timestamp": "20:00", "value": 94.2 }
+        ],
+        "last7Days": [
+          { "timestamp": "2024-09-24", "value": 93.8 },
+          { "timestamp": "2024-09-25", "value": 94.1 },
+          { "timestamp": "2024-09-26", "value": 94.2 },
+          { "timestamp": "2024-09-27", "value": 94.5 },
+          { "timestamp": "2024-09-28", "value": 94.2 },
+          { "timestamp": "2024-09-29", "value": 94.4 },
+          { "timestamp": "2024-09-30", "value": 94.2 }
+        ],
+        "resourceUsage": {
+          "cpu": 45,
+          "memory": 38,
+          "storage": 22,
+          "bandwidth": 12.8
+        },
+        "sla": {
+          "availability": 98.8,
+          "responseTime": 800,
+          "errorRate": 5.8,
+          "throughput": 320,
+          "compliance": "yellow"
+        },
+        "alerts": 2,
+        "warningsCount": 5
+      },
+      "configuration": {
+        "model": "TitleValidatorV3",
+        "threshold": 0.85,
+        "batchSize": 50
+      },
+      "roi": "$2.3M/year",
+      "costSavings": "85% automation",
+      "learningMetrics": {
+        "learningVelocity": 0.87,
+        "adaptability": 0.92,
+        "knowledgeTransfer": 0.78,
+        "errorReduction": 0.65,
+        "humanFeedbackIncorporation": 0.89
+      },
+      "crossProjectPerformance": {
+        "projectsUsed": 23,
+        "averageImpact": 0.73,
+        "successRate": 0.91,
+        "commonUseCase": "E-commerce title optimization and policy compliance"
+      },
+      "collaboration": {
+        "worksWellWith": ["Smart Product Categorizer", "Content Validator", "Policy Checker"],
+        "conflictsWith": [],
+        "handoffEfficiency": 0.85,
+        "teamImpact": 0.78
+      },
+      "explainability": {
+        "decisionTransparency": 0.88,
+        "assumptionClarity": 0.82,
+        "confidenceCalibration": 0.91,
+        "humanInterpretability": 0.86
+      }
+    },
+    {
+      "id": "workflow-orchestrator",
+      "name": "Smart Workflow Manager",
+      "type": "orchestrator",
+      "description": "I help teams coordinate complex annotation projects 10x faster by automatically managing task routing, quality checks, and deadline tracking, eliminating project bottlenecks.",
+      "icon": "Brain",
+      "status": "active",
+      "featured": true,
+      "rating": 5.0,
+      "uses": 3421,
+      "downloads": 15642,
+      "capabilities": [
+        {
+          "name": "Agent Coordination",
+          "description": "Manages communication between all agents",
+          "icon": "Users",
+          "performance": {
+            "speed": 2000,
+            "accuracy": 99.9
+          }
+        },
+        {
+          "name": "Workflow Planning",
+          "description": "Creates optimal execution plans",
+          "icon": "GitBranch",
+          "performance": {
+            "speed": 50,
+            "accuracy": 94
+          }
+        },
+        {
+          "name": "Error Recovery",
+          "description": "Handles failures and retries gracefully",
+          "icon": "Shield",
+          "performance": {
+            "speed": 100,
+            "accuracy": 98
+          }
+        }
+      ],
+      "integrations": {
+        "inputs": ["All Agent Outputs", "System Status", "User Requests"],
+        "outputs": ["Workflow Plans", "Execution Status", "Reports"],
+        "linkedRubrics": ["all"]
+      },
+      "performance": {
+        "uptime": 99.99,
+        "processedToday": 3421,
+        "avgProcessingTime": 0.1,
+        "successRate": 99.5,
+        "trend": "up",
+        "last24Hours": [
+          { "timestamp": "00:00", "value": 99.5 },
+          { "timestamp": "04:00", "value": 99.6 },
+          { "timestamp": "08:00", "value": 99.5 },
+          { "timestamp": "12:00", "value": 99.7 },
+          { "timestamp": "16:00", "value": 99.5 },
+          { "timestamp": "20:00", "value": 99.5 }
+        ],
+        "last7Days": [
+          { "timestamp": "2024-09-24", "value": 99.3 },
+          { "timestamp": "2024-09-25", "value": 99.4 },
+          { "timestamp": "2024-09-26", "value": 99.5 },
+          { "timestamp": "2024-09-27", "value": 99.6 },
+          { "timestamp": "2024-09-28", "value": 99.5 },
+          { "timestamp": "2024-09-29", "value": 99.5 },
+          { "timestamp": "2024-09-30", "value": 99.5 }
+        ],
+        "resourceUsage": {
+          "cpu": 25,
+          "memory": 30,
+          "storage": 15,
+          "bandwidth": 8.2
+        },
+        "sla": {
+          "availability": 99.99,
+          "responseTime": 100,
+          "errorRate": 0.5,
+          "throughput": 450,
+          "compliance": "green"
+        },
+        "alerts": 0,
+        "warningsCount": 1
+      },
+      "configuration": {
+        "model": "OrchestratorV4",
+        "threshold": 0.99,
+        "batchSize": 1000
+      },
+      "roi": "$125K/month",
+      "costSavings": "85% efficiency gain"
+    },
+    {
+      "id": "brand-compliance",
+      "name": "Brand Compliance Checker",
+      "type": "quality",
+      "description": "Validates brand authenticity and compliance with marketplace brand protection policies",
+      "icon": "Shield",
+      "status": "active",
+      "rating": 4.8,
+      "uses": 1850,
+      "capabilities": [
+        {
+          "name": "Brand Authorization Check",
+          "description": "Verifies seller authorization for brand products",
+          "icon": "Shield",
+          "performance": {
+            "speed": 90,
+            "accuracy": 97.8
+          }
+        },
+        {
+          "name": "Trademark Violation Detection",
+          "description": "Identifies potential trademark infringements",
+          "icon": "AlertTriangle",
+          "performance": {
+            "speed": 150,
+            "accuracy": 95.2
+          }
+        },
+        {
+          "name": "Product Authenticity Scoring",
+          "description": "Scores product authenticity based on multiple factors",
+          "icon": "CheckCircle",
+          "performance": {
+            "speed": 120,
+            "accuracy": 94.6
+          }
+        }
+      ],
+      "integrations": {
+        "inputs": ["Brand Registry", "Product Details", "Seller Information"],
+        "outputs": ["Compliance Score", "Brand Flags", "Risk Assessment"],
+        "linkedRubrics": ["brand-protection", "trademark-compliance"]
+      },
+      "performance": {
+        "uptime": 99.1,
+        "processedToday": 1850,
+        "avgProcessingTime": 3.2,
+        "successRate": 96.2,
+        "trend": "up",
+        "last24Hours": [
+          { "timestamp": "00:00", "value": 96.1 },
+          { "timestamp": "04:00", "value": 96.3 },
+          { "timestamp": "08:00", "value": 96.2 },
+          { "timestamp": "12:00", "value": 96.4 },
+          { "timestamp": "16:00", "value": 96.2 },
+          { "timestamp": "20:00", "value": 96.2 }
+        ],
+        "last7Days": [
+          { "timestamp": "2024-09-24", "value": 95.9 },
+          { "timestamp": "2024-09-25", "value": 96.0 },
+          { "timestamp": "2024-09-26", "value": 96.2 },
+          { "timestamp": "2024-09-27", "value": 96.3 },
+          { "timestamp": "2024-09-28", "value": 96.2 },
+          { "timestamp": "2024-09-29", "value": 96.1 },
+          { "timestamp": "2024-09-30", "value": 96.2 }
+        ],
+        "resourceUsage": {
+          "cpu": 55,
+          "memory": 48,
+          "storage": 25,
+          "bandwidth": 12.5
+        },
+        "sla": {
+          "availability": 99.1,
+          "responseTime": 3200,
+          "errorRate": 3.8,
+          "throughput": 95,
+          "compliance": "green"
+        },
+        "alerts": 2,
+        "warningsCount": 3
+      },
+      "configuration": {
+        "model": "BrandGuardianV2",
+        "threshold": 0.88,
+        "batchSize": 40
+      },
+      "roi": "$8.5M/year",
+      "costSavings": "92% automation"
+    },
+    {
+      "id": "image-quality",
+      "name": "Image Quality Validator",
+      "type": "processing",
+      "description": "Ensures product images meet marketplace technical and quality standards",
+      "icon": "Eye",
+      "status": "active",
+      "rating": 4.6,
+      "uses": 8920,
+      "capabilities": [
+        {
+          "name": "Image Resolution Check",
+          "description": "Validates minimum resolution requirements (1000x1000px)",
+          "icon": "Settings",
+          "performance": {
+            "speed": 300,
+            "accuracy": 99.1
+          }
+        },
+        {
+          "name": "Background Analysis",
+          "description": "Ensures pure white backgrounds for main images",
+          "icon": "Filter",
+          "performance": {
+            "speed": 250,
+            "accuracy": 97.3
+          }
+        },
+        {
+          "name": "Product Coverage Detection",
+          "description": "Validates product occupies 85% of image frame",
+          "icon": "Target",
+          "performance": {
+            "speed": 180,
+            "accuracy": 95.8
+          }
+        }
+      ],
+      "integrations": {
+        "inputs": ["Product Images", "Marketplace Guidelines", "Category Requirements"],
+        "outputs": ["Quality Score", "Compliance Flags", "Improvement Suggestions"],
+        "linkedRubrics": ["image-standards", "visual-quality"]
+      },
+      "performance": {
+        "uptime": 98.7,
+        "processedToday": 8920,
+        "avgProcessingTime": 1.8,
+        "successRate": 97.4,
+        "trend": "up",
+        "last24Hours": [
+          { "timestamp": "00:00", "value": 97.2 },
+          { "timestamp": "04:00", "value": 97.5 },
+          { "timestamp": "08:00", "value": 97.4 },
+          { "timestamp": "12:00", "value": 97.6 },
+          { "timestamp": "16:00", "value": 97.4 },
+          { "timestamp": "20:00", "value": 97.4 }
+        ],
+        "last7Days": [
+          { "timestamp": "2024-09-24", "value": 97.1 },
+          { "timestamp": "2024-09-25", "value": 97.2 },
+          { "timestamp": "2024-09-26", "value": 97.4 },
+          { "timestamp": "2024-09-27", "value": 97.5 },
+          { "timestamp": "2024-09-28", "value": 97.4 },
+          { "timestamp": "2024-09-29", "value": 97.3 },
+          { "timestamp": "2024-09-30", "value": 97.4 }
+        ],
+        "resourceUsage": {
+          "cpu": 78,
+          "memory": 85,
+          "storage": 42,
+          "bandwidth": 25.8
+        },
+        "sla": {
+          "availability": 98.7,
+          "responseTime": 1800,
+          "errorRate": 2.6,
+          "throughput": 215,
+          "compliance": "green"
+        },
+        "alerts": 1,
+        "warningsCount": 2
+      },
+      "configuration": {
+        "model": "ImageQualityNetV3",
+        "threshold": 0.9,
+        "batchSize": 60
+      },
+      "roi": "$4.2M/year",
+      "costSavings": "78% reduction in manual review"
+    },
+    {
+      "id": "price-intelligence",
+      "name": "Price Intelligence Engine",
+      "type": "processing",
+      "description": "Analyzes pricing strategies and competitive positioning for marketplace",
+      "icon": "DollarSign",
+      "status": "active",
+      "featured": true,
+      "rating": 4.8,
+      "uses": 6750,
+      "capabilities": [
+        {
+          "name": "Competitive Price Analysis",
+          "description": "Monitors competitor pricing in real-time",
+          "icon": "BarChart3",
+          "performance": {
+            "speed": 400,
+            "accuracy": 96.4
+          }
+        },
+        {
+          "name": "Price Optimization",
+          "description": "Suggests optimal pricing strategies",
+          "icon": "TrendingUp",
+          "performance": {
+            "speed": 200,
+            "accuracy": 94.7
+          }
+        },
+        {
+          "name": "Market Position Scoring",
+          "description": "Evaluates competitive positioning",
+          "icon": "Target",
+          "performance": {
+            "speed": 150,
+            "accuracy": 97.2
+          }
+        }
+      ],
+      "integrations": {
+        "inputs": ["Market Data", "Competitor Prices", "Historical Trends"],
+        "outputs": ["Price Recommendations", "Market Analysis", "Positioning Score"],
+        "linkedRubrics": ["pricing-accuracy", "market-analysis"]
+      },
+      "performance": {
+        "uptime": 99.3,
+        "processedToday": 6750,
+        "avgProcessingTime": 2.4,
+        "successRate": 95.8,
+        "trend": "up",
+        "last24Hours": [
+          { "timestamp": "00:00", "value": 95.6 },
+          { "timestamp": "04:00", "value": 95.9 },
+          { "timestamp": "08:00", "value": 95.8 },
+          { "timestamp": "12:00", "value": 96.0 },
+          { "timestamp": "16:00", "value": 95.8 },
+          { "timestamp": "20:00", "value": 95.8 }
+        ],
+        "last7Days": [
+          { "timestamp": "2024-09-24", "value": 95.5 },
+          { "timestamp": "2024-09-25", "value": 95.6 },
+          { "timestamp": "2024-09-26", "value": 95.8 },
+          { "timestamp": "2024-09-27", "value": 95.9 },
+          { "timestamp": "2024-09-28", "value": 95.8 },
+          { "timestamp": "2024-09-29", "value": 95.7 },
+          { "timestamp": "2024-09-30", "value": 95.8 }
+        ],
+        "resourceUsage": {
+          "cpu": 62,
+          "memory": 70,
+          "storage": 35,
+          "bandwidth": 18.2
+        },
+        "sla": {
+          "availability": 99.3,
+          "responseTime": 2400,
+          "errorRate": 4.2,
+          "throughput": 125,
+          "compliance": "green"
+        },
+        "alerts": 1,
+        "warningsCount": 2
+      },
+      "configuration": {
+        "model": "PriceOptimizerV4",
+        "threshold": 0.85,
+        "batchSize": 80
+      },
+      "roi": "$18M/year",
+      "costSavings": "65% faster pricing decisions"
+    },
+    {
+      "id": "medical-image-analyzer",
+      "name": "Medical Image Diagnostic Assistant",
+      "type": "processing",
+      "description": "I help radiologists and medical professionals diagnose conditions 4x faster by automatically analyzing medical images with 98.2% accuracy, flagging potential issues that need human expert review.",
+      "icon": "Eye",
+      "status": "active",
+      "featured": true,
+      "rating": 4.8,
+      "uses": 8534,
+      "downloads": 21847,
+      "capabilities": [
+        {
+          "name": "X-ray Analysis",
+          "description": "Detects abnormalities in chest X-rays and other radiographic images",
+          "icon": "Eye",
+          "performance": {
+            "speed": 145,
+            "accuracy": 98.2
+          }
+        },
+        {
+          "name": "CT Scan Processing",
+          "description": "Analyzes CT scans for potential diagnostic indicators",
+          "icon": "Brain",
+          "performance": {
+            "speed": 89,
+            "accuracy": 97.8
+          }
+        },
+        {
+          "name": "Urgent Case Flagging",
+          "description": "Automatically prioritizes cases requiring immediate attention",
+          "icon": "AlertTriangle",
+          "performance": {
+            "speed": 200,
+            "accuracy": 99.1
+          }
+        }
+      ],
+      "integrations": {
+        "inputs": ["DICOM Images", "Medical Metadata", "Patient History"],
+        "outputs": ["Diagnostic Suggestions", "Confidence Scores", "Priority Flags"],
+        "linkedRubrics": ["medical-accuracy", "diagnostic-speed", "safety-compliance"]
+      },
+      "performance": {
+        "uptime": 99.8,
+        "processedToday": 8534,
+        "avgProcessingTime": 1.2,
+        "successRate": 98.2,
+        "trend": "up",
+        "last24Hours": [
+          { "timestamp": "00:00", "value": 98.1 },
+          { "timestamp": "04:00", "value": 98.3 },
+          { "timestamp": "08:00", "value": 98.5 },
+          { "timestamp": "12:00", "value": 98.2 },
+          { "timestamp": "16:00", "value": 98.4 },
+          { "timestamp": "20:00", "value": 98.2 }
+        ],
+        "last7Days": [
+          { "timestamp": "2024-09-24", "value": 97.9 },
+          { "timestamp": "2024-09-25", "value": 98.1 },
+          { "timestamp": "2024-09-26", "value": 98.2 },
+          { "timestamp": "2024-09-27", "value": 98.4 },
+          { "timestamp": "2024-09-28", "value": 98.2 },
+          { "timestamp": "2024-09-29", "value": 98.3 },
+          { "timestamp": "2024-09-30", "value": 98.2 }
+        ],
+        "resourceUsage": {
+          "cpu": 68,
+          "memory": 82,
+          "storage": 55,
+          "bandwidth": 18.7
+        },
+        "sla": {
+          "availability": 99.8,
+          "responseTime": 1200,
+          "errorRate": 1.8,
+          "throughput": 145,
+          "compliance": "green"
+        },
+        "alerts": 0,
+        "warningsCount": 1
+      },
+      "configuration": {
+        "model": "MedicalVisionNet v3.1",
+        "threshold": 0.92,
+        "batchSize": 64
+      },
+      "roi": "$12M/year",
+      "costSavings": "400% diagnostic speed increase"
+    }
+  ],
+  "mockAgents": [
+    {
+      "id": "text-extractor",
+      "name": "Text Extraction Agent",
+      "type": "processing",
+      "description": "Extracts and processes text from various document formats with OCR capabilities",
+      "icon": "FileCheck",
+      "status": "active",
+      "capabilities": [
+        {
+          "name": "OCR Processing",
+          "description": "Optical character recognition for scanned documents",
+          "icon": "Eye",
+          "performance": {
+            "speed": 120,
+            "accuracy": 98.5
+          }
+        },
+        {
+          "name": "Layout Analysis",
+          "description": "Identifies document structure and sections",
+          "icon": "GitBranch",
+          "performance": {
+            "speed": 200,
+            "accuracy": 95
+          }
+        },
+        {
+          "name": "Language Detection",
+          "description": "Automatically detects document language",
+          "icon": "Search",
+          "performance": {
+            "speed": 500,
+            "accuracy": 99.2
+          }
+        }
+      ],
+      "integrations": {
+        "inputs": ["PDF", "DOCX", "Images"],
+        "outputs": ["Structured Text", "Metadata", "Sections"],
+        "linkedRubrics": ["accuracy-rubric", "speed-rubric"]
+      },
+      "performance": {
+        "uptime": 99.8,
+        "processedToday": 15420,
+        "avgProcessingTime": 2.3,
+        "successRate": 97.5
+      },
+      "configuration": {
+        "model": "TextractorV3",
+        "threshold": 0.85,
+        "batchSize": 50
+      }
+    },
+    {
+      "id": "quality-validator",
+      "name": "Quality Validation Agent",
+      "type": "quality",
+      "description": "Validates annotation quality against defined rubrics and standards",
+      "icon": "Shield",
+      "status": "active",
+      "capabilities": [
+        {
+          "name": "Accuracy Validation",
+          "description": "Checks annotation accuracy against ground truth",
+          "icon": "Target",
+          "performance": {
+            "speed": 300,
+            "accuracy": 99.5
+          }
+        },
+        {
+          "name": "Consistency Check",
+          "description": "Ensures consistent labeling across similar items",
+          "icon": "GitBranch",
+          "performance": {
+            "speed": 250,
+            "accuracy": 97
+          }
+        },
+        {
+          "name": "Completeness Audit",
+          "description": "Verifies all required fields are annotated",
+          "icon": "CheckCircle",
+          "performance": {
+            "speed": 400,
+            "accuracy": 100
+          }
+        }
+      ],
+      "integrations": {
+        "inputs": ["Annotations", "Guidelines", "Historical Data"],
+        "outputs": ["Quality Scores", "Validation Reports", "Feedback"],
+        "linkedRubrics": ["accuracy-rubric", "compliance-rubric"]
+      },
+      "performance": {
+        "uptime": 99.9,
+        "processedToday": 8934,
+        "avgProcessingTime": 1.2,
+        "successRate": 98.7
+      },
+      "configuration": {
+        "model": "QualityNetV2",
+        "threshold": 0.95,
+        "batchSize": 100
+      }
+    },
+    {
+      "id": "performance-optimizer",
+      "name": "Performance Optimization Agent",
+      "type": "processing",
+      "description": "Optimizes workflow performance and identifies bottlenecks",
+      "icon": "Zap",
+      "status": "active",
+      "capabilities": [
+        {
+          "name": "Bottleneck Detection",
+          "description": "Identifies processing bottlenecks in real-time",
+          "icon": "AlertTriangle",
+          "performance": {
+            "speed": 500,
+            "accuracy": 92
+          }
+        },
+        {
+          "name": "Load Balancing",
+          "description": "Distributes tasks optimally across resources",
+          "icon": "Activity",
+          "performance": {
+            "speed": 1000,
+            "accuracy": 95
+          }
+        },
+        {
+          "name": "Predictive Scaling",
+          "description": "Predicts resource needs and scales proactively",
+          "icon": "BarChart3",
+          "performance": {
+            "speed": 100,
+            "accuracy": 88
+          }
+        }
+      ],
+      "integrations": {
+        "inputs": ["Performance Metrics", "Task Queue", "Resource Status"],
+        "outputs": ["Optimization Plans", "Alerts", "Scaling Requests"],
+        "linkedRubrics": ["speed-rubric"]
+      },
+      "performance": {
+        "uptime": 100,
+        "processedToday": 45000,
+        "avgProcessingTime": 0.5,
+        "successRate": 96.3
+      },
+      "configuration": {
+        "model": "OptimizerAI",
+        "threshold": 0.8,
+        "batchSize": 200
+      }
+    },
+    {
+      "id": "workflow-orchestrator-basic",
+      "name": "Master Workflow Orchestrator",
+      "type": "orchestrator",
+      "description": "Coordinates all agents and manages end-to-end workflow execution",
+      "icon": "Brain",
+      "status": "active",
+      "capabilities": [
+        {
+          "name": "Agent Coordination",
+          "description": "Manages communication between all agents",
+          "icon": "Users",
+          "performance": {
+            "speed": 2000,
+            "accuracy": 99.9
+          }
+        },
+        {
+          "name": "Workflow Planning",
+          "description": "Creates optimal execution plans",
+          "icon": "GitBranch",
+          "performance": {
+            "speed": 50,
+            "accuracy": 94
+          }
+        },
+        {
+          "name": "Error Recovery",
+          "description": "Handles failures and retries gracefully",
+          "icon": "Shield",
+          "performance": {
+            "speed": 100,
+            "accuracy": 98
+          }
+        }
+      ],
+      "integrations": {
+        "inputs": ["All Agent Outputs", "System Status", "User Requests"],
+        "outputs": ["Workflow Plans", "Execution Status", "Reports"],
+        "linkedRubrics": ["all"]
+      },
+      "performance": {
+        "uptime": 99.99,
+        "processedToday": 3421,
+        "avgProcessingTime": 0.1,
+        "successRate": 99.5
+      },
+      "configuration": {
+        "model": "OrchestratorV4",
+        "threshold": 0.99,
+        "batchSize": 1000
+      }
+    }
+  ],
+  "mockQualityAgents": [
+    {
+      "id": "consistency-monitor",
+      "name": "Consistency Monitor",
+      "validationFunction": "cross_annotation_consistency_check",
+      "description": "Monitors annotation consistency across similar data points",
+      "triggeredBy": ["annotation-complete", "batch-complete"],
+      "qualityChecks": [
+        {
+          "name": "Label Consistency",
+          "type": "automated",
+          "frequency": "Per annotation"
+        },
+        {
+          "name": "Format Validation",
+          "type": "automated",
+          "frequency": "Real-time"
+        },
+        {
+          "name": "Cross-reference Check",
+          "type": "hybrid",
+          "frequency": "Hourly"
+        }
+      ]
+    },
+    {
+      "id": "compliance-checker",
+      "name": "Compliance Verification Agent",
+      "validationFunction": "regulatory_compliance_validation",
+      "description": "Ensures all annotations meet regulatory requirements",
+      "triggeredBy": ["pre-submission", "audit-request"],
+      "qualityChecks": [
+        {
+          "name": "HIPAA Compliance",
+          "type": "automated",
+          "frequency": "Per record"
+        },
+        {
+          "name": "Data Privacy Check",
+          "type": "automated",
+          "frequency": "Real-time"
+        },
+        {
+          "name": "Audit Trail Verification",
+          "type": "manual",
+          "frequency": "Daily"
+        }
+      ]
+    }
+  ]
+}

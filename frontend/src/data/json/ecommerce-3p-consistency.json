@@ -1,0 +1,280 @@
+{
+  "id": "ecommerce-3p-consistency",
+  "name": "E-commerce Company 3P Consistency Evaluation",
+  "description": "Product listing consistency and compliance verification with marketplace standards - Real project data with $33M annual savings",
+  "industry": "E-commerce",
+  "complexity": "Medium",
+  "isRealProject": true,
+  "businessMetrics": {
+    "timeReduction": "73% (45 min → 15 min)",
+    "costSavings": "$33M annually",
+    "accuracyTarget": "96% (up from 87%)",
+    "throughputIncrease": "180% (127 → 356 products/day)",
+    "automationLevel": "73% overall"
+  },
+  "workflow": {
+    "totalDuration": 15,
+    "expectedAgents": 10,
+    "expectedSteps": 5,
+    "estimatedTime": "15 min",
+    "accuracy": "96%",
+    "steps": [
+      {
+        "name": "Data Preparation",
+        "type": "processing",
+        "duration": 2,
+        "automationLevel": 95,
+        "agents": [
+          { "name": "Document Parser AI", "type": "ai", "status": "active" },
+          { "name": "Schema Validator AI", "type": "ai", "status": "active" },
+          { "name": "Data Quality Specialist", "type": "human", "status": "idle" }
+        ],
+        "inputs": ["Product listings", "Consistency guidelines"],
+        "outputs": ["Structured product data", "Validation reports"],
+        "currentTask": "Processing 1,247 product consistency rules",
+        "queueSize": 23
+      },
+      {
+        "name": "Annotation Execution",
+        "type": "analysis",
+        "duration": 8,
+        "automationLevel": 70,
+        "agents": [
+          { "name": "Consistency Checker AI", "type": "ai", "status": "processing" },
+          { "name": "Pattern Matcher AI", "type": "ai", "status": "active" },
+          { "name": "Electronics Specialist", "type": "human", "status": "active" },
+          { "name": "Customer Experience Reviewer", "type": "human", "status": "processing" }
+        ],
+        "inputs": ["Structured product data"],
+        "outputs": ["Consistency scores", "Flagged items"],
+        "currentTask": "Checking 847 products against consistency rules",
+        "queueSize": 67
+      },
+      {
+        "name": "Quality Control",
+        "type": "validation",
+        "duration": 3,
+        "automationLevel": 85,
+        "agents": [
+          { "name": "Quality Validator AI", "type": "ai", "status": "active" },
+          { "name": "Quality Auditor", "type": "human", "status": "active" }
+        ],
+        "inputs": ["Consistency scores", "Flagged items"],
+        "outputs": ["Quality metrics", "Approved annotations"],
+        "currentTask": "Validating 127 flagged consistency issues",
+        "queueSize": 15
+      },
+      {
+        "name": "Review & Approval",
+        "type": "review",
+        "duration": 1,
+        "automationLevel": 60,
+        "agents": [
+          { "name": "Report Generator AI", "type": "ai", "status": "active" },
+          { "name": "Compliance Officer", "type": "human", "status": "processing" },
+          { "name": "Process Coordinator", "type": "human", "status": "active" }
+        ],
+        "inputs": ["Quality metrics", "Approved annotations"],
+        "outputs": ["Summary reports", "Final approvals"],
+        "currentTask": "Reviewing 23 complex edge cases",
+        "queueSize": 8
+      },
+      {
+        "name": "Delivery",
+        "type": "output",
+        "duration": 1,
+        "automationLevel": 80,
+        "agents": [
+          { "name": "Report Generator AI", "type": "ai", "status": "active" },
+          { "name": "Process Coordinator", "type": "human", "status": "idle" }
+        ],
+        "inputs": ["Summary reports", "Final approvals"],
+        "outputs": ["P0 metrics", "Quality reports", "Consistency evaluations"],
+        "currentTask": "Formatting deliverables for client",
+        "queueSize": 2
+      }
+    ]
+  },
+  "extractedSections": {
+    "workflowSteps": [
+      {
+        "id": "workflow-1",
+        "type": "workflow",
+        "title": "Data Preparation (2 minutes, 95% automated)",
+        "content": "Parse product listings and validate data structure. AI agents handle routine parsing, humans validate complex cases requiring judgment.",
+        "sourcePage": 4,
+        "confidence": 0.94,
+        "validated": true,
+        "guidelineQuote": "Consistency evaluation requires fact-checkable content such as product specifications",
+        "rationale": "Foundation stage ensuring data quality for downstream consistency checks"
+      },
+      {
+        "id": "workflow-2",
+        "type": "workflow",
+        "title": "Annotation Execution (8 minutes, 70% automated)",
+        "content": "Check product listings against consistency rules. AI identifies patterns, humans review flagged items and edge cases.",
+        "sourcePage": 6,
+        "confidence": 0.89,
+        "validated": true,
+        "guidelineQuote": "Evaluate consistency of responses for customer shopping experience",
+        "rationale": "Core processing stage where most consistency violations are detected"
+      },
+      {
+        "id": "workflow-3",
+        "type": "workflow",
+        "title": "Quality Control (3 minutes, 85% automated)",
+        "content": "Validate annotations meet quality thresholds. AI performs automated checks, humans spot-check samples.",
+        "sourcePage": 8,
+        "confidence": 0.92,
+        "validated": true,
+        "guidelineQuote": "Quality metrics reporting requires validated consistency scores",
+        "rationale": "Quality assurance step ensuring output meets business standards"
+      },
+      {
+        "id": "workflow-4",
+        "type": "workflow",
+        "title": "Review & Approval (1 minute, 60% automated)",
+        "content": "Final review of flagged cases and batch approval. AI prepares summary reports, humans make final decisions.",
+        "sourcePage": 10,
+        "confidence": 0.91,
+        "validated": true,
+        "guidelineQuote": "Offline evaluation and RCA requires human oversight of AI decisions",
+        "rationale": "Human oversight ensures complex edge cases are properly handled"
+      },
+      {
+        "id": "workflow-5",
+        "type": "workflow",
+        "title": "Delivery (1 minute, 80% automated)",
+        "content": "Format and deliver consistency evaluation results. AI handles report generation, humans confirm delivery.",
+        "sourcePage": 12,
+        "confidence": 0.9,
+        "validated": true,
+        "guidelineQuote": "Results used for P0 metrics reporting and quality evaluation",
+        "rationale": "Final stage ensuring proper formatting and delivery of results"
+      }
+    ],
+    "qualityRequirements": [
+      {
+        "id": "quality-1",
+        "type": "quality",
+        "title": "Fact-Checkable Content Requirement",
+        "content": "All evaluated content must have verifiable product specifications or information",
+        "sourcePage": 5,
+        "confidence": 0.96,
+        "validated": true,
+        "guidelineQuote": "Answer must have fact-checkable content, such as product specification",
+        "rationale": "Fundamental requirement ensuring consistency evaluation is based on verifiable data"
+      },
+      {
+        "id": "quality-2",
+        "type": "quality",
+        "title": "Customer Experience Focus",
+        "content": "Evaluate consistency from customer shopping experience perspective",
+        "sourcePage": 3,
+        "confidence": 0.93,
+        "validated": true,
+        "guidelineQuote": "Imagine customer interacting with AI technology for shopping experience",
+        "rationale": "Customer-centric approach ensures practical relevance of consistency checks"
+      },
+      {
+        "id": "quality-3",
+        "type": "quality",
+        "title": "P0 Metrics Compliance",
+        "content": "Results must support P0 metrics reporting and quality evaluation requirements",
+        "sourcePage": 1,
+        "confidence": 0.91,
+        "validated": true,
+        "guidelineQuote": "Data used for P0 metrics reporting and offline evaluation",
+        "rationale": "Business requirement ensuring output supports critical performance metrics"
+      }
+    ],
+    "agentRequirements": [
+      {
+        "id": "agent-1",
+        "type": "agent",
+        "title": "Document Parser AI",
+        "content": "Extracts and structures product data from listings, handles standard formatting patterns",
+        "sourcePage": 4,
+        "confidence": 0.92,
+        "validated": true,
+        "guidelineQuote": "Process product specifications and information from listings",
+        "rationale": "Automated parsing handles 95% of standard product data extraction"
+      },
+      {
+        "id": "agent-2",
+        "type": "agent",
+        "title": "Consistency Checker AI",
+        "content": "Validates product information consistency using learned patterns and rules",
+        "sourcePage": 6,
+        "confidence": 0.89,
+        "validated": true,
+        "guidelineQuote": "Evaluate consistency of responses for shopping experience",
+        "rationale": "Core AI agent that identifies consistency violations automatically"
+      },
+      {
+        "id": "agent-3",
+        "type": "agent",
+        "title": "Electronics Category Specialist (Human)",
+        "content": "Reviews complex electronics products requiring domain expertise and judgment",
+        "sourcePage": 9,
+        "confidence": 0.95,
+        "validated": true,
+        "guidelineQuote": "Human oversight required for complex product categories",
+        "rationale": "Domain expertise needed for technical product specifications"
+      },
+      {
+        "id": "agent-4",
+        "type": "agent",
+        "title": "Compliance Officer (Human)",
+        "content": "Ensures consistency evaluations meet regulatory and marketplace requirements",
+        "sourcePage": 11,
+        "confidence": 0.93,
+        "validated": true,
+        "guidelineQuote": "Compliance with marketplace standards and regulations",
+        "rationale": "Legal and regulatory compliance requires human judgment"
+      }
+    ],
+    "businessRequirements": [
+      {
+        "id": "requirement-1",
+        "type": "requirement",
+        "title": "Processing Capacity: 356 products per day",
+        "content": "System must handle 356 products daily (up from 127 manual baseline)",
+        "sourcePage": 2,
+        "confidence": 0.94,
+        "validated": true,
+        "guidelineQuote": "Scale evaluation capacity for marketplace volume requirements",
+        "rationale": "Business scalability requirement for production deployment"
+      },
+      {
+        "id": "requirement-2",
+        "type": "requirement",
+        "title": "Cost Reduction: $33M annually",
+        "content": "Achieve 73% cost reduction through automation (from $45M to $12M annually)",
+        "sourcePage": 14,
+        "confidence": 0.92,
+        "validated": true,
+        "guidelineQuote": "Cost optimization through automated consistency evaluation",
+        "rationale": "Financial justification for AI automation investment"
+      },
+      {
+        "id": "requirement-3",
+        "type": "requirement",
+        "title": "Quality Improvement: 96% accuracy target",
+        "content": "Maintain 96% accuracy while increasing speed and reducing costs",
+        "sourcePage": 8,
+        "confidence": 0.9,
+        "validated": true,
+        "guidelineQuote": "Quality metrics must meet or exceed manual evaluation standards",
+        "rationale": "Quality cannot be compromised for efficiency gains"
+      }
+    ]
+  },
+  "metadata": {
+    "sourcePage": 15,
+    "confidence": 0.92,
+    "textLength": 13108,
+    "guidelineQuote": "3P Consistency Evaluation SOP provides instructions for AI Trainers to evaluate consistency of responses",
+    "extractionDate": "2024-09-28"
+  }
+}

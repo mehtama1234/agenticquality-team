@@ -1,0 +1,162 @@
+{
+  "agents": [
+    {
+      "id": "AG-001",
+    "name": "Medical Image Classifier",
+    "category": "vision",
+    "description": "Classifies medical images with domain-specific accuracy",
+    "status": "active",
+    "accuracy": 94.2,
+    "throughput": 847,
+    "lastUsed": "2 min ago",
+    "icon": "Eye",
+    "capabilities": [
+      "X-ray Classification",
+      "CT Scan Analysis",
+      "MRI Processing"
+    ],
+    "contract": {
+      "inputTypes": [
+        "DICOM",
+        "PNG",
+        "JPG"
+      ],
+      "outputFormat": "Classification with confidence scores",
+      "sla": {
+        "maxLatency": "150ms",
+        "minAccuracy": 90,
+        "uptime": 99.9
+      }
+    },
+    "performance": {
+      "currentLoad": 72,
+      "responseTime": 145,
+      "errorRate": 2.1,
+      "trend": "up",
+      "alertCount": 0,
+      "processedToday": 1847
+    }
+  },
+  {
+    "id": "AG-007",
+    "name": "Clinical NLP Processor",
+    "category": "nlp",
+    "description": "Extracts clinical information from medical texts",
+    "status": "active",
+    "accuracy": 91.8,
+    "throughput": 1243,
+    "lastUsed": "5 min ago",
+    "icon": "FileText",
+    "capabilities": [
+      "Entity Extraction",
+      "Clinical Coding",
+      "Symptom Recognition"
+    ],
+    "contract": {
+      "inputTypes": [
+        "Text",
+        "PDF",
+        "DOCX"
+      ],
+      "outputFormat": "Structured clinical data",
+      "sla": {
+        "maxLatency": "80ms",
+        "minAccuracy": 88,
+        "uptime": 99.5
+      }
+    },
+    "performance": {
+      "currentLoad": 58,
+      "responseTime": 75,
+      "errorRate": 4.2,
+      "trend": "stable",
+      "alertCount": 1,
+      "processedToday": 2243
+    }
+  },
+  {
+    "id": "AG-012",
+    "name": "Speech Transcription Engine",
+    "category": "speech",
+    "description": "High-accuracy speech-to-text with medical terminology",
+    "status": "training",
+    "accuracy": 96.7,
+    "throughput": 312,
+    "lastUsed": "1 hour ago",
+    "icon": "Mic",
+    "capabilities": [
+      "Real-time Transcription",
+      "Speaker Diarization",
+      "Medical Terms"
+    ],
+    "contract": {
+      "inputTypes": [
+        "WAV",
+        "MP3",
+        "FLAC"
+      ],
+      "outputFormat": "Timestamped transcription",
+      "sla": {
+        "maxLatency": "200ms",
+        "minAccuracy": 95,
+        "uptime": 99.0
+      }
+    }
+  },
+  {
+    "id": "AG-018",
+    "name": "Quality Assurance Monitor",
+    "category": "safety",
+    "description": "Monitors annotation quality and flags issues",
+    "status": "active",
+    "accuracy": 88.4,
+    "throughput": 2156,
+    "lastUsed": "30 sec ago",
+    "icon": "Shield",
+    "capabilities": [
+      "Quality Scoring",
+      "Anomaly Detection",
+      "Bias Detection"
+    ],
+    "contract": {
+      "inputTypes": [
+        "Annotations",
+        "Metadata"
+      ],
+      "outputFormat": "Quality scores and alerts",
+      "sla": {
+        "maxLatency": "50ms",
+        "minAccuracy": 85,
+        "uptime": 99.8
+      }
+    }
+  },
+  {
+    "id": "AG-024",
+    "name": "Workflow Orchestrator",
+    "category": "workflow",
+    "description": "Manages and optimizes annotation workflows",
+    "status": "active",
+    "accuracy": 92.1,
+    "throughput": 456,
+    "lastUsed": "1 min ago",
+    "icon": "Network",
+    "capabilities": [
+      "Task Routing",
+      "Load Balancing",
+      "Priority Management"
+    ],
+    "contract": {
+      "inputTypes": [
+        "Workflow Definitions",
+        "Task Metadata"
+      ],
+      "outputFormat": "Execution plans and status updates",
+      "sla": {
+        "maxLatency": "100ms",
+        "minAccuracy": 90,
+        "uptime": 99.9
+      }
+    }
+  ]
+}

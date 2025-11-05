@@ -1,0 +1,348 @@
+{
+  "categories": [
+    {
+      "id": "quality-requirements",
+      "name": "Quality Requirements",
+      "color": "#dc2626",
+      "priority": "critical",
+      "icon": "Target",
+      "description": "Quality thresholds and acceptance criteria"
+    },
+    {
+      "id": "workflow-steps",
+      "name": "Workflow Steps",
+      "color": "#ea580c",
+      "priority": "high",
+      "icon": "Workflow",
+      "description": "Sequential process steps and dependencies"
+    },
+    {
+      "id": "ai-requirements",
+      "name": "AI Agent Requirements",
+      "color": "#0ea5e9",
+      "priority": "high",
+      "icon": "Brain",
+      "description": "AI processing capabilities and configurations"
+    },
+    {
+      "id": "human-roles",
+      "name": "Human Roles",
+      "color": "#10b981",
+      "priority": "high",
+      "icon": "Users",
+      "description": "Human oversight and decision points"
+    },
+    {
+      "id": "compliance",
+      "name": "Compliance & Regulatory",
+      "color": "#7c3aed",
+      "priority": "critical",
+      "icon": "Shield",
+      "description": "Legal and regulatory requirements"
+    },
+    {
+      "id": "business-metrics",
+      "name": "Business Metrics",
+      "color": "#059669",
+      "priority": "medium",
+      "icon": "BarChart3",
+      "description": "KPIs and business impact measurements"
+    },
+    {
+      "id": "infrastructure",
+      "name": "Infrastructure",
+      "color": "#4338ca",
+      "priority": "medium",
+      "icon": "Database",
+      "description": "Technical infrastructure and deployment requirements"
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#be185d",
+      "priority": "critical",
+      "icon": "Lock",
+      "description": "Data security and access control requirements"
+    }
+  ],
+  "extractions": [
+    {
+      "id": "ext-1",
+      "text": "All diagnostic images must achieve minimum 98% accuracy rate when validated against ground truth",
+      "page": 1,
+      "categoryId": "quality-requirements",
+      "confidence": 96,
+      "timestamp": "2024-01-15T10:30:00Z",
+      "businessImpact": "Ensures patient safety and regulatory compliance",
+      "extractionType": "direct_quote",
+      "regulatoryFlag": "HIPAA",
+      "costImpact": 250000
+    },
+    {
+      "id": "ext-2",
+      "text": "Radiologist must review all AI-flagged cases within 2 hours during business hours",
+      "page": 1,
+      "categoryId": "human-roles",
+      "confidence": 94,
+      "timestamp": "2024-01-15T10:31:00Z",
+      "businessImpact": "Maintains quality standards while optimizing workflow efficiency",
+      "extractionType": "direct_quote",
+      "costImpact": 150000
+    },
+    {
+      "id": "ext-3",
+      "text": "AI agent must flag any case with confidence below 85% for human review",
+      "page": 1,
+      "categoryId": "ai-requirements",
+      "confidence": 98,
+      "timestamp": "2024-01-15T10:32:00Z",
+      "businessImpact": "Prevents false negatives and maintains diagnostic accuracy",
+      "extractionType": "inferred",
+      "costImpact": 180000
+    },
+    {
+      "id": "ext-4",
+      "text": "System must maintain 99.9% uptime during operational hours",
+      "page": 2,
+      "categoryId": "infrastructure",
+      "confidence": 92,
+      "timestamp": "2024-01-15T11:00:00Z",
+      "businessImpact": "Ensures continuous availability for critical healthcare operations",
+      "extractionType": "direct_quote",
+      "costImpact": 320000
+    },
+    {
+      "id": "ext-5",
+      "text": "All patient data must be encrypted both in transit and at rest using AES-256",
+      "page": 2,
+      "categoryId": "security",
+      "confidence": 99,
+      "timestamp": "2024-01-15T11:15:00Z",
+      "businessImpact": "Protects sensitive patient information and ensures HIPAA compliance",
+      "extractionType": "direct_quote",
+      "regulatoryFlag": "HIPAA",
+      "costImpact": 95000
+    },
+    {
+      "id": "ext-6",
+      "text": "Quality metrics must be reported daily to senior radiologists and weekly to administration",
+      "page": 2,
+      "categoryId": "business-metrics",
+      "confidence": 88,
+      "timestamp": "2024-01-15T11:30:00Z",
+      "businessImpact": "Enables continuous improvement and performance monitoring",
+      "extractionType": "inferred",
+      "costImpact": 45000
+    },
+    {
+      "id": "ext-7",
+      "text": "Workflow must support peak load of 500 concurrent image processing requests",
+      "page": 3,
+      "categoryId": "workflow-steps",
+      "confidence": 91,
+      "timestamp": "2024-01-15T12:00:00Z",
+      "businessImpact": "Ensures system can handle high-volume periods without degradation",
+      "extractionType": "derived",
+      "costImpact": 275000
+    },
+    {
+      "id": "ext-8",
+      "text": "All activities must comply with FDA guidelines for AI-assisted medical diagnosis",
+      "page": 3,
+      "categoryId": "compliance",
+      "confidence": 97,
+      "timestamp": "2024-01-15T12:15:00Z",
+      "businessImpact": "Ensures regulatory compliance for medical device operations",
+      "extractionType": "direct_quote",
+      "regulatoryFlag": "HIPAA",
+      "costImpact": 425000
+    },
+    {
+      "id": "ext-9",
+      "text": "Inter-rater agreement must maintain Cohen's Kappa > 0.8 across all diagnostic categories",
+      "page": 3,
+      "categoryId": "quality-requirements",
+      "confidence": 93,
+      "timestamp": "2024-01-15T12:30:00Z",
+      "businessImpact": "Ensures consistency in diagnostic interpretations",
+      "extractionType": "direct_quote",
+      "costImpact": 165000
+    },
+    {
+      "id": "ext-10",
+      "text": "Expert panel consensus required for cases with significant clinical implications",
+      "page": 4,
+      "categoryId": "human-roles",
+      "confidence": 89,
+      "timestamp": "2024-01-15T13:00:00Z",
+      "businessImpact": "Provides additional quality assurance for critical diagnoses",
+      "extractionType": "inferred",
+      "costImpact": 195000
+    },
+    {
+      "id": "ext-11",
+      "text": "AI model must be retrained quarterly with latest validated cases",
+      "page": 4,
+      "categoryId": "ai-requirements",
+      "confidence": 95,
+      "timestamp": "2024-01-15T13:15:00Z",
+      "businessImpact": "Maintains model accuracy and adapts to evolving medical standards",
+      "extractionType": "derived",
+      "costImpact": 220000
+    },
+    {
+      "id": "ext-12",
+      "text": "System must provide audit trail for all diagnostic decisions and workflow steps",
+      "page": 4,
+      "categoryId": "compliance",
+      "confidence": 96,
+      "timestamp": "2024-01-15T13:30:00Z",
+      "businessImpact": "Enables traceability and supports regulatory audits",
+      "extractionType": "direct_quote",
+      "regulatoryFlag": "HIPAA",
+      "costImpact": 125000
+    },
+    {
+      "id": "ext-13",
+      "text": "Performance metrics must include false positive/negative rates by diagnostic category",
+      "page": 5,
+      "categoryId": "business-metrics",
+      "confidence": 90,
+      "timestamp": "2024-01-15T14:00:00Z",
+      "businessImpact": "Enables targeted improvements in diagnostic accuracy",
+      "extractionType": "inferred",
+      "costImpact": 85000
+    },
+    {
+      "id": "ext-14",
+      "text": "Backup and disaster recovery procedures must ensure < 4 hour recovery time",
+      "page": 5,
+      "categoryId": "infrastructure",
+      "confidence": 87,
+      "timestamp": "2024-01-15T14:15:00Z",
+      "businessImpact": "Minimizes downtime impact on patient care operations",
+      "extractionType": "direct_quote",
+      "costImpact": 340000
+    },
+    {
+      "id": "ext-15",
+      "text": "Access controls must implement role-based permissions with least privilege principle",
+      "page": 5,
+      "categoryId": "security",
+      "confidence": 94,
+      "timestamp": "2024-01-15T14:30:00Z",
+      "businessImpact": "Protects sensitive data while enabling necessary workflow access",
+      "extractionType": "derived",
+      "costImpact": 115000
+    }
+  ],
+  "pageTemplates": [
+    {
+      "id": "medical-guidelines-page-1",
+      "pageNumber": 1,
+      "title": "Medical Imaging Quality Standards",
+      "contentType": "quality_specifications",
+      "extractionCount": 3,
+      "avgConfidence": 96,
+      "keyTopics": ["Diagnostic Accuracy", "AI-Human Collaboration", "Quality Thresholds"],
+      "regulatoryContext": ["HIPAA", "FDA Guidelines"]
+    },
+    {
+      "id": "medical-guidelines-page-2",
+      "pageNumber": 2,
+      "title": "Infrastructure and Security Requirements",
+      "contentType": "technical_specifications",
+      "extractionCount": 3,
+      "avgConfidence": 93,
+      "keyTopics": ["System Uptime", "Data Security", "Performance Monitoring"],
+      "regulatoryContext": ["HIPAA", "Data Protection"]
+    },
+    {
+      "id": "medical-guidelines-page-3",
+      "pageNumber": 3,
+      "title": "Workflow and Compliance Framework",
+      "contentType": "process_requirements",
+      "extractionCount": 3,
+      "avgConfidence": 94,
+      "keyTopics": ["Peak Load Handling", "FDA Compliance", "Quality Consistency"],
+      "regulatoryContext": ["FDA", "HIPAA"]
+    },
+    {
+      "id": "medical-guidelines-page-4",
+      "pageNumber": 4,
+      "title": "Expert Review and AI Model Management",
+      "contentType": "operational_procedures",
+      "extractionCount": 3,
+      "avgConfidence": 93,
+      "keyTopics": ["Expert Consensus", "Model Training", "Audit Trail"],
+      "regulatoryContext": ["HIPAA", "Quality Standards"]
+    },
+    {
+      "id": "medical-guidelines-page-5",
+      "pageNumber": 5,
+      "title": "Performance Metrics and Business Continuity",
+      "contentType": "business_requirements",
+      "extractionCount": 3,
+      "avgConfidence": 90,
+      "keyTopics": ["Performance Analytics", "Disaster Recovery", "Access Control"],
+      "regulatoryContext": ["Business Continuity", "Data Security"]
+    }
+  ],
+  "traceabilitySettings": {
+    "confidenceThresholds": {
+      "high": 95,
+      "medium": 85,
+      "low": 70
+    },
+    "extractionTypes": [
+      {
+        "id": "direct_quote",
+        "name": "Direct Quote",
+        "description": "Exact text from source document",
+        "color": "#16a34a"
+      },
+      {
+        "id": "inferred",
+        "name": "Inferred",
+        "description": "Logical interpretation of source content",
+        "color": "#ea580c"
+      },
+      {
+        "id": "derived",
+        "name": "Derived",
+        "description": "Conclusion drawn from multiple sources",
+        "color": "#7c3aed"
+      }
+    ],
+    "regulatoryFlags": [
+      {
+        "id": "HIPAA",
+        "name": "HIPAA",
+        "description": "Health Insurance Portability and Accountability Act",
+        "color": "#dc2626"
+      },
+      {
+        "id": "GDPR",
+        "name": "GDPR",
+        "description": "General Data Protection Regulation",
+        "color": "#0ea5e9"
+      },
+      {
+        "id": "SOX",
+        "name": "SOX",
+        "description": "Sarbanes-Oxley Act",
+        "color": "#059669"
+      }
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "lastUpdated": "2025-01-02",
+    "description": "Interface templates for enhanced traceability and guideline processing",
+    "totalCategories": 8,
+    "totalExtractions": 15,
+    "totalPages": 5,
+    "avgConfidence": 93,
+    "totalCostImpact": 2735000
+  }
+}

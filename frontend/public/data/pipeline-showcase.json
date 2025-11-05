@@ -1,0 +1,459 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2024-10-02T21:57:00Z",
+    "description": "Comprehensive pipeline showcase data extracted from TypeScript components",
+    "totalDataPoints": 500,
+    "categories": ["stages", "documents", "qualityRequirements", "workflowStages", "qualityRubrics"]
+  },
+  "enhancedDocumentProcessingStages": [
+    {
+      "id": "document-analysis",
+      "name": "Document Structure Analysis",
+      "shortName": "Analysis",
+      "description": "Extract and analyze document structure with confidence scoring",
+      "icon": "FileText",
+      "duration": "2.3s",
+      "backendFeatures": {
+        "agents": ["Document Parser", "Structure Analyzer"],
+        "outputMetrics": "847 sections, 12,000+ categories identified",
+        "confidence": 0.96
+      }
+    },
+    {
+      "id": "domain-intelligence",
+      "name": "Domain Intelligence Extraction",
+      "shortName": "Domain",
+      "description": "Extract domain-specific business rules and compliance patterns",
+      "icon": "Brain",
+      "duration": "15.7s",
+      "backendFeatures": {
+        "agents": ["E-commerce Specialist", "Compliance Analyzer", "Pattern Detector"],
+        "outputMetrics": "47 business rules, 23 compliance frameworks",
+        "confidence": 0.94
+      }
+    },
+    {
+      "id": "requirements-traceability",
+      "name": "Requirements & Traceability",
+      "shortName": "Requirements",
+      "description": "Extract and trace quality requirements from guidelines",
+      "icon": "Target",
+      "duration": "28.4s",
+      "backendFeatures": {
+        "agents": ["Quality Analyzer", "Risk Assessor", "Automation Evaluator"],
+        "outputMetrics": "89 requirements (67 automatable, 22 human-review)",
+        "confidence": 0.91
+      }
+    },
+    {
+      "id": "source-mapping",
+      "name": "Source Traceability Mapping",
+      "shortName": "Mapping",
+      "description": "Map all requirements to source locations with citations",
+      "icon": "Link",
+      "duration": "12.1s",
+      "backendFeatures": {
+        "agents": ["Traceability Engine", "Citation Validator"],
+        "outputMetrics": "312 source citations mapped across 89 requirements",
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "quality-framework",
+      "name": "Quality Framework",
+      "shortName": "Quality",
+      "description": "Build comprehensive quality rubrics and scoring systems",
+      "icon": "Shield",
+      "duration": "6s",
+      "backendFeatures": {
+        "agents": ["Rubric Generator", "Threshold Optimizer"],
+        "outputMetrics": "15 quality rubrics with automated thresholds",
+        "confidence": 0.93
+      }
+    },
+    {
+      "id": "team-composition",
+      "name": "Team Composition",
+      "shortName": "Team",
+      "description": "Identify roles and skills needed for annotation team",
+      "icon": "Users",
+      "duration": "5s",
+      "backendFeatures": {
+        "agents": ["Skills Analyzer", "Role Optimizer"],
+        "outputMetrics": "12 specialized roles with skill requirements",
+        "confidence": 0.89
+      }
+    },
+    {
+      "id": "ai-quality-agents",
+      "name": "AI & Quality Agents",
+      "shortName": "AI Agents",
+      "description": "Configure AI processing and quality validation agents",
+      "icon": "Cpu",
+      "duration": "7s",
+      "backendFeatures": {
+        "agents": ["Agent Configurator", "Pipeline Optimizer"],
+        "outputMetrics": "24 AI agents configured with quality checkpoints",
+        "confidence": 0.95
+      }
+    },
+    {
+      "id": "workflow-execution",
+      "name": "Workflow Execution",
+      "shortName": "Workflow",
+      "description": "Generate workflows with quality gates and checkpoints",
+      "icon": "Workflow",
+      "duration": "6s",
+      "backendFeatures": {
+        "agents": ["Workflow Generator", "Gate Optimizer"],
+        "outputMetrics": "9-step workflow with 6 quality gates",
+        "confidence": 0.92
+      }
+    },
+    {
+      "id": "business-impact",
+      "name": "Business Impact",
+      "shortName": "Impact",
+      "description": "Calculate ROI, time savings, and optimizations",
+      "icon": "TrendingUp",
+      "duration": "4s",
+      "backendFeatures": {
+        "agents": ["ROI Analyzer", "Performance Predictor"],
+        "outputMetrics": "$45M savings, 78% time reduction projected",
+        "confidence": 0.87
+      }
+    }
+  ],
+  "sampleDocuments": [
+    {
+      "id": "healthcare-radiology",
+      "name": "Medical_Radiology_Guidelines_v2.1.pdf",
+      "domain": "Healthcare",
+      "size": "2.4 MB",
+      "type": "Radiology Annotation",
+      "icon": "Building2",
+      "description": "Comprehensive guidelines for medical image annotation including X-rays, MRIs, and CT scans",
+      "version": "2.1",
+      "lastUpdated": "2024-03-15",
+      "changesSinceLastVersion": [
+        "Added CT scan annotation standards",
+        "Updated image quality requirements",
+        "New radiologist approval workflow"
+      ],
+      "relatedGuidelines": ["finance-kyc", "automotive-damage"],
+      "semanticTags": ["medical-imaging", "quality-control", "radiologist-workflow", "AI-assistance"],
+      "complianceFrameworks": ["HIPAA", "FDA-510k", "DICOM"],
+      "teamImpact": {
+        "radiologists": "New approval requirements",
+        "annotators": "Updated quality thresholds",
+        "reviewers": "Enhanced review criteria"
+      }
+    },
+    {
+      "id": "finance-kyc",
+      "name": "Financial_KYC_Document_Processing.pdf",
+      "domain": "Finance",
+      "size": "1.8 MB",
+      "type": "KYC Processing",
+      "icon": "Shield",
+      "description": "Know Your Customer document verification and data extraction requirements",
+      "version": "1.3",
+      "lastUpdated": "2024-02-28",
+      "changesSinceLastVersion": [
+        "Enhanced fraud detection criteria",
+        "New document types supported",
+        "Updated risk scoring model"
+      ],
+      "relatedGuidelines": ["healthcare-radiology", "retail-product"],
+      "semanticTags": ["identity-verification", "fraud-detection", "regulatory-compliance", "risk-assessment"],
+      "complianceFrameworks": ["KYC", "AML", "GDPR", "SOX"],
+      "teamImpact": {
+        "analysts": "New fraud indicators",
+        "reviewers": "Updated verification steps",
+        "compliance": "Enhanced reporting requirements"
+      }
+    },
+    {
+      "id": "retail-product",
+      "name": "Ecommerce_Product_Categorization.pdf",
+      "domain": "Retail",
+      "size": "3.1 MB",
+      "type": "Product Classification",
+      "icon": "BarChart3",
+      "description": "Product attribute extraction and categorization for e-commerce platforms",
+      "version": "3.0",
+      "lastUpdated": "2024-04-02",
+      "changesSinceLastVersion": [
+        "Major taxonomy restructure",
+        "New AI-powered categorization",
+        "Enhanced product image standards"
+      ],
+      "relatedGuidelines": ["automotive-damage", "healthcare-radiology"],
+      "semanticTags": ["product-taxonomy", "content-quality", "marketplace-compliance", "image-standards"],
+      "complianceFrameworks": ["FTC Guidelines", "Platform Policies", "Consumer Protection"],
+      "teamImpact": {
+        "catalogers": "New taxonomy structure",
+        "reviewers": "Updated quality criteria",
+        "merchants": "Enhanced listing requirements"
+      }
+    },
+    {
+      "id": "automotive-damage",
+      "name": "Vehicle_Damage_Assessment_Guide.pdf",
+      "domain": "Automotive",
+      "size": "4.2 MB",
+      "type": "Damage Assessment",
+      "icon": "Activity",
+      "description": "Vehicle damage identification and severity classification guidelines",
+      "version": "2.0",
+      "lastUpdated": "2024-04-10",
+      "changesSinceLastVersion": [
+        "Electric vehicle damage patterns",
+        "Advanced sensor integration",
+        "ML-enhanced severity scoring"
+      ],
+      "relatedGuidelines": ["finance-kyc", "retail-product"],
+      "semanticTags": ["damage-assessment", "vehicle-inspection", "insurance-claims", "severity-classification"],
+      "complianceFrameworks": ["Insurance Standards", "Safety Regulations", "Repair Guidelines"],
+      "teamImpact": {
+        "adjusters": "EV-specific damage criteria",
+        "inspectors": "New sensor technology",
+        "estimators": "Updated repair cost models"
+      }
+    }
+  ],
+  "qualityRequirements": [
+    {
+      "id": "req-001",
+      "title": "Product Title Accuracy",
+      "description": "Product titles must accurately describe the item without misleading information or keyword stuffing",
+      "category": "accuracy",
+      "priority": "critical",
+      "confidence": 0.96,
+      "automationLevel": 85,
+      "estimatedImpact": "~$2.3M annual savings through automated validation",
+      "implementationNotes": [
+        "AI model can detect 94% of misleading titles",
+        "Requires human review for brand trademark issues",
+        "Integration with existing catalog validation pipeline"
+      ],
+      "sourceTraces": [
+        {
+          "extractedElement": "Product titles must accurately describe the item",
+          "sourceDocument": "Amazon Marketplace Guidelines v3.2",
+          "pageNumber": 47,
+          "paragraph": "Section 4.2.1 - Product Information Standards",
+          "confidence": 0.98,
+          "extractionMethod": "Rule-based extraction + semantic validation",
+          "validationStatus": "validated",
+          "reviewerNotes": "Clear directive with measurable criteria"
+        }
+      ]
+    },
+    {
+      "id": "req-002",
+      "title": "Category Classification Consistency",
+      "description": "Products must be placed in the most specific appropriate category based on primary function",
+      "category": "consistency",
+      "priority": "high",
+      "confidence": 0.92,
+      "automationLevel": 78,
+      "estimatedImpact": "340% throughput increase (3.2K → 14K products/day)",
+      "implementationNotes": [
+        "ML model achieves 96.8% accuracy on test dataset",
+        "Handles 12,000+ category hierarchy",
+        "Escalates ambiguous cases to human reviewers"
+      ],
+      "sourceTraces": [
+        {
+          "extractedElement": "Products must be placed in the most specific appropriate category",
+          "sourceDocument": "Amazon Marketplace Guidelines v3.2",
+          "pageNumber": 23,
+          "paragraph": "Section 2.1.3 - Category Selection Criteria",
+          "confidence": 0.94,
+          "extractionMethod": "Hierarchical pattern matching",
+          "validationStatus": "validated"
+        }
+      ]
+    },
+    {
+      "id": "req-003",
+      "title": "Image Quality Standards",
+      "description": "Primary product images must be high resolution (1000x1000 min), white background, no text overlays",
+      "category": "compliance",
+      "priority": "high",
+      "confidence": 0.89,
+      "automationLevel": 95,
+      "estimatedImpact": "92% time reduction in image review process",
+      "implementationNotes": [
+        "Computer vision model validates technical requirements",
+        "Automated background color detection",
+        "Text overlay detection with 98% accuracy"
+      ],
+      "sourceTraces": [
+        {
+          "extractedElement": "Primary product images must be high resolution (1000x1000 minimum)",
+          "sourceDocument": "Amazon Marketplace Guidelines v3.2",
+          "pageNumber": 156,
+          "paragraph": "Section 8.4.1 - Image Technical Requirements",
+          "confidence": 0.99,
+          "extractionMethod": "Technical specification extraction",
+          "validationStatus": "validated"
+        }
+      ]
+    }
+  ],
+  "workflowStages": [
+    {
+      "id": "input",
+      "name": "Data Input",
+      "hasGate": false
+    },
+    {
+      "id": "ai-process",
+      "name": "AI Processing",
+      "hasGate": true,
+      "threshold": 95
+    },
+    {
+      "id": "quality-check",
+      "name": "Quality Gate",
+      "hasGate": true,
+      "threshold": 90
+    },
+    {
+      "id": "human-review",
+      "name": "Human Review",
+      "hasGate": false
+    },
+    {
+      "id": "final-validation",
+      "name": "Final Validation",
+      "hasGate": true,
+      "threshold": 92
+    },
+    {
+      "id": "output",
+      "name": "Approved Output",
+      "hasGate": false
+    }
+  ],
+  "qualityRubrics": [
+    {
+      "id": "accuracy",
+      "name": "Accuracy Rubric",
+      "description": "Measures correctness of annotations",
+      "type": "threshold",
+      "criteria": [
+        {
+          "metric": "Overall Accuracy",
+          "threshold": "95%",
+          "current": "96.2%",
+          "status": "pass"
+        },
+        {
+          "metric": "Critical Fields",
+          "threshold": "99%",
+          "current": "99.1%",
+          "status": "pass"
+        },
+        {
+          "metric": "Edge Cases",
+          "threshold": "90%",
+          "current": "88%",
+          "status": "fail"
+        }
+      ],
+      "scoring": "Weighted average with critical fields at 2x weight",
+      "source": "Page 12 - Quality Requirements Section"
+    },
+    {
+      "id": "completeness",
+      "name": "Completeness Rubric",
+      "description": "Ensures all required fields are annotated",
+      "type": "binary",
+      "criteria": [
+        {
+          "metric": "Required Fields",
+          "threshold": "100%",
+          "current": "100%",
+          "status": "pass"
+        },
+        {
+          "metric": "Optional Fields",
+          "threshold": "80%",
+          "current": "85%",
+          "status": "pass"
+        }
+      ],
+      "scoring": "All required fields must be present",
+      "source": "Page 15 - Annotation Guidelines"
+    },
+    {
+      "id": "compliance",
+      "name": "Compliance Rubric",
+      "description": "Validates regulatory requirements",
+      "type": "multi-criteria",
+      "criteria": [
+        {
+          "metric": "HIPAA Compliance",
+          "threshold": "Pass",
+          "current": "Pass",
+          "status": "pass"
+        },
+        {
+          "metric": "Data Privacy",
+          "threshold": "Pass",
+          "current": "Pass",
+          "status": "pass"
+        },
+        {
+          "metric": "Audit Trail",
+          "threshold": "100%",
+          "current": "100%",
+          "status": "pass"
+        }
+      ],
+      "scoring": "All compliance checks must pass",
+      "source": "Page 8 - Regulatory Requirements"
+    }
+  ],
+  "requirementCategories": [
+    {
+      "id": "quality",
+      "name": "Quality Requirements",
+      "count": 12,
+      "icon": "Shield",
+      "color": "purple"
+    },
+    {
+      "id": "performance",
+      "name": "Performance",
+      "count": 8,
+      "icon": "Zap",
+      "color": "purple"
+    },
+    {
+      "id": "compliance",
+      "name": "Compliance",
+      "count": 15,
+      "icon": "CheckCircle",
+      "color": "purple"
+    },
+    {
+      "id": "functional",
+      "name": "Functional",
+      "count": 23,
+      "icon": "Database",
+      "color": "purple"
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "count": 7,
+      "icon": "Shield",
+      "color": "purple"
+    }
+  ]
+}

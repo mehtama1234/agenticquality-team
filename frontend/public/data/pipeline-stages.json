@@ -1,0 +1,630 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2024-10-02T21:57:00Z",
+    "description": "Pipeline stages and workflow definitions extracted from showcase components",
+    "totalStages": 9,
+    "categories": ["extraction", "intelligence", "quality", "workflow"]
+  },
+  "uiComponents": [
+    {
+      "id": "ui1",
+      "name": "Quality Check Form",
+      "description": "Simple form to check if work meets standards",
+      "type": "form",
+      "purpose": "Help reviewers check work consistently",
+      "whoUses": "Quality reviewers, Team leads",
+      "complexity": "simple",
+      "confidence": "very_sure",
+      "features": [
+        "Yes/No questions for each requirement",
+        "Comments box for notes",
+        "Overall pass/fail decision",
+        "Submit button with confirmation"
+      ],
+      "source": "Page 12, Quality Checklist section"
+    },
+    {
+      "id": "ui2",
+      "name": "Work Progress Dashboard",
+      "description": "Shows how much work is done and what's left",
+      "type": "dashboard",
+      "purpose": "Keep everyone updated on project status",
+      "whoUses": "Project managers, Team members",
+      "complexity": "medium",
+      "confidence": "pretty_sure",
+      "features": [
+        "Progress bars for each stage",
+        "Team member workload view",
+        "Upcoming deadlines list",
+        "Issue alerts section"
+      ],
+      "source": "Inferred from workflow requirements"
+    },
+    {
+      "id": "ui3",
+      "name": "Training Checklist",
+      "description": "Step-by-step guide for new team members",
+      "type": "checklist",
+      "purpose": "Get new people up to speed quickly",
+      "whoUses": "New team members, Trainers",
+      "complexity": "simple",
+      "confidence": "very_sure",
+      "features": [
+        "Checkboxes for each training step",
+        "Links to helpful resources",
+        "Progress tracking",
+        "Completion certificate"
+      ],
+      "source": "Page 23, Onboarding requirements"
+    },
+    {
+      "id": "ui4",
+      "name": "Weekly Report Generator",
+      "description": "Automatically creates summary reports",
+      "type": "report",
+      "purpose": "Save time on status reporting",
+      "whoUses": "Managers, Stakeholders",
+      "complexity": "complex",
+      "confidence": "please_check",
+      "features": [
+        "Auto-generated charts and graphs",
+        "Key metrics summary",
+        "Issue highlights",
+        "Export to PDF/Email"
+      ],
+      "source": "Pattern analysis from reporting needs"
+    }
+  ],
+  "designSystem": {
+    "colors": {
+      "primary": "#7c3aed",
+      "secondary": "#6B7280",
+      "success": "#9333ea",
+      "warning": "#a855f7",
+      "error": "#6b7280"
+    },
+    "typography": {
+      "heading": "Inter, system-ui, sans-serif",
+      "body": "Inter, system-ui, sans-serif",
+      "caption": "Inter, system-ui, sans-serif"
+    },
+    "spacing": "8px base unit",
+    "borderRadius": "8px standard"
+  },
+  "amazonMarketplaceNodes": [
+    {
+      "id": "start-1",
+      "type": "start",
+      "title": "Product Upload",
+      "description": "Seller uploads product data and images",
+      "icon": "Upload",
+      "position": {
+        "x": 50,
+        "y": 200
+      },
+      "connections": ["ai-1"],
+      "status": "completed"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai-agent",
+      "title": "Data Extraction AI",
+      "description": "Extract product info and attributes",
+      "icon": "Brain",
+      "position": {
+        "x": 250,
+        "y": 200
+      },
+      "connections": ["decision-1"],
+      "status": "running",
+      "performance": {
+        "avgTime": 2.3,
+        "successRate": 97.2,
+        "throughput": 450
+      }
+    },
+    {
+      "id": "decision-1",
+      "type": "decision",
+      "title": "Quality Check",
+      "description": "Route based on extraction confidence",
+      "icon": "GitBranch",
+      "position": {
+        "x": 450,
+        "y": 200
+      },
+      "connections": ["human-1", "ai-2"],
+      "status": "idle"
+    },
+    {
+      "id": "ai-2",
+      "type": "ai-agent",
+      "title": "Category Classification",
+      "description": "Auto-assign marketplace categories",
+      "icon": "Package",
+      "position": {
+        "x": 650,
+        "y": 300
+      },
+      "connections": ["quality-1"],
+      "status": "idle",
+      "performance": {
+        "avgTime": 1.8,
+        "successRate": 96.8,
+        "throughput": 320
+      }
+    },
+    {
+      "id": "human-1",
+      "type": "human-review",
+      "title": "Expert Review",
+      "description": "Manual validation for complex products",
+      "icon": "Users",
+      "position": {
+        "x": 450,
+        "y": 100
+      },
+      "connections": ["quality-1"],
+      "status": "idle",
+      "performance": {
+        "avgTime": 180,
+        "successRate": 99.1,
+        "throughput": 8
+      }
+    },
+    {
+      "id": "quality-1",
+      "type": "quality-gate",
+      "title": "Marketplace Quality Gate",
+      "description": "Final validation before publishing",
+      "icon": "Shield",
+      "position": {
+        "x": 850,
+        "y": 200
+      },
+      "connections": ["end-1"],
+      "status": "idle"
+    },
+    {
+      "id": "end-1",
+      "type": "end",
+      "title": "Product Published",
+      "description": "Product goes live on marketplace",
+      "icon": "CheckCircle2",
+      "position": {
+        "x": 1050,
+        "y": 200
+      },
+      "connections": [],
+      "status": "idle"
+    }
+  ],
+  "nodeTypeConfig": {
+    "start": {
+      "color": "bg-gray-100 border-gray-300 text-gray-700",
+      "bgColor": "bg-gray-50"
+    },
+    "ai-agent": {
+      "color": "bg-purple-100 border-purple-300 text-purple-700",
+      "bgColor": "bg-purple-50"
+    },
+    "human-review": {
+      "color": "bg-purple-200 border-purple-400 text-purple-800",
+      "bgColor": "bg-purple-100"
+    },
+    "quality-gate": {
+      "color": "bg-purple-300 border-purple-500 text-purple-900",
+      "bgColor": "bg-purple-200"
+    },
+    "decision": {
+      "color": "bg-purple-150 border-purple-350 text-purple-750",
+      "bgColor": "bg-purple-75"
+    },
+    "end": {
+      "color": "bg-gray-100 border-gray-300 text-gray-700",
+      "bgColor": "bg-gray-50"
+    }
+  },
+  "statusConfig": {
+    "idle": {
+      "color": "bg-gray-100 text-gray-600",
+      "pulse": false
+    },
+    "running": {
+      "color": "bg-purple-100 text-purple-600 animate-pulse",
+      "pulse": true
+    },
+    "completed": {
+      "color": "bg-purple-100 text-purple-600",
+      "pulse": false
+    },
+    "error": {
+      "color": "bg-purple-200 text-purple-800",
+      "pulse": false
+    }
+  },
+  "marketplaceInterfaceTemplates": [
+    {
+      "id": "product-classification-form",
+      "name": "Product Classification Form",
+      "description": "Interactive form for reviewing and correcting AI product categorization",
+      "category": "form",
+      "marketplaceUseCase": "Category specialists review AI-assigned category nodes for marketplace categories",
+      "features": [
+        "Hierarchical category tree navigation",
+        "Confidence score display",
+        "Alternative category suggestions",
+        "Bulk category assignment",
+        "Category restriction warnings"
+      ],
+      "generatedFrom": [
+        "Category Classification requirements",
+        "Category hierarchy analysis",
+        "Human review workflow patterns"
+      ],
+      "automationLevel": 22,
+      "userRole": "Product Category Specialist",
+      "complexity": "complex"
+    },
+    {
+      "id": "title-quality-dashboard",
+      "name": "Title Quality Dashboard",
+      "description": "Real-time dashboard for monitoring and reviewing product title quality",
+      "category": "dashboard",
+      "marketplaceUseCase": "Quality analysts monitor title accuracy and policy compliance across listings",
+      "features": [
+        "Real-time title quality metrics",
+        "Keyword stuffing detection alerts",
+        "Policy violation flagging",
+        "Batch title optimization",
+        "Search ranking impact"
+      ],
+      "generatedFrom": [
+        "Title Quality Validator requirements",
+        "Amazon search policy guidelines",
+        "Quality assurance workflows"
+      ],
+      "automationLevel": 85,
+      "userRole": "Title Quality Analyst",
+      "complexity": "medium"
+    },
+    {
+      "id": "brand-compliance-interface",
+      "name": "Brand Compliance Interface",
+      "description": "Specialized interface for trademark and brand registry validation",
+      "category": "review",
+      "marketplaceUseCase": "Compliance reviewers validate brand authorization and prevent IP violations",
+      "features": [
+        "Brand registry lookup integration",
+        "Trademark validation tools",
+        "IP violation risk assessment",
+        "Brand authorization workflow",
+        "Legal escalation triggers"
+      ],
+      "generatedFrom": [
+        "Brand Compliance requirements",
+        "Brand Registry API",
+        "IP policy enforcement rules"
+      ],
+      "automationLevel": 35,
+      "userRole": "Brand Compliance Reviewer",
+      "complexity": "complex"
+    },
+    {
+      "id": "image-validation-panel",
+      "name": "Image Validation Panel",
+      "description": "Streamlined interface for validating product image technical requirements",
+      "category": "review",
+      "marketplaceUseCase": "Image specialists review computer vision flagged images for compliance",
+      "features": [
+        "Side-by-side image comparison",
+        "Technical requirement checklist",
+        "Background color validation",
+        "Resolution and format checks",
+        "Batch image processing"
+      ],
+      "generatedFrom": [
+        "Image Quality Standards",
+        "Computer vision detection results",
+        "Marketplace image policy requirements"
+      ],
+      "automationLevel": 95,
+      "userRole": "Image Quality Specialist",
+      "complexity": "simple"
+    },
+    {
+      "id": "attribute-extraction-form",
+      "name": "Product Attribute Form",
+      "description": "Dynamic form for validating and correcting extracted product attributes",
+      "category": "form",
+      "marketplaceUseCase": "Data validators ensure product specifications are accurate and complete",
+      "features": [
+        "Category-specific attribute fields",
+        "Auto-completion from Amazon catalog",
+        "Variant relationship mapping",
+        "Required vs optional field indicators",
+        "Data quality scoring"
+      ],
+      "generatedFrom": [
+        "Product Attribute requirements",
+        "Marketplace catalog schema",
+        "Category-specific attribute rules"
+      ],
+      "automationLevel": 70,
+      "userRole": "Data Accuracy Validator",
+      "complexity": "medium"
+    },
+    {
+      "id": "mobile-review-app",
+      "name": "Mobile Review App",
+      "description": "Mobile-optimized interface for on-the-go quality reviews",
+      "category": "mobile",
+      "marketplaceUseCase": "Field reviewers and team leads monitor quality metrics remotely",
+      "features": [
+        "Touch-optimized quality checklist",
+        "Photo capture for issues",
+        "Quick approval/rejection",
+        "Team communication tools",
+        "Real-time status updates"
+      ],
+      "generatedFrom": [
+        "Mobile workflow requirements",
+        "Team coordination needs",
+        "Remote quality management"
+      ],
+      "automationLevel": 60,
+      "userRole": "Team Lead & Coordinator",
+      "complexity": "medium"
+    },
+    {
+      "id": "regulatory-compliance-dashboard",
+      "name": "Regulatory Compliance Dashboard",
+      "description": "Comprehensive dashboard for multi-framework compliance monitoring",
+      "category": "dashboard",
+      "marketplaceUseCase": "Compliance teams monitor FTC, FDA, CPSC, and other regulatory requirements",
+      "features": [
+        "Multi-regulation compliance matrix",
+        "Risk assessment visualization",
+        "Automated compliance reporting",
+        "Regulatory update notifications",
+        "Audit trail management"
+      ],
+      "generatedFrom": [
+        "Regulatory Compliance requirements",
+        "Multi-framework compliance rules",
+        "Audit and reporting needs"
+      ],
+      "automationLevel": 60,
+      "userRole": "Compliance Policy Expert",
+      "complexity": "complex"
+    },
+    {
+      "id": "quality-orchestration-center",
+      "name": "Quality Orchestration Center",
+      "description": "Central command interface for managing the entire quality workflow",
+      "category": "dashboard",
+      "marketplaceUseCase": "System administrators monitor and control the entire marketplace processing pipeline",
+      "features": [
+        "Real-time workflow monitoring",
+        "Agent performance metrics",
+        "Quality gate status tracking",
+        "Escalation management",
+        "System health dashboard"
+      ],
+      "generatedFrom": [
+        "Workflow orchestration requirements",
+        "System monitoring needs",
+        "Performance management"
+      ],
+      "automationLevel": 40,
+      "userRole": "Automation Engineer",
+      "complexity": "complex"
+    }
+  ],
+  "amazonTeamRoles": [
+    {
+      "id": "product-category-specialist",
+      "title": "Product Category Specialist",
+      "category": "core",
+      "description": "Expert in Amazon's 12,000+ category hierarchy for accurate product classification",
+      "skills": [
+        "Product Taxonomy",
+        "E-commerce Categories",
+        "Browse Node Navigation",
+        "Category Policy"
+      ],
+      "automationLevel": 22,
+      "demand": "high",
+      "experienceRequired": "2+ years Amazon marketplace experience",
+      "keyResponsibilities": [
+        "Review ML-flagged category assignments for ambiguous products",
+        "Handle complex multi-category products",
+        "Validate category-specific attribute requirements",
+        "Escalate policy violations to compliance team"
+      ],
+      "amazonSpecific": [
+        "Navigate Amazon Browse Node hierarchy",
+        "Understand category restrictions and approval requirements",
+        "Apply seasonal category variations",
+        "Handle private label vs brand name classifications"
+      ],
+      "estimatedHours": "15-20 hours/week",
+      "icon": "Target"
+    },
+    {
+      "id": "brand-compliance-reviewer",
+      "title": "Brand Compliance Reviewer",
+      "category": "specialist",
+      "description": "Ensures trademark compliance and brand registry adherence",
+      "skills": [
+        "Trademark Law",
+        "Brand Registry",
+        "IP Compliance",
+        "Legal Research"
+      ],
+      "automationLevel": 35,
+      "demand": "high",
+      "experienceRequired": "3+ years IP/compliance experience",
+      "keyResponsibilities": [
+        "Review potential trademark violations in product titles",
+        "Validate brand authorization for listings",
+        "Handle brand registry disputes",
+        "Ensure compliance with brand gating requirements"
+      ],
+      "amazonSpecific": [
+        "Amazon Brand Registry navigation",
+        "Understanding of Amazon's IP policy",
+        "Gated category approval processes",
+        "Brand relationship management"
+      ],
+      "estimatedHours": "10-15 hours/week",
+      "icon": "Shield"
+    },
+    {
+      "id": "title-quality-analyst",
+      "title": "Title Quality Analyst",
+      "category": "qa",
+      "description": "Validates product title accuracy and prevents keyword stuffing",
+      "skills": [
+        "Content Review",
+        "SEO Best Practices",
+        "Policy Enforcement",
+        "Quality Assessment"
+      ],
+      "automationLevel": 15,
+      "demand": "medium",
+      "experienceRequired": "1+ years content moderation",
+      "keyResponsibilities": [
+        "Review AI-flagged misleading titles",
+        "Ensure title accuracy and completeness",
+        "Identify keyword stuffing and manipulation",
+        "Maintain title quality standards"
+      ],
+      "amazonSpecific": [
+        "Amazon title policy guidelines",
+        "Search algorithm optimization",
+        "Category-specific title requirements",
+        "A9 search ranking factors"
+      ],
+      "estimatedHours": "20-25 hours/week",
+      "icon": "Eye"
+    },
+    {
+      "id": "image-quality-specialist",
+      "title": "Image Quality Specialist",
+      "category": "qa",
+      "description": "Validates product images meet Amazon's technical and content standards",
+      "skills": [
+        "Image Analysis",
+        "Photography Standards",
+        "Content Moderation",
+        "Technical Specs"
+      ],
+      "automationLevel": 5,
+      "demand": "low",
+      "experienceRequired": "1+ years image/content review",
+      "keyResponsibilities": [
+        "Review computer vision flagged images",
+        "Validate white background requirements",
+        "Check resolution and quality standards",
+        "Identify prohibited content or text overlays"
+      ],
+      "amazonSpecific": [
+        "Amazon image technical requirements",
+        "Product photography best practices",
+        "Prohibited content policies",
+        "Main image vs additional image rules"
+      ],
+      "estimatedHours": "5-10 hours/week",
+      "icon": "Activity"
+    },
+    {
+      "id": "data-accuracy-validator",
+      "title": "Data Accuracy Validator",
+      "category": "core",
+      "description": "Ensures product attributes and specifications are correctly extracted and formatted",
+      "skills": [
+        "Data Validation",
+        "Product Knowledge",
+        "Attribute Mapping",
+        "Quality Control"
+      ],
+      "automationLevel": 30,
+      "demand": "high",
+      "experienceRequired": "2+ years data quality experience",
+      "keyResponsibilities": [
+        "Validate automated attribute extraction",
+        "Ensure product variant relationships",
+        "Check dimensional and weight accuracy",
+        "Verify product feature mappings"
+      ],
+      "amazonSpecific": [
+        "Amazon product attribute standards",
+        "Variation relationship logic",
+        "Category-specific required attributes",
+        "Product detail page optimization"
+      ],
+      "estimatedHours": "25-30 hours/week",
+      "icon": "CheckCircle"
+    },
+    {
+      "id": "automation-engineer",
+      "title": "Automation Engineer",
+      "category": "technical",
+      "description": "Maintains and optimizes AI models for product categorization and validation",
+      "skills": [
+        "Machine Learning",
+        "Python",
+        "Model Training",
+        "Performance Optimization"
+      ],
+      "automationLevel": 0,
+      "demand": "medium",
+      "experienceRequired": "3+ years ML engineering",
+      "keyResponsibilities": [
+        "Monitor model performance and accuracy",
+        "Retrain models with new data",
+        "Optimize processing pipeline efficiency",
+        "Handle edge cases and model failures"
+      ],
+      "amazonSpecific": [
+        "Amazon product data structures",
+        "Marketplace-specific ML challenges",
+        "High-volume processing optimization",
+        "Category hierarchy modeling"
+      ],
+      "estimatedHours": "40 hours/week",
+      "icon": "Brain"
+    },
+    {
+      "id": "team-lead-coordinator",
+      "title": "Team Lead & Coordinator",
+      "category": "core",
+      "description": "Coordinates workflow, manages quality metrics, and handles escalations",
+      "skills": [
+        "Team Management",
+        "Process Optimization",
+        "Quality Metrics",
+        "Stakeholder Communication"
+      ],
+      "automationLevel": 60,
+      "demand": "high",
+      "experienceRequired": "5+ years team leadership",
+      "keyResponsibilities": [
+        "Monitor team performance and quality metrics",
+        "Handle complex escalations and edge cases",
+        "Coordinate with Amazon account managers",
+        "Optimize workflow efficiency"
+      ],
+      "amazonSpecific": [
+        "Amazon seller performance standards",
+        "Marketplace policy updates",
+        "Quality threshold management",
+        "Seller communication protocols"
+      ],
+      "estimatedHours": "40 hours/week",
+      "icon": "Crown"
+    }
+  ]
+}

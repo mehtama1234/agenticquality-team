@@ -1,0 +1,113 @@
+{
+  "id": "medical-pneumonia",
+  "name": "Medical Imaging - Pneumonia Detection",
+  "description": "Guidelines for chest X-ray analysis and pneumonia classification with radiology workflow protocols",
+  "industry": "Healthcare",
+  "complexity": "Complex",
+  "isRealProject": false,
+  "businessMetrics": {
+    "timeReduction": "65% (30 min → 11 min)",
+    "costSavings": "$18M annually",
+    "accuracyTarget": "98.5% (clinical grade)",
+    "throughputIncrease": "150% (85 → 213 scans/day)",
+    "automationLevel": "68% overall"
+  },
+  "workflow": {
+    "totalDuration": 18,
+    "expectedAgents": 4,
+    "expectedSteps": 6,
+    "estimatedTime": "15-20 min",
+    "accuracy": "98.5%",
+    "steps": [
+      {
+        "name": "Image Preprocessing",
+        "type": "processing",
+        "duration": 3,
+        "automationLevel": 95,
+        "agents": [
+          { "name": "DICOM Parser AI", "type": "ai", "status": "active" },
+          { "name": "Image Enhancement AI", "type": "ai", "status": "active" }
+        ],
+        "inputs": ["Chest X-ray DICOM files", "Patient metadata"],
+        "outputs": ["Normalized images", "Quality metrics"],
+        "currentTask": "Processing 145 X-ray images",
+        "queueSize": 12
+      },
+      {
+        "name": "AI Analysis",
+        "type": "analysis",
+        "duration": 8,
+        "automationLevel": 85,
+        "agents": [
+          { "name": "Pneumonia Detection AI", "type": "ai", "status": "processing" },
+          { "name": "Radiologist", "type": "human", "status": "active" }
+        ],
+        "inputs": ["Normalized images"],
+        "outputs": ["Pneumonia probability scores", "Region annotations"],
+        "currentTask": "Analyzing lung regions for pneumonia indicators",
+        "queueSize": 23
+      }
+    ]
+  },
+  "extractedSections": {
+    "workflowSteps": [
+      {
+        "id": "workflow-1",
+        "type": "workflow",
+        "title": "Image Preprocessing & Quality Check",
+        "content": "Validate DICOM format and enhance image quality for analysis",
+        "sourcePage": 3,
+        "confidence": 0.92,
+        "validated": true,
+        "guidelineQuote": "All chest X-rays must meet quality standards for pneumonia detection",
+        "rationale": "Image quality directly impacts diagnostic accuracy"
+      }
+    ],
+    "qualityRequirements": [
+      {
+        "id": "quality-1",
+        "type": "quality",
+        "title": "Clinical Grade Accuracy",
+        "content": "Minimum 98.5% sensitivity for pneumonia detection",
+        "sourcePage": 2,
+        "confidence": 0.96,
+        "validated": true,
+        "guidelineQuote": "Diagnostic accuracy must meet clinical standards",
+        "rationale": "Patient safety requires highest accuracy standards"
+      }
+    ],
+    "agentRequirements": [
+      {
+        "id": "agent-1",
+        "type": "agent",
+        "title": "Pneumonia Detection AI",
+        "content": "Deep learning model trained on 100K+ chest X-rays for pneumonia classification",
+        "sourcePage": 7,
+        "confidence": 0.89,
+        "validated": true,
+        "guidelineQuote": "AI system must identify pneumonia patterns with high precision",
+        "rationale": "Automated detection provides consistent, rapid analysis"
+      }
+    ],
+    "businessRequirements": [
+      {
+        "id": "requirement-1",
+        "type": "requirement",
+        "title": "Radiologist Workflow Integration",
+        "content": "System must integrate seamlessly with existing radiology workflows",
+        "sourcePage": 12,
+        "confidence": 0.9,
+        "validated": true,
+        "guidelineQuote": "Technology must enhance, not replace, radiologist expertise",
+        "rationale": "Adoption requires minimal workflow disruption"
+      }
+    ]
+  },
+  "metadata": {
+    "sourcePage": 25,
+    "confidence": 0.88,
+    "textLength": 8945,
+    "guidelineQuote": "Pneumonia detection guidelines for AI-assisted chest X-ray analysis",
+    "extractionDate": "2024-09-15"
+  }
+}

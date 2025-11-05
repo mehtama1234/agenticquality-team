@@ -1,0 +1,256 @@
+{
+  "id": "router-intelligence-showcase",
+  "name": "Router Intelligence & Decision System",
+  "description": "Real-time demonstration of intelligent routing decisions with guideline parsing, expert selection, and meta-learning capabilities",
+  "category": "infrastructure",
+  "type": "router-system",
+  "isLiveSystem": true,
+  "businessMetrics": {
+    "routingAccuracy": "98.7% decision accuracy",
+    "guidelineCompliance": "96.3% compliance rate",
+    "responseTime": "142ms average routing time",
+    "learningVelocity": "12% improvement per week",
+    "expertUtilization": "87% optimal allocation"
+  },
+  "systemCapabilities": {
+    "totalExperts": 23,
+    "activeRouters": 2,
+    "guidelinePatterns": 47,
+    "domains": ["medical", "legal", "ecommerce", "finance"],
+    "learningHistory": "6 months continuous learning"
+  },
+  "routingDecisions": [
+    {
+      "id": "rd-001",
+      "timestamp": "2025-01-15T14:23:12Z",
+      "taskId": "task-medical-xray-batch-47",
+      "routingStrategy": "guideline_explicit",
+      "decisionTime": 127,
+      "confidence": 96.8,
+      "guidelineCompliance": true,
+      "selectedExperts": [
+        {
+          "expertId": "human-dr-martinez",
+          "type": "human",
+          "name": "Dr. Elena Martinez",
+          "specialization": "Radiological Assessment",
+          "confidence": 94.2,
+          "reasoning": ["15 years experience", "chest X-ray specialist", "available now"],
+          "weight": 0.6,
+          "estimatedTime": "18 minutes"
+        },
+        {
+          "expertId": "ai-medical-vision-v2",
+          "type": "ai",
+          "name": "Medical Vision AI v2.1",
+          "specialization": "Image Analysis",
+          "confidence": 98.5,
+          "reasoning": ["high accuracy on chest X-rays", "recent model update", "low latency"],
+          "weight": 0.4,
+          "estimatedTime": "3 seconds"
+        }
+      ],
+      "guidelineAnalysis": {
+        "extractedRules": [
+          "Medical images require human expert review",
+          "Chest X-rays need radiologist validation",
+          "Critical cases need dual verification"
+        ],
+        "complianceScore": 100,
+        "appliedPatterns": ["medical_imaging_pattern", "dual_expert_pattern"],
+        "textMatches": [
+          { "rule": "radiologist required", "confidence": 98 },
+          { "rule": "dual validation", "confidence": 89 }
+        ]
+      },
+      "humanAiAnalysis": {
+        "humanSuitability": 94.3,
+        "aiSuitability": 87.2,
+        "selectedApproach": "hybrid_collaboration",
+        "reasoning": "Medical expertise required but AI can assist with initial analysis",
+        "riskFactors": ["critical diagnosis", "liability concerns"],
+        "benefits": ["human expertise + AI speed", "quality assurance"]
+      },
+      "performanceMetrics": {
+        "routingTime": 127,
+        "expertResponseTime": 1080,
+        "totalProcessingTime": 1207,
+        "qualityScore": 96.4,
+        "businessImpact": 8.7
+      }
+    },
+    {
+      "id": "rd-002",
+      "timestamp": "2025-01-15T14:28:45Z",
+      "taskId": "task-ecommerce-categorization-153",
+      "routingStrategy": "meta_learning",
+      "decisionTime": 89,
+      "confidence": 91.5,
+      "guidelineCompliance": false,
+      "selectedExperts": [
+        {
+          "expertId": "ai-category-classifier-v3",
+          "type": "ai",
+          "name": "E-commerce Category AI v3.0",
+          "specialization": "Product Categorization",
+          "confidence": 93.7,
+          "reasoning": ["high accuracy on similar products", "fast processing", "cost effective"],
+          "weight": 0.8,
+          "estimatedTime": "2 seconds"
+        },
+        {
+          "expertId": "human-sarah-logistics",
+          "type": "human",
+          "name": "Sarah Chen",
+          "specialization": "E-commerce Operations",
+          "confidence": 88.2,
+          "reasoning": ["available for QA review", "product expertise", "category knowledge"],
+          "weight": 0.2,
+          "estimatedTime": "5 minutes"
+        }
+      ],
+      "metaLearningInsights": {
+        "performancePattern": "AI excels at standard product categories",
+        "learningTrend": "improving 2.3% weekly",
+        "domainAdaptation": "high confidence in electronics category",
+        "explorationRate": 15,
+        "exploitationConfidence": 85,
+        "transferLearning": "applied patterns from clothing category"
+      },
+      "humanAiAnalysis": {
+        "humanSuitability": 71.2,
+        "aiSuitability": 93.7,
+        "selectedApproach": "ai_primary_human_qa",
+        "reasoning": "Standard categorization task suitable for AI with human QA",
+        "riskFactors": ["new product type"],
+        "benefits": ["fast processing", "cost effective", "scalable"]
+      },
+      "performanceMetrics": {
+        "routingTime": 89,
+        "expertResponseTime": 320,
+        "totalProcessingTime": 409,
+        "qualityScore": 94.1,
+        "businessImpact": 7.3
+      }
+    },
+    {
+      "id": "rd-003",
+      "timestamp": "2025-01-15T14:35:18Z",
+      "taskId": "task-legal-contract-review-29",
+      "routingStrategy": "skill_based",
+      "decisionTime": 203,
+      "confidence": 97.9,
+      "guidelineCompliance": true,
+      "selectedExperts": [
+        {
+          "expertId": "human-james-legal",
+          "type": "human",
+          "name": "James Patterson, Esq.",
+          "specialization": "Contract Law",
+          "confidence": 97.2,
+          "reasoning": ["J.D. contract law", "12 years experience", "high accuracy record"],
+          "weight": 0.9,
+          "estimatedTime": "45 minutes"
+        },
+        {
+          "expertId": "ai-legal-assistant-v1",
+          "type": "ai",
+          "name": "Legal Analysis AI v1.2",
+          "specialization": "Document Analysis",
+          "confidence": 84.6,
+          "reasoning": ["good at clause identification", "risk flagging", "preliminary analysis"],
+          "weight": 0.1,
+          "estimatedTime": "30 seconds"
+        }
+      ],
+      "skillMatchAnalysis": {
+        "requiredSkills": ["contract_law", "risk_assessment", "clause_analysis"],
+        "expertSkillScores": {
+          "human-james-legal": { "contract_law": 95, "risk_assessment": 92, "clause_analysis": 89 },
+          "ai-legal-assistant-v1": { "contract_law": 78, "risk_assessment": 87, "clause_analysis": 91 }
+        },
+        "overallMatch": 94.3,
+        "alternativeExperts": ["human-lisa-corporate", "human-mike-commercial"]
+      },
+      "humanAiAnalysis": {
+        "humanSuitability": 97.2,
+        "aiSuitability": 34.7,
+        "selectedApproach": "human_primary_ai_support",
+        "reasoning": "Legal expertise and liability require human judgment",
+        "riskFactors": ["legal liability", "complex interpretation required"],
+        "benefits": ["expert judgment", "legal accuracy", "accountability"]
+      },
+      "performanceMetrics": {
+        "routingTime": 203,
+        "expertResponseTime": 2700,
+        "totalProcessingTime": 2903,
+        "qualityScore": 98.7,
+        "businessImpact": 9.2
+      }
+    }
+  ],
+  "systemMetrics": {
+    "totalDecisions": 1247,
+    "successRate": 98.7,
+    "averageResponseTime": 156,
+    "guidelineComplianceRate": 96.3,
+    "expertSatisfactionScore": 4.6,
+    "costEfficiency": 89.4,
+    "learningProgress": {
+      "weeklyImprovement": 2.1,
+      "adaptationRate": 87.3,
+      "transferLearningSuccess": 91.7
+    }
+  },
+  "realTimeEvents": [
+    {
+      "id": "event-001",
+      "timestamp": "2025-01-15T14:40:12Z",
+      "type": "routing_decision",
+      "severity": "info",
+      "title": "Intelligent Routing Applied",
+      "description": "Guideline-driven routing selected medical expert for chest X-ray analysis",
+      "details": {
+        "strategy": "guideline_explicit",
+        "confidence": 97.1,
+        "expertType": "human_specialist",
+        "responseTime": "134ms"
+      }
+    },
+    {
+      "id": "event-002",
+      "timestamp": "2025-01-15T14:41:33Z",
+      "type": "learning_update",
+      "severity": "info",
+      "title": "Meta-Learning Adaptation",
+      "description": "Router learned new pattern: E-commerce bulk items prefer AI processing",
+      "details": {
+        "pattern": "bulk_ecommerce_ai_preference",
+        "confidence": 89.3,
+        "trainingExamples": 47,
+        "improvedAccuracy": "2.3%"
+      }
+    },
+    {
+      "id": "event-003",
+      "timestamp": "2025-01-15T14:42:15Z",
+      "type": "guideline_compliance",
+      "severity": "warning",
+      "title": "Guideline Compliance Alert",
+      "description": "Task routed without explicit guideline match - using skill-based fallback",
+      "details": {
+        "taskDomain": "financial_analysis",
+        "guidelineMatch": false,
+        "fallbackStrategy": "skill_based",
+        "riskLevel": "low"
+      }
+    }
+  ],
+  "metadata": {
+    "lastUpdated": "2025-01-15T14:45:00Z",
+    "version": "1.0.0",
+    "dataSource": "live_system",
+    "refreshRate": "5_seconds",
+    "totalDataPoints": 3847
+  }
+}

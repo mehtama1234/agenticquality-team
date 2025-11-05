@@ -1,0 +1,225 @@
+{
+  "aiExtractedRules": [
+    {
+      "id": "ai-rule-001",
+      "source": "extracted",
+      "name": "High-Quality X-Ray Images",
+      "userFriendlyName": "High-Quality X-Ray Images",
+      "userFriendlyDescription": "Make sure X-ray images are clear enough for diagnosis",
+      "description": "Make sure X-ray images are clear enough for diagnosis",
+      "whatItChecks": "Image resolution and clarity",
+      "whenItApplies": "Every X-ray image uploaded to the system",
+      "businessImpact": "Prevents misdiagnosis due to poor image quality",
+      "validationType": "Binary (Pass/Fail)",
+      "automationLevel": "70%",
+      "simpleRule": "If image is at least 1024x1024 pixels → PASS, otherwise → FAIL",
+      "priority": "high",
+      "category": "image_quality",
+      "domain": "Medical Imaging",
+      "userFeedback": null,
+      "examples": [
+        {
+          "scenario": "2048x2048 pixel chest X-ray",
+          "result": "PASS",
+          "reason": "Meets minimum resolution"
+        },
+        {
+          "scenario": "512x512 pixel dental X-ray",
+          "result": "FAIL",
+          "reason": "Too low resolution for diagnosis"
+        }
+      ]
+    },
+    {
+      "id": "ai-rule-002",
+      "source": "extracted",
+      "name": "Patient Privacy Protection",
+      "userFriendlyName": "Patient Privacy Protection",
+      "userFriendlyDescription": "Ensure patient names and IDs are removed from medical images",
+      "description": "Ensure patient names and IDs are removed from medical images",
+      "whatItChecks": "Personal information in image metadata",
+      "whenItApplies": "Before any image is stored or shared",
+      "businessImpact": "Prevents HIPAA violations and protects patient privacy",
+      "validationType": "Binary (Pass/Fail)",
+      "automationLevel": "98%",
+      "simpleRule": "If patient name or ID found in image data → REJECT, otherwise → PASS",
+      "priority": "critical",
+      "category": "compliance",
+      "domain": "Medical Imaging",
+      "userFeedback": null,
+      "examples": [
+        {
+          "scenario": "Image with clean metadata",
+          "result": "PASS",
+          "reason": "No personal information detected"
+        },
+        {
+          "scenario": "Image with \"John Smith\" in header",
+          "result": "REJECT",
+          "reason": "Patient name must be removed"
+        }
+      ]
+    },
+    {
+      "id": "ai-rule-003",
+      "source": "extracted",
+      "name": "Financial Document Accuracy",
+      "userFriendlyName": "Financial Document Accuracy",
+      "userFriendlyDescription": "Check that scanned financial documents are readable and accurate",
+      "description": "Check that scanned financial documents are readable and accurate",
+      "whatItChecks": "Text recognition accuracy in financial documents",
+      "whenItApplies": "When processing invoices, receipts, or financial statements",
+      "businessImpact": "Prevents financial errors and ensures accurate bookkeeping",
+      "validationType": "Threshold-based",
+      "automationLevel": "85%",
+      "simpleRule": "If text accuracy ≥95% → Auto-approve, 90-94% → Quick review, <90% → Full review",
+      "priority": "high",
+      "category": "accuracy",
+      "domain": "Financial Documents",
+      "userFeedback": null,
+      "examples": [
+        {
+          "scenario": "Clear invoice scan (96% accuracy)",
+          "result": "AUTO-APPROVE",
+          "reason": "Exceeds quality threshold"
+        },
+        {
+          "scenario": "Blurry receipt (92% accuracy)",
+          "result": "QUICK REVIEW",
+          "reason": "Needs human verification"
+        },
+        {
+          "scenario": "Damaged document (85% accuracy)",
+          "result": "FULL REVIEW",
+          "reason": "Too many unclear sections"
+        }
+      ]
+    },
+    {
+      "id": "ai-rule-004",
+      "source": "extracted",
+      "name": "Product Listing Quality",
+      "userFriendlyName": "Product Listing Quality",
+      "userFriendlyDescription": "Ensure e-commerce product listings have all required information",
+      "description": "Ensure e-commerce product listings have all required information",
+      "whatItChecks": "Completeness of product title, description, price, and images",
+      "whenItApplies": "When new products are added to the online store",
+      "businessImpact": "Improves customer experience and reduces returns",
+      "validationType": "Multi-criteria",
+      "automationLevel": "90%",
+      "simpleRule": "Must have: Title + Description + Price + At least 1 image + Valid category",
+      "priority": "medium",
+      "category": "completeness",
+      "domain": "E-commerce",
+      "userFeedback": null,
+      "examples": [
+        {
+          "scenario": "Complete product listing",
+          "result": "PUBLISH",
+          "reason": "All required fields present"
+        },
+        {
+          "scenario": "Missing product price",
+          "result": "HOLD",
+          "reason": "Price is required for publication"
+        },
+        {
+          "scenario": "No product images",
+          "result": "REJECT",
+          "reason": "At least one image is mandatory"
+        }
+      ]
+    },
+    {
+      "id": "ai-rule-005",
+      "source": "extracted",
+      "name": "Customer Support Quality",
+      "userFriendlyName": "Customer Support Quality",
+      "userFriendlyDescription": "Make sure customer support responses are helpful and professional",
+      "description": "Make sure customer support responses are helpful and professional",
+      "whatItChecks": "Tone, helpfulness, and resolution of customer support responses",
+      "whenItApplies": "Before sending responses to customers",
+      "businessImpact": "Maintains customer satisfaction and brand reputation",
+      "validationType": "Multi-criteria",
+      "automationLevel": "65%",
+      "simpleRule": "Must pass ALL checks: Professional tone + Addresses issue + No inappropriate content",
+      "priority": "medium",
+      "category": "communication",
+      "domain": "Customer Support",
+      "userFeedback": null,
+      "examples": [
+        {
+          "scenario": "Polite, helpful response",
+          "result": "SEND",
+          "reason": "Meets all quality criteria"
+        },
+        {
+          "scenario": "Rude or dismissive tone",
+          "result": "REVISE",
+          "reason": "Tone needs improvement"
+        },
+        {
+          "scenario": "Inappropriate language detected",
+          "result": "BLOCK",
+          "reason": "Violates communication policy"
+        }
+      ]
+    }
+  ],
+  "smartSuggestions": [
+    {
+      "id": "suggestion-001",
+      "name": "Team Consensus Validation",
+      "description": "Require multiple radiologist agreement for complex cases",
+      "category": "Team Quality",
+      "icon": "Users",
+      "businessImpact": "Reduces individual bias in diagnostic annotations",
+      "reasoning": "Medical imaging projects typically need consensus validation for edge cases",
+      "confidence": "High",
+      "industryStandard": true,
+      "automationLevel": "80%",
+      "components": ["Team Input", "Consensus Logic", "Expert Escalation"]
+    },
+    {
+      "id": "suggestion-002",
+      "name": "Performance Monitoring",
+      "description": "Track annotation speed and quality trends over time",
+      "category": "Performance",
+      "icon": "TrendingUp",
+      "businessImpact": "Prevents quality degradation through early intervention",
+      "reasoning": "Large medical annotation projects benefit from continuous performance monitoring",
+      "confidence": "Medium",
+      "industryStandard": true,
+      "automationLevel": "95%",
+      "components": ["Time Tracking", "Trend Analysis", "Alert System"]
+    },
+    {
+      "id": "suggestion-003",
+      "name": "Data Completeness Check",
+      "description": "Ensure all required medical annotations are present",
+      "category": "Data Quality",
+      "icon": "CheckCircle2",
+      "businessImpact": "Prevents incomplete deliverables to medical AI teams",
+      "reasoning": "Medical AI training requires complete annotation sets",
+      "confidence": "High",
+      "industryStandard": true,
+      "automationLevel": "98%",
+      "components": ["Field Validation", "Completeness Gate", "Missing Data Alert"]
+    }
+  ],
+  "projectContextTemplates": [
+    {
+      "id": "medical-imaging-template",
+      "name": "Medical Imaging Quality System",
+      "type": "Medical Image Annotation",
+      "clientName": "Johns Hopkins Medical AI",
+      "domain": "Medical Imaging",
+      "guidelinesProcessed": true
+    }
+  ],
+  "meta": {
+    "version": "1.0.0",
+    "lastUpdated": "2025-01-02",
+    "description": "Quality system rules, suggestions, and project templates"
+  }
+}

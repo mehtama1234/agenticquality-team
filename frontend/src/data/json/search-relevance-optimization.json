@@ -1,0 +1,140 @@
+{
+  "id": "search-relevance-optimization",
+  "name": "Search Relevance Optimization",
+  "description": "ML-powered search result ranking optimization with quality feedback loops for enhanced customer discovery",
+  "industry": "E-commerce",
+  "complexity": "Complex",
+  "isRealProject": true,
+  "businessMetrics": {
+    "timeReduction": "76% (10 hours → 2.4 hours)",
+    "costSavings": "$89M annually",
+    "accuracyTarget": "95.7% (up from 78%)",
+    "throughputIncrease": "315% (1.2K → 4.9K queries/hour)",
+    "automationLevel": "76% overall"
+  },
+  "workflow": {
+    "totalDuration": 144,
+    "expectedAgents": 10,
+    "expectedSteps": 6,
+    "estimatedTime": "2.4 hours per optimization cycle",
+    "accuracy": "95.7%",
+    "steps": [
+      {
+        "name": "Query Analysis and Intent Detection",
+        "type": "automated",
+        "duration": 25,
+        "automationLevel": 94,
+        "inputs": ["Search queries", "User behavior", "Historical patterns"],
+        "outputs": ["Intent classification", "Query understanding", "Context signals"],
+        "agents": [
+          { "name": "Query Intent AI", "type": "ai", "status": "active" },
+          { "name": "Behavioral Analyzer", "type": "ai", "status": "active" }
+        ]
+      },
+      {
+        "name": "Product Matching and Ranking",
+        "type": "ai-assisted",
+        "duration": 45,
+        "automationLevel": 82,
+        "inputs": ["Query intent", "Product catalog", "Ranking signals"],
+        "outputs": ["Relevance scores", "Ranking adjustments", "Quality flags"],
+        "agents": [
+          { "name": "Ranking ML Model", "type": "ai", "status": "active" },
+          { "name": "Search Quality Analyst", "type": "human", "status": "active", "specialization": "Search relevance" }
+        ]
+      },
+      {
+        "name": "Quality Assessment",
+        "type": "human-led",
+        "duration": 35,
+        "automationLevel": 45,
+        "inputs": ["Search results", "Quality metrics", "User feedback"],
+        "outputs": ["Quality scores", "Improvement recommendations"],
+        "agents": [
+          { "name": "Quality Assessment AI", "type": "ai", "status": "active" },
+          { "name": "Senior Search Specialist", "type": "human", "status": "active", "specialization": "Search optimization" }
+        ],
+        "currentTask": "Evaluating 234 low-performing query clusters",
+        "queueSize": 156
+      },
+      {
+        "name": "Performance Monitoring",
+        "type": "automated",
+        "duration": 20,
+        "automationLevel": 96,
+        "inputs": ["Search metrics", "User engagement", "Business KPIs"],
+        "outputs": ["Performance dashboard", "Alert triggers"],
+        "agents": [
+          { "name": "Performance Monitor", "type": "ai", "status": "active" }
+        ]
+      },
+      {
+        "name": "Model Retraining",
+        "type": "ai-assisted",
+        "duration": 19,
+        "automationLevel": 88,
+        "inputs": ["Quality feedback", "User behavior", "Performance data"],
+        "outputs": ["Updated models", "A/B test configurations"],
+        "agents": [
+          { "name": "ML Training Pipeline", "type": "ai", "status": "active" },
+          { "name": "ML Engineer", "type": "human", "status": "active", "specialization": "Search ML" }
+        ]
+      }
+    ]
+  },
+  "extractedSections": {
+    "workflowSteps": [
+      {
+        "id": "search-step-1",
+        "title": "Intent-Driven Query Understanding",
+        "content": "Analyze search queries to understand user intent with 95.7% accuracy for optimal product matching",
+        "confidence": 0.94,
+        "validated": true,
+        "sourcePage": 14
+      },
+      {
+        "id": "search-step-2",
+        "title": "Dynamic Ranking Optimization",
+        "content": "Continuously optimize search ranking algorithms based on user behavior and business metrics",
+        "confidence": 0.91,
+        "validated": true,
+        "sourcePage": 22
+      }
+    ],
+    "qualityRequirements": [
+      {
+        "id": "search-qual-1",
+        "title": "Relevance Accuracy Standard",
+        "content": "Minimum 95% accuracy in matching user queries to relevant products",
+        "sourcePage": 11,
+        "guidelineQuote": "Accurate search results directly impact customer satisfaction and conversion rates"
+      }
+    ],
+    "agentRequirements": [
+      {
+        "id": "search-agent-1",
+        "name": "Search Quality Expert",
+        "role": "Query performance analysis and optimization strategy",
+        "skills": ["Search algorithms", "ML optimization", "User experience analysis"],
+        "workload": "75 query clusters/hour"
+      }
+    ],
+    "businessRequirements": [
+      {
+        "id": "search-biz-1",
+        "title": "Real-time Optimization",
+        "content": "Search quality improvements must be deployed within 2 hours of identification",
+        "priority": "High",
+        "timeline": "2 hours"
+      }
+    ]
+  },
+  "metadata": {
+    "sourcePage": 145,
+    "confidence": 0.89,
+    "textLength": 134000,
+    "guidelineQuote": "Optimized search relevance drives customer discovery and marketplace success",
+    "extractionDate": "2024-09-19",
+    "lastUpdated": "2024-09-25"
+  }
+}

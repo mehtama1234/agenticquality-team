@@ -1,0 +1,689 @@
+{
+  "templates": [
+    {
+      "id": "quality-dimension",
+      "name": "Quality Dimension",
+      "description": "Medical annotation quality control with multi-expert validation",
+      "category": "Medical & Healthcare",
+      "complexity": "expert",
+      "blockCount": 7,
+      "accuracy": "96.5%",
+      "icon": "Stethoscope",
+      "tags": ["medical", "validation", "quality"],
+      "workflow": {
+        "nodes": [
+          {
+            "id": "data-intake",
+            "type": "workflowBlock",
+            "position": { "x": 100, "y": 200 },
+            "data": {
+              "label": "Medical Data Intake",
+              "category": "input",
+              "description": "DICOM, HL7, and medical document ingestion",
+              "icon": "Upload",
+              "confidence": 100,
+              "accuracy": 100,
+              "estimatedTime": "1-2 min",
+              "qualityCriteria": [
+                { "name": "DICOM Compliance", "score": 98, "status": "pass" },
+                { "name": "Data Completeness", "score": 97, "status": "pass" },
+                { "name": "Format Validation", "score": 99, "status": "pass" }
+              ],
+              "aiAgent": true,
+              "humanRole": "Data Specialist"
+            }
+          },
+          {
+            "id": "initial-annotation",
+            "type": "workflowBlock",
+            "position": { "x": 350, "y": 150 },
+            "data": {
+              "label": "Initial Annotation",
+              "category": "process",
+              "description": "Primary radiologist annotation with AI assistance",
+              "icon": "Edit",
+              "confidence": 89,
+              "accuracy": 92,
+              "estimatedTime": "15-25 min",
+              "qualityCriteria": [
+                { "name": "Annotation Completeness", "score": 94, "status": "pass" },
+                { "name": "Clinical Accuracy", "score": 91, "status": "pass" },
+                { "name": "Protocol Adherence", "score": 96, "status": "pass" }
+              ],
+              "aiAgent": false,
+              "humanRole": "Primary Radiologist"
+            }
+          },
+          {
+            "id": "quality-assessment",
+            "type": "workflowBlock",
+            "position": { "x": 600, "y": 200 },
+            "data": {
+              "label": "Quality Assessment",
+              "category": "quality",
+              "description": "Multi-dimensional quality evaluation",
+              "icon": "Shield",
+              "confidence": 95,
+              "accuracy": 94,
+              "estimatedTime": "3-5 min",
+              "qualityCriteria": [
+                { "name": "Inter-rater Reliability", "score": 93, "status": "pass" },
+                { "name": "Clinical Guidelines", "score": 96, "status": "pass" },
+                { "name": "Technical Quality", "score": 92, "status": "pass" }
+              ],
+              "aiAgent": true,
+              "humanRole": "Quality Supervisor"
+            }
+          },
+          {
+            "id": "expert-review",
+            "type": "workflowBlock",
+            "position": { "x": 350, "y": 300 },
+            "data": {
+              "label": "Expert Review",
+              "category": "quality",
+              "description": "Senior radiologist validation for complex cases",
+              "icon": "Users",
+              "confidence": 98,
+              "accuracy": 97,
+              "estimatedTime": "8-12 min",
+              "qualityCriteria": [
+                { "name": "Diagnostic Accuracy", "score": 98, "status": "pass" },
+                { "name": "Case Complexity", "score": 95, "status": "pass" },
+                { "name": "Teaching Value", "score": 89, "status": "pass" }
+              ],
+              "aiAgent": false,
+              "humanRole": "Senior Radiologist"
+            }
+          },
+          {
+            "id": "consensus-validation",
+            "type": "workflowBlock",
+            "position": { "x": 600, "y": 350 },
+            "data": {
+              "label": "Consensus Validation",
+              "category": "quality",
+              "description": "Multi-expert consensus for edge cases",
+              "icon": "Users",
+              "confidence": 99,
+              "accuracy": 98,
+              "estimatedTime": "20-30 min",
+              "qualityCriteria": [
+                { "name": "Expert Agreement", "score": 97, "status": "pass" },
+                { "name": "Diagnostic Confidence", "score": 96, "status": "pass" },
+                { "name": "Clinical Relevance", "score": 99, "status": "pass" }
+              ],
+              "aiAgent": false,
+              "humanRole": "Expert Panel"
+            }
+          },
+          {
+            "id": "final-certification",
+            "type": "workflowBlock",
+            "position": { "x": 850, "y": 275 },
+            "data": {
+              "label": "Final Certification",
+              "category": "output",
+              "description": "Quality certificate and audit trail generation",
+              "icon": "CheckCircle",
+              "confidence": 100,
+              "accuracy": 99,
+              "estimatedTime": "1-2 min",
+              "qualityCriteria": [
+                { "name": "Certification Standards", "score": 100, "status": "pass" },
+                { "name": "Audit Trail", "score": 98, "status": "pass" },
+                { "name": "Regulatory Compliance", "score": 99, "status": "pass" }
+              ],
+              "aiAgent": true,
+              "humanRole": "Quality Manager"
+            }
+          }
+        ],
+        "edges": [
+          { "id": "e1", "source": "data-intake", "target": "initial-annotation" },
+          { "id": "e2", "source": "initial-annotation", "target": "quality-assessment" },
+          { "id": "e3", "source": "initial-annotation", "target": "expert-review" },
+          { "id": "e4", "source": "quality-assessment", "target": "consensus-validation" },
+          { "id": "e5", "source": "expert-review", "target": "consensus-validation" },
+          { "id": "e6", "source": "consensus-validation", "target": "final-certification" }
+        ]
+      }
+    },
+    {
+      "id": "financial-compliance",
+      "name": "Financial Compliance",
+      "description": "Regulatory compliance monitoring for financial documents",
+      "category": "Financial Services",
+      "complexity": "advanced",
+      "blockCount": 11,
+      "accuracy": "94.2%",
+      "icon": "DollarSign",
+      "tags": ["finance", "compliance", "monitoring"],
+      "workflow": {
+        "nodes": [
+          {
+            "id": "document-intake",
+            "type": "workflowBlock",
+            "position": { "x": 100, "y": 150 },
+            "data": {
+              "label": "Document Intake",
+              "category": "input",
+              "description": "Financial document ingestion and validation",
+              "icon": "Upload",
+              "confidence": 98,
+              "accuracy": 99
+            }
+          },
+          {
+            "id": "compliance-check",
+            "type": "workflowBlock",
+            "position": { "x": 350, "y": 150 },
+            "data": {
+              "label": "Compliance Check",
+              "category": "quality",
+              "description": "Regulatory compliance validation",
+              "icon": "Shield",
+              "confidence": 94,
+              "accuracy": 96
+            }
+          },
+          {
+            "id": "risk-assessment",
+            "type": "workflowBlock",
+            "position": { "x": 600, "y": 150 },
+            "data": {
+              "label": "Risk Assessment",
+              "category": "ai",
+              "description": "AI-powered risk evaluation",
+              "icon": "AlertTriangle",
+              "confidence": 91,
+              "accuracy": 93
+            }
+          },
+          {
+            "id": "compliance-report",
+            "type": "workflowBlock",
+            "position": { "x": 850, "y": 150 },
+            "data": {
+              "label": "Compliance Report",
+              "category": "output",
+              "description": "Generate compliance documentation",
+              "icon": "FileText",
+              "confidence": 97,
+              "accuracy": 98
+            }
+          }
+        ],
+        "edges": [
+          { "id": "e1", "source": "document-intake", "target": "compliance-check" },
+          { "id": "e2", "source": "compliance-check", "target": "risk-assessment" },
+          { "id": "e3", "source": "risk-assessment", "target": "compliance-report" }
+        ]
+      }
+    },
+    {
+      "id": "customer-intelligence",
+      "name": "Customer Intelligence",
+      "description": "Customer feedback analysis and sentiment tracking",
+      "category": "Customer Experience",
+      "complexity": "simple",
+      "blockCount": 5,
+      "accuracy": "92.8%",
+      "icon": "Users",
+      "tags": ["customer", "sentiment", "feedback"],
+      "workflow": {
+        "nodes": [
+          {
+            "id": "feedback-intake",
+            "type": "workflowBlock",
+            "position": { "x": 100, "y": 150 },
+            "data": {
+              "label": "Feedback Intake",
+              "category": "input",
+              "description": "Collect customer feedback from multiple channels",
+              "icon": "Upload",
+              "confidence": 95,
+              "accuracy": 97
+            }
+          },
+          {
+            "id": "sentiment-analysis",
+            "type": "workflowBlock",
+            "position": { "x": 350, "y": 150 },
+            "data": {
+              "label": "Sentiment Analysis",
+              "category": "ai",
+              "description": "AI-powered sentiment classification",
+              "icon": "Brain",
+              "confidence": 89,
+              "accuracy": 91
+            }
+          },
+          {
+            "id": "insight-generation",
+            "type": "workflowBlock",
+            "position": { "x": 600, "y": 150 },
+            "data": {
+              "label": "Insight Generation",
+              "category": "ai",
+              "description": "Generate actionable customer insights",
+              "icon": "TrendingUp",
+              "confidence": 87,
+              "accuracy": 89
+            }
+          },
+          {
+            "id": "dashboard-update",
+            "type": "workflowBlock",
+            "position": { "x": 850, "y": 150 },
+            "data": {
+              "label": "Dashboard Update",
+              "category": "output",
+              "description": "Update customer intelligence dashboard",
+              "icon": "BarChart3",
+              "confidence": 99,
+              "accuracy": 99
+            }
+          }
+        ],
+        "edges": [
+          { "id": "e1", "source": "feedback-intake", "target": "sentiment-analysis" },
+          { "id": "e2", "source": "sentiment-analysis", "target": "insight-generation" },
+          { "id": "e3", "source": "insight-generation", "target": "dashboard-update" }
+        ]
+      }
+    },
+    {
+      "id": "predictive-quality",
+      "name": "Predictive Quality",
+      "description": "Predictive quality monitoring with real-time alerts",
+      "category": "Quality Assurance",
+      "complexity": "advanced",
+      "blockCount": 8,
+      "accuracy": "95.1%",
+      "icon": "TrendingUp",
+      "tags": ["predictive", "quality", "alerts"],
+      "workflow": {
+        "nodes": [
+          {
+            "id": "data-monitoring",
+            "type": "workflowBlock",
+            "position": { "x": 100, "y": 150 },
+            "data": {
+              "label": "Data Monitoring",
+              "category": "input",
+              "description": "Continuous data quality monitoring",
+              "icon": "Activity",
+              "confidence": 96,
+              "accuracy": 97
+            }
+          },
+          {
+            "id": "quality-prediction",
+            "type": "workflowBlock",
+            "position": { "x": 350, "y": 150 },
+            "data": {
+              "label": "Quality Prediction",
+              "category": "ai",
+              "description": "ML-based quality forecasting",
+              "icon": "TrendingUp",
+              "confidence": 92,
+              "accuracy": 94
+            }
+          },
+          {
+            "id": "anomaly-detection",
+            "type": "workflowBlock",
+            "position": { "x": 600, "y": 150 },
+            "data": {
+              "label": "Anomaly Detection",
+              "category": "ai",
+              "description": "Detect quality anomalies and patterns",
+              "icon": "AlertTriangle",
+              "confidence": 88,
+              "accuracy": 91
+            }
+          },
+          {
+            "id": "alert-system",
+            "type": "workflowBlock",
+            "position": { "x": 850, "y": 150 },
+            "data": {
+              "label": "Alert System",
+              "category": "output",
+              "description": "Real-time quality alerts and notifications",
+              "icon": "Bell",
+              "confidence": 99,
+              "accuracy": 99
+            }
+          }
+        ],
+        "edges": [
+          { "id": "e1", "source": "data-monitoring", "target": "quality-prediction" },
+          { "id": "e2", "source": "quality-prediction", "target": "anomaly-detection" },
+          { "id": "e3", "source": "anomaly-detection", "target": "alert-system" }
+        ]
+      }
+    },
+    {
+      "id": "content-moderation",
+      "name": "Content Moderation",
+      "description": "Automated content safety and moderation pipeline",
+      "category": "Content Safety",
+      "complexity": "advanced",
+      "blockCount": 6,
+      "accuracy": "93.7%",
+      "icon": "Shield",
+      "tags": ["content", "moderation", "safety"],
+      "workflow": {
+        "nodes": [
+          {
+            "id": "content-intake",
+            "type": "workflowBlock",
+            "position": { "x": 100, "y": 150 },
+            "data": {
+              "label": "Content Intake",
+              "category": "input",
+              "description": "Ingest user-generated content",
+              "icon": "Upload",
+              "confidence": 98,
+              "accuracy": 99
+            }
+          },
+          {
+            "id": "safety-screening",
+            "type": "workflowBlock",
+            "position": { "x": 350, "y": 150 },
+            "data": {
+              "label": "Safety Screening",
+              "category": "ai",
+              "description": "AI-powered content safety analysis",
+              "icon": "Shield",
+              "confidence": 91,
+              "accuracy": 93
+            }
+          },
+          {
+            "id": "human-review",
+            "type": "workflowBlock",
+            "position": { "x": 600, "y": 150 },
+            "data": {
+              "label": "Human Review",
+              "category": "quality",
+              "description": "Expert human moderation review",
+              "icon": "Users",
+              "confidence": 96,
+              "accuracy": 98
+            }
+          },
+          {
+            "id": "moderation-action",
+            "type": "workflowBlock",
+            "position": { "x": 850, "y": 150 },
+            "data": {
+              "label": "Moderation Action",
+              "category": "output",
+              "description": "Execute content moderation decisions",
+              "icon": "CheckCircle",
+              "confidence": 99,
+              "accuracy": 99
+            }
+          }
+        ],
+        "edges": [
+          { "id": "e1", "source": "content-intake", "target": "safety-screening" },
+          { "id": "e2", "source": "safety-screening", "target": "human-review" },
+          { "id": "e3", "source": "human-review", "target": "moderation-action" }
+        ]
+      }
+    },
+    {
+      "id": "document-intelligence",
+      "name": "Document Intelligence",
+      "description": "Extract insights from unstructured documents",
+      "category": "Document Processing",
+      "complexity": "expert",
+      "blockCount": 9,
+      "accuracy": "94.9%",
+      "icon": "FileText",
+      "tags": ["documents", "extraction", "intelligence"],
+      "workflow": {
+        "nodes": [
+          {
+            "id": "document-upload",
+            "type": "workflowBlock",
+            "position": { "x": 100, "y": 150 },
+            "data": {
+              "label": "Document Upload",
+              "category": "input",
+              "description": "Upload and validate documents",
+              "icon": "Upload",
+              "confidence": 99,
+              "accuracy": 99
+            }
+          },
+          {
+            "id": "text-extraction",
+            "type": "workflowBlock",
+            "position": { "x": 350, "y": 150 },
+            "data": {
+              "label": "Text Extraction",
+              "category": "ai",
+              "description": "OCR and text extraction from documents",
+              "icon": "FileText",
+              "confidence": 93,
+              "accuracy": 95
+            }
+          },
+          {
+            "id": "entity-recognition",
+            "type": "workflowBlock",
+            "position": { "x": 600, "y": 150 },
+            "data": {
+              "label": "Entity Recognition",
+              "category": "ai",
+              "description": "Extract entities and relationships",
+              "icon": "Search",
+              "confidence": 89,
+              "accuracy": 91
+            }
+          },
+          {
+            "id": "intelligence-report",
+            "type": "workflowBlock",
+            "position": { "x": 850, "y": 150 },
+            "data": {
+              "label": "Intelligence Report",
+              "category": "output",
+              "description": "Generate structured intelligence report",
+              "icon": "BarChart3",
+              "confidence": 96,
+              "accuracy": 97
+            }
+          }
+        ],
+        "edges": [
+          { "id": "e1", "source": "document-upload", "target": "text-extraction" },
+          { "id": "e2", "source": "text-extraction", "target": "entity-recognition" },
+          { "id": "e3", "source": "entity-recognition", "target": "intelligence-report" }
+        ]
+      }
+    },
+    {
+      "id": "anomaly-detection",
+      "name": "Anomaly Detection",
+      "description": "Real-time anomaly detection and alerting system",
+      "category": "Monitoring",
+      "complexity": "advanced",
+      "blockCount": 7,
+      "accuracy": "96.2%",
+      "icon": "Activity",
+      "tags": ["anomaly", "detection", "monitoring"],
+      "workflow": {
+        "nodes": [
+          {
+            "id": "data-stream",
+            "type": "workflowBlock",
+            "position": { "x": 100, "y": 150 },
+            "data": {
+              "label": "Data Stream",
+              "category": "input",
+              "description": "Real-time data streaming",
+              "icon": "Network",
+              "confidence": 98,
+              "accuracy": 99
+            }
+          },
+          {
+            "id": "pattern-analysis",
+            "type": "workflowBlock",
+            "position": { "x": 350, "y": 150 },
+            "data": {
+              "label": "Pattern Analysis",
+              "category": "ai",
+              "description": "ML-based pattern recognition",
+              "icon": "Search",
+              "confidence": 94,
+              "accuracy": 96
+            }
+          },
+          {
+            "id": "anomaly-scoring",
+            "type": "workflowBlock",
+            "position": { "x": 600, "y": 150 },
+            "data": {
+              "label": "Anomaly Scoring",
+              "category": "ai",
+              "description": "Score and rank detected anomalies",
+              "icon": "Target",
+              "confidence": 91,
+              "accuracy": 93
+            }
+          },
+          {
+            "id": "alert-dispatch",
+            "type": "workflowBlock",
+            "position": { "x": 850, "y": 150 },
+            "data": {
+              "label": "Alert Dispatch",
+              "category": "output",
+              "description": "Send alerts based on severity",
+              "icon": "Bell",
+              "confidence": 99,
+              "accuracy": 99
+            }
+          }
+        ],
+        "edges": [
+          { "id": "e1", "source": "data-stream", "target": "pattern-analysis" },
+          { "id": "e2", "source": "pattern-analysis", "target": "anomaly-scoring" },
+          { "id": "e3", "source": "anomaly-scoring", "target": "alert-dispatch" }
+        ]
+      }
+    },
+    {
+      "id": "performance-optimization",
+      "name": "Performance Optimization",
+      "description": "Automated performance monitoring and optimization",
+      "category": "Performance",
+      "complexity": "expert",
+      "blockCount": 10,
+      "accuracy": "95.8%",
+      "icon": "Zap",
+      "tags": ["performance", "optimization", "monitoring"],
+      "workflow": {
+        "nodes": [
+          {
+            "id": "metrics-collection",
+            "type": "workflowBlock",
+            "position": { "x": 100, "y": 150 },
+            "data": {
+              "label": "Metrics Collection",
+              "category": "input",
+              "description": "Collect system performance metrics",
+              "icon": "BarChart3",
+              "confidence": 98,
+              "accuracy": 99
+            }
+          },
+          {
+            "id": "performance-analysis",
+            "type": "workflowBlock",
+            "position": { "x": 350, "y": 150 },
+            "data": {
+              "label": "Performance Analysis",
+              "category": "ai",
+              "description": "AI-powered performance analysis",
+              "icon": "TrendingUp",
+              "confidence": 92,
+              "accuracy": 94
+            }
+          },
+          {
+            "id": "optimization-engine",
+            "type": "workflowBlock",
+            "position": { "x": 600, "y": 150 },
+            "data": {
+              "label": "Optimization Engine",
+              "category": "ai",
+              "description": "Generate optimization recommendations",
+              "icon": "Zap",
+              "confidence": 89,
+              "accuracy": 91
+            }
+          },
+          {
+            "id": "auto-optimization",
+            "type": "workflowBlock",
+            "position": { "x": 850, "y": 150 },
+            "data": {
+              "label": "Auto Optimization",
+              "category": "output",
+              "description": "Apply automated optimizations",
+              "icon": "Settings",
+              "confidence": 94,
+              "accuracy": 96
+            }
+          }
+        ],
+        "edges": [
+          { "id": "e1", "source": "metrics-collection", "target": "performance-analysis" },
+          { "id": "e2", "source": "performance-analysis", "target": "optimization-engine" },
+          { "id": "e3", "source": "optimization-engine", "target": "auto-optimization" }
+        ]
+      }
+    }
+  ],
+  "categories": [
+    "All Categories",
+    "Medical & Healthcare",
+    "Financial Services",
+    "Customer Experience",
+    "Quality Assurance",
+    "Content Safety",
+    "Document Processing",
+    "Monitoring",
+    "Performance"
+  ],
+  "complexityLevels": {
+    "simple": {
+      "color": "bg-green-100 text-green-700 border-green-200",
+      "description": "Easy to set up and configure"
+    },
+    "advanced": {
+      "color": "bg-orange-100 text-orange-700 border-orange-200",
+      "description": "Requires some configuration"
+    },
+    "expert": {
+      "color": "bg-red-100 text-red-700 border-red-200",
+      "description": "Complex setup and configuration"
+    }
+  },
+  "meta": {
+    "version": "1.0.0",
+    "lastUpdated": "2025-01-02",
+    "description": "Workflow templates for quality-driven processes",
+    "totalTemplates": 8,
+    "totalCategories": 9
+  }
+}

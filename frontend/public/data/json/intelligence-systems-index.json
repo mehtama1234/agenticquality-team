@@ -1,0 +1,59 @@
+{
+  "systems": [
+    {
+      "id": "router-intelligence-showcase",
+      "name": "Router Intelligence & Decision System",
+      "category": "infrastructure",
+      "type": "router-system",
+      "isLiveSystem": true,
+      "file": "router-intelligence-showcase.json",
+      "description": "Real-time demonstration of intelligent routing decisions with guideline parsing, expert selection, and meta-learning capabilities",
+      "keyMetrics": {
+        "routingAccuracy": "98.7%",
+        "guidelineCompliance": "96.3%",
+        "responseTime": "142ms",
+        "learningVelocity": "12% improvement/week"
+      }
+    },
+    {
+      "id": "aggregation-quality-showcase",
+      "name": "Aggregation Quality & Strategy Engine",
+      "category": "infrastructure",
+      "type": "aggregation-system",
+      "isLiveSystem": true,
+      "file": "aggregation-quality-showcase.json",
+      "description": "Advanced result aggregation system demonstrating weighted consensus, conflict resolution, and evidence-based quality scoring",
+      "keyMetrics": {
+        "consensusAccuracy": "97.4%",
+        "conflictResolution": "93.7%",
+        "qualityImprovement": "18.5%",
+        "processingSpeed": "89ms"
+      }
+    },
+    {
+      "id": "evaluation-excellence-showcase",
+      "name": "Evaluation Excellence & Quality Assessment Engine",
+      "category": "infrastructure",
+      "type": "evaluation-system",
+      "isLiveSystem": true,
+      "file": "evaluation-excellence-showcase.json",
+      "description": "Comprehensive quality evaluation system with dimensional scoring, business impact assessment, and continuous improvement recommendations",
+      "keyMetrics": {
+        "qualityAccuracy": "97.8%",
+        "businessImpactPrediction": "94.3%",
+        "riskDetection": "96.1%",
+        "systemOptimization": "15.2%"
+      }
+    }
+  ],
+  "meta": {
+    "defaultSystemId": "router-intelligence-showcase",
+    "lastUpdated": "2025-01-15",
+    "totalSystems": 3,
+    "liveSystems": 3,
+    "categories": ["infrastructure"],
+    "systemTypes": ["router-system", "aggregation-system", "evaluation-system"],
+    "refreshRate": "real-time",
+    "dataIntegrity": "validated"
+  }
+}

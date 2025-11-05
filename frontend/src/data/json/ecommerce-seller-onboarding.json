@@ -1,0 +1,116 @@
+{
+  "id": "ecommerce-seller-onboarding",
+  "name": "E-commerce Seller Onboarding Quality Control",
+  "description": "Quality control system for new seller product listings to ensure compliance with marketplace standards",
+  "industry": "E-commerce",
+  "complexity": "Medium",
+  "isRealProject": true,
+  "businessMetrics": {
+    "timeReduction": "78% (12 hours → 2.5 hours)",
+    "costSavings": "$850K annually",
+    "accuracyTarget": "97% (up from 79%)",
+    "throughputIncrease": "320% (50 → 210 listings/day)",
+    "automationLevel": "78% overall"
+  },
+  "workflow": {
+    "totalDuration": 150,
+    "expectedAgents": 8,
+    "expectedSteps": 6,
+    "estimatedTime": "2.5 hours per batch",
+    "accuracy": "97%",
+    "steps": [
+      {
+        "name": "Seller Data Validation",
+        "type": "automated",
+        "duration": 20,
+        "automationLevel": 95,
+        "inputs": ["Seller information", "Product data", "Compliance requirements"],
+        "outputs": ["Validation report", "Risk flags"],
+        "agents": [
+          { "name": "Compliance Validator", "type": "ai", "status": "active" }
+        ]
+      },
+      {
+        "name": "Product Listing Review",
+        "type": "ai-assisted",
+        "duration": 45,
+        "automationLevel": 65,
+        "inputs": ["Product listings", "Marketplace guidelines"],
+        "outputs": ["Compliance score", "Required changes"],
+        "agents": [
+          { "name": "Listing Analyzer", "type": "ai", "status": "active" },
+          { "name": "Marketplace Specialist", "type": "human", "status": "active", "specialization": "E-commerce compliance" }
+        ]
+      },
+      {
+        "name": "Quality Gate Approval",
+        "type": "human-led",
+        "duration": 30,
+        "automationLevel": 40,
+        "inputs": ["Compliance reports", "Risk assessments"],
+        "outputs": ["Approval decision", "Onboarding status"],
+        "agents": [
+          { "name": "Quality Gate AI", "type": "ai", "status": "active" },
+          { "name": "Senior Compliance Officer", "type": "human", "status": "active", "specialization": "Marketplace policy" }
+        ],
+        "currentTask": "Reviewing high-risk seller applications",
+        "queueSize": 23
+      }
+    ]
+  },
+  "extractedSections": {
+    "workflowSteps": [
+      {
+        "id": "seller-step-1",
+        "title": "Business Verification Requirements",
+        "content": "All sellers must provide valid business registration, tax information, and identity verification documents",
+        "confidence": 0.98,
+        "validated": true,
+        "sourcePage": 5
+      },
+      {
+        "id": "seller-step-2",
+        "title": "Product Compliance Standards",
+        "content": "Products must meet safety standards, have accurate descriptions, and comply with category-specific requirements",
+        "confidence": 0.94,
+        "validated": true,
+        "sourcePage": 12
+      }
+    ],
+    "qualityRequirements": [
+      {
+        "id": "seller-qual-1",
+        "title": "Documentation Completeness",
+        "content": "Minimum 97% completeness score for all required seller documentation",
+        "sourcePage": 8,
+        "guidelineQuote": "Complete and accurate documentation is essential for marketplace trust and compliance"
+      }
+    ],
+    "agentRequirements": [
+      {
+        "id": "seller-agent-1",
+        "name": "Compliance Specialist",
+        "role": "Complex case review and policy interpretation",
+        "skills": ["E-commerce policy expertise", "Risk assessment"],
+        "workload": "15 applications/hour"
+      }
+    ],
+    "businessRequirements": [
+      {
+        "id": "seller-biz-1",
+        "title": "Onboarding Speed Target",
+        "content": "New sellers should be onboarded within 48 hours of application submission",
+        "priority": "High",
+        "timeline": "48 hours"
+      }
+    ]
+  },
+  "metadata": {
+    "sourcePage": 89,
+    "confidence": 0.89,
+    "textLength": 67000,
+    "guidelineQuote": "Rigorous seller onboarding ensures marketplace quality and customer protection",
+    "extractionDate": "2024-09-20",
+    "lastUpdated": "2024-09-28"
+  }
+}

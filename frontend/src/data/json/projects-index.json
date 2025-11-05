@@ -1,0 +1,75 @@
+{
+  "projects": [
+    {
+      "id": "amazon-retail-q4",
+      "name": "Amazon Retail Q4 Product Quality Initiative",
+      "industry": "E-commerce",
+      "complexity": "Complex",
+      "isRealProject": true,
+      "file": "amazon-retail-q4.json"
+    },
+    {
+      "id": "ecommerce-3p-consistency",
+      "name": "E-commerce Company 3P Consistency Evaluation",
+      "industry": "E-commerce",
+      "complexity": "Medium",
+      "isRealProject": true,
+      "file": "ecommerce-3p-consistency.json"
+    },
+    {
+      "id": "medical-pneumonia",
+      "name": "Medical Imaging - Pneumonia Detection",
+      "industry": "Healthcare",
+      "complexity": "Complex",
+      "isRealProject": false,
+      "file": "medical-pneumonia.json"
+    },
+    {
+      "id": "marketplace-product-categorization",
+      "name": "Marketplace Product Categorization",
+      "industry": "E-commerce",
+      "complexity": "Complex",
+      "isRealProject": true,
+      "file": "marketplace-product-categorization.json"
+    },
+    {
+      "id": "ecommerce-seller-onboarding",
+      "name": "E-commerce Seller Onboarding Quality Control",
+      "industry": "E-commerce",
+      "complexity": "Medium",
+      "isRealProject": true,
+      "file": "ecommerce-seller-onboarding.json"
+    },
+    {
+      "id": "ecommerce-product-reviews",
+      "name": "E-commerce Product Review Quality Analysis",
+      "industry": "E-commerce",
+      "complexity": "Complex",
+      "isRealProject": true,
+      "file": "ecommerce-product-reviews.json"
+    },
+    {
+      "id": "content-moderation-pipeline",
+      "name": "Content Moderation Pipeline",
+      "industry": "E-commerce",
+      "complexity": "Complex",
+      "isRealProject": true,
+      "file": "content-moderation-pipeline.json"
+    },
+    {
+      "id": "search-relevance-optimization",
+      "name": "Search Relevance Optimization",
+      "industry": "E-commerce",
+      "complexity": "Complex",
+      "isRealProject": true,
+      "file": "search-relevance-optimization.json"
+    }
+  ],
+  "meta": {
+    "defaultProjectId": "amazon-retail-q4",
+    "lastUpdated": "2024-10-02",
+    "totalProjects": 8,
+    "realProjects": 7,
+    "demoProjects": 1
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "id": "aggregation-quality-showcase",
+  "name": "Aggregation Quality & Strategy Engine",
+  "description": "Advanced result aggregation system demonstrating weighted consensus, conflict resolution, and evidence-based quality scoring",
+  "category": "infrastructure",
+  "type": "aggregation-system",
+  "isLiveSystem": true,
+  "businessMetrics": {
+    "consensusAccuracy": "97.4% aggregation accuracy",
+    "conflictResolution": "93.7% successful resolution",
+    "qualityImprovement": "18.5% vs individual experts",
+    "processingSpeed": "89ms average aggregation",
+    "evidenceUtilization": "91.2% evidence incorporation"
+  },
+  "systemCapabilities": {
+    "aggregationStrategies": 5,
+    "activeExperts": 23,
+    "evidenceSources": 12,
+    "conflictPatterns": 34,
+    "qualityDimensions": 8
+  },
+  "aggregationEvents": [
+    {
+      "id": "agg-001",
+      "timestamp": "2025-01-15T15:12:34Z",
+      "taskId": "task-medical-diagnosis-review-73",
+      "strategyUsed": "weighted_consensus",
+      "processingTime": 156,
+      "expertContributions": [
+        {
+          "expertId": "human-dr-martinez",
+          "type": "human",
+          "name": "Dr. Elena Martinez",
+          "confidence": 94.2,
+          "weight": 0.45,
+          "evidenceCount": 7,
+          "result": "pneumonia_confirmed",
+          "reasoning": "Classic consolidation pattern visible in right lower lobe",
+          "qualityScore": 96.1
+        },
+        {
+          "expertId": "ai-medical-vision-v2",
+          "type": "ai",
+          "name": "Medical Vision AI v2.1",
+          "confidence": 91.8,
+          "weight": 0.35,
+          "evidenceCount": 12,
+          "result": "pneumonia_likely",
+          "reasoning": "Opacity detection confidence 91.8%, consistent with pneumonia",
+          "qualityScore": 93.4
+        },
+        {
+          "expertId": "human-dr-kim",
+          "type": "human",
+          "name": "Dr. Sarah Kim",
+          "confidence": 88.9,
+          "weight": 0.2,
+          "evidenceCount": 5,
+          "result": "pneumonia_confirmed",
+          "reasoning": "Agrees with Martinez assessment, air bronchograms present",
+          "qualityScore": 91.7
+        }
+      ],
+      "aggregationResult": {
+        "finalResult": "pneumonia_confirmed",
+        "finalConfidence": 93.6,
+        "consensusLevel": 94.8,
+        "conflictDetected": false,
+        "qualityScore": 95.2,
+        "uncertainty": 6.4,
+        "evidenceStrength": 8.9
+      },
+      "strategyDetails": {
+        "name": "weighted_consensus",
+        "reasoning": "Medical domain requires expert weighting based on specialization",
+        "weightingFactors": ["experience_years", "accuracy_history", "domain_expertise"],
+        "confidenceThreshold": 85.0,
+        "consensusThreshold": 90.0
+      },
+      "qualityMetrics": {
+        "dimensionScores": {
+          "accuracy": 95.2,
+          "consistency": 94.8,
+          "completeness": 92.1,
+          "reliability": 96.3,
+          "timeliness": 89.7
+        },
+        "overallScore": 94.8,
+        "businessImpact": 9.1,
+        "riskLevel": "low"
+      }
+    },
+    {
+      "id": "agg-002",
+      "timestamp": "2025-01-15T15:18:47Z",
+      "taskId": "task-legal-clause-analysis-28",
+      "strategyUsed": "conservative",
+      "processingTime": 234,
+      "expertContributions": [
+        {
+          "expertId": "human-james-legal",
+          "type": "human",
+          "name": "James Patterson, Esq.",
+          "confidence": 97.3,
+          "weight": 0.6,
+          "evidenceCount": 9,
+          "result": "high_risk_clause",
+          "reasoning": "Indemnification clause heavily favors counterparty",
+          "qualityScore": 97.8
+        },
+        {
+          "expertId": "ai-legal-assistant-v1",
+          "type": "ai",
+          "name": "Legal Analysis AI v1.2",
+          "confidence": 76.4,
+          "weight": 0.25,
+          "evidenceCount": 15,
+          "result": "medium_risk_clause",
+          "reasoning": "Pattern matches medium risk category, some protective language present",
+          "qualityScore": 84.2
+        },
+        {
+          "expertId": "human-lisa-corporate",
+          "type": "human",
+          "name": "Lisa Wong, J.D.",
+          "confidence": 89.1,
+          "weight": 0.15,
+          "evidenceCount": 6,
+          "result": "high_risk_clause",
+          "reasoning": "Agrees with James - insufficient liability protection",
+          "qualityScore": 92.3
+        }
+      ],
+      "aggregationResult": {
+        "finalResult": "high_risk_clause",
+        "finalConfidence": 91.7,
+        "consensusLevel": 78.3,
+        "conflictDetected": true,
+        "qualityScore": 93.1,
+        "uncertainty": 21.7,
+        "evidenceStrength": 7.6
+      },
+      "conflictResolution": {
+        "conflictType": "confidence_disagreement",
+        "conflictingExperts": ["ai-legal-assistant-v1"],
+        "resolutionStrategy": "defer_to_human_expertise",
+        "reasoning": "Legal liability assessment requires human judgment",
+        "confidence": 87.3,
+        "alternativeInterpretations": [
+          { "expert": "ai-legal-assistant-v1", "reasoning": "AI flagged protective subclauses" }
+        ]
+      },
+      "strategyDetails": {
+        "name": "conservative",
+        "reasoning": "Legal domain with liability concerns requires conservative approach",
+        "riskTolerance": "low",
+        "safetyMargin": 15.0,
+        "humanExpertBias": 0.75
+      },
+      "qualityMetrics": {
+        "dimensionScores": {
+          "accuracy": 93.1,
+          "consistency": 78.3,
+          "completeness": 89.4,
+          "reliability": 94.7,
+          "timeliness": 87.2
+        },
+        "overallScore": 88.5,
+        "businessImpact": 8.9,
+        "riskLevel": "medium"
+      }
+    },
+    {
+      "id": "agg-003",
+      "timestamp": "2025-01-15T15:25:12Z",
+      "taskId": "task-creative-marketing-copy-41",
+      "strategyUsed": "creative",
+      "processingTime": 98,
+      "expertContributions": [
+        {
+          "expertId": "human-alex-creative",
+          "type": "human",
+          "name": "Alex Rivera",
+          "confidence": 87.4,
+          "weight": 0.4,
+          "evidenceCount": 4,
+          "result": "innovative_approach_a",
+          "reasoning": "Bold creative direction with strong brand alignment",
+          "qualityScore": 91.2
+        },
+        {
+          "expertId": "ai-creative-writer-v3",
+          "type": "ai",
+          "name": "Creative AI Writer v3.0",
+          "confidence": 92.6,
+          "weight": 0.35,
+          "evidenceCount": 8,
+          "result": "innovative_approach_b",
+          "reasoning": "Data-driven creative optimization with A/B test potential",
+          "qualityScore": 89.7
+        },
+        {
+          "expertId": "human-maya-brand",
+          "type": "human",
+          "name": "Maya Chen",
+          "confidence": 78.9,
+          "weight": 0.25,
+          "evidenceCount": 6,
+          "result": "hybrid_approach",
+          "reasoning": "Combine elements from both approaches for maximum impact",
+          "qualityScore": 85.3
+        }
+      ],
+      "aggregationResult": {
+        "finalResult": "creative_hybrid_synthesis",
+        "finalConfidence": 89.2,
+        "consensusLevel": 67.4,
+        "conflictDetected": true,
+        "qualityScore": 88.9,
+        "uncertainty": 32.6,
+        "evidenceStrength": 6.8
+      },
+      "creativeSynthesis": {
+        "synthesisType": "innovative_combination",
+        "combinedElements": ["bold_direction", "data_optimization", "brand_alignment"],
+        "diversityScore": 8.7,
+        "innovationIndex": 91.3,
+        "marketDifferentiation": 87.6
+      },
+      "strategyDetails": {
+        "name": "creative",
+        "reasoning": "Creative domain benefits from diverse perspectives and synthesis",
+        "diversityWeight": 0.4,
+        "innovationBonus": 0.2,
+        "consensusRequired": false
+      },
+      "qualityMetrics": {
+        "dimensionScores": {
+          "creativity": 91.3,
+          "brandAlignment": 87.6,
+          "marketAppeal": 88.9,
+          "feasibility": 84.2,
+          "innovation": 93.1
+        },
+        "overallScore": 89.0,
+        "businessImpact": 8.4,
+        "riskLevel": "medium"
+      }
+    }
+  ],
+  "systemMetrics": {
+    "totalAggregations": 2156,
+    "averageQualityImprovement": 18.5,
+    "successfulResolutions": 93.7,
+    "averageProcessingTime": 127,
+    "strategyDistribution": {
+      "weighted_consensus": 45.2,
+      "conservative": 23.1,
+      "creative": 18.7,
+      "evidence_based": 8.9,
+      "domain_specific": 4.1
+    },
+    "conflictResolutionRate": 91.3,
+    "evidenceUtilizationRate": 87.6
+  },
+  "realTimeEvents": [
+    {
+      "id": "event-001",
+      "timestamp": "2025-01-15T15:30:45Z",
+      "type": "aggregation_complete",
+      "severity": "info",
+      "title": "High Quality Consensus Achieved",
+      "description": "Weighted consensus aggregation achieved 96.2% quality score with 3 experts",
+      "details": {
+        "strategy": "weighted_consensus",
+        "finalQuality": 96.2,
+        "consensusLevel": 94.8,
+        "processingTime": "142ms"
+      }
+    },
+    {
+      "id": "event-002",
+      "timestamp": "2025-01-15T15:32:18Z",
+      "type": "conflict_resolved",
+      "severity": "warning",
+      "title": "Expert Conflict Successfully Resolved",
+      "description": "Conservative strategy resolved disagreement between AI and human experts",
+      "details": {
+        "conflictType": "result_disagreement",
+        "resolutionMethod": "defer_to_expertise",
+        "finalConfidence": 89.4,
+        "riskMitigation": "high"
+      }
+    },
+    {
+      "id": "event-003",
+      "timestamp": "2025-01-15T15:34:52Z",
+      "type": "quality_improvement",
+      "severity": "info",
+      "title": "Quality Boost Detected",
+      "description": "Evidence-based aggregation improved quality by 23% over best individual expert",
+      "details": {
+        "improvementPercentage": 23.4,
+        "individualBest": 78.9,
+        "aggregatedResult": 97.4,
+        "evidenceSources": 9
+      }
+    }
+  ],
+  "metadata": {
+    "lastUpdated": "2025-01-15T15:35:00Z",
+    "version": "1.0.0",
+    "dataSource": "live_system",
+    "refreshRate": "3_seconds",
+    "totalDataPoints": 5234
+  }
+}

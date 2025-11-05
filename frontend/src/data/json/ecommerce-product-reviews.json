@@ -1,0 +1,126 @@
+{
+  "id": "ecommerce-product-reviews",
+  "name": "E-commerce Product Review Quality Analysis",
+  "description": "AI-powered analysis of product reviews for authenticity, helpfulness, and policy compliance",
+  "industry": "E-commerce",
+  "complexity": "Complex",
+  "isRealProject": true,
+  "businessMetrics": {
+    "timeReduction": "89% (6 hours → 40 minutes)",
+    "costSavings": "$1.8M annually",
+    "accuracyTarget": "96% (up from 71%)",
+    "throughputIncrease": "450% (200 → 1100 reviews/day)",
+    "automationLevel": "89% overall"
+  },
+  "workflow": {
+    "totalDuration": 40,
+    "expectedAgents": 6,
+    "expectedSteps": 4,
+    "estimatedTime": "40 minutes per batch",
+    "accuracy": "96%",
+    "steps": [
+      {
+        "name": "Review Content Analysis",
+        "type": "automated",
+        "duration": 10,
+        "automationLevel": 98,
+        "inputs": ["Review text", "Reviewer history", "Product context"],
+        "outputs": ["Content quality score", "Policy flags"],
+        "agents": [
+          { "name": "Content Analyzer", "type": "ai", "status": "active" }
+        ]
+      },
+      {
+        "name": "Authenticity Detection",
+        "type": "ai-assisted",
+        "duration": 15,
+        "automationLevel": 85,
+        "inputs": ["Review patterns", "Reviewer behavior", "Network analysis"],
+        "outputs": ["Authenticity score", "Fraud indicators"],
+        "agents": [
+          { "name": "Fraud Detector", "type": "ai", "status": "active" },
+          { "name": "Review Specialist", "type": "human", "status": "active", "specialization": "Fraud detection" }
+        ],
+        "currentTask": "Analyzing suspicious review clusters",
+        "queueSize": 45
+      },
+      {
+        "name": "Helpfulness Assessment",
+        "type": "automated",
+        "duration": 8,
+        "automationLevel": 92,
+        "inputs": ["Review content", "Customer interactions", "Product relevance"],
+        "outputs": ["Helpfulness score", "Ranking adjustment"],
+        "agents": [
+          { "name": "Helpfulness Ranker", "type": "ai", "status": "active" }
+        ]
+      },
+      {
+        "name": "Final Review Decision",
+        "type": "automated",
+        "duration": 7,
+        "automationLevel": 94,
+        "inputs": ["All analysis results", "Policy rules"],
+        "outputs": ["Review status", "Action taken"],
+        "agents": [
+          { "name": "Decision Engine", "type": "ai", "status": "active" }
+        ]
+      }
+    ]
+  },
+  "extractedSections": {
+    "workflowSteps": [
+      {
+        "id": "review-step-1",
+        "title": "Content Quality Standards",
+        "content": "Reviews must be substantive, relevant to the product, and follow community guidelines",
+        "confidence": 0.96,
+        "validated": true,
+        "sourcePage": 7
+      },
+      {
+        "id": "review-step-2",
+        "title": "Authenticity Verification",
+        "content": "Reviews should come from verified purchasers and show genuine usage patterns",
+        "confidence": 0.93,
+        "validated": true,
+        "sourcePage": 14
+      }
+    ],
+    "qualityRequirements": [
+      {
+        "id": "review-qual-1",
+        "title": "Fraud Detection Accuracy",
+        "content": "Minimum 96% accuracy in identifying fake or manipulated reviews",
+        "sourcePage": 6,
+        "guidelineQuote": "Authentic reviews are essential for customer trust and informed purchasing decisions"
+      }
+    ],
+    "agentRequirements": [
+      {
+        "id": "review-agent-1",
+        "name": "Fraud Investigation Specialist",
+        "role": "Complex fraud case analysis and pattern investigation",
+        "skills": ["Pattern recognition", "Fraud investigation", "Data analysis"],
+        "workload": "150 suspicious cases/hour"
+      }
+    ],
+    "businessRequirements": [
+      {
+        "id": "review-biz-1",
+        "title": "Real-time Processing",
+        "content": "Reviews must be processed and decisions made within 30 minutes of submission",
+        "priority": "Critical",
+        "timeline": "30 minutes"
+      }
+    ]
+  },
+  "metadata": {
+    "sourcePage": 203,
+    "confidence": 0.94,
+    "textLength": 156000,
+    "guidelineQuote": "High-quality, authentic reviews drive customer confidence and marketplace integrity",
+    "extractionDate": "2024-09-22",
+    "lastUpdated": "2024-09-29"
+  }
+}

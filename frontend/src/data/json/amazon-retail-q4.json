@@ -1,0 +1,176 @@
+{
+  "id": "amazon-retail-q4",
+  "name": "Amazon Retail Q4 Product Quality Initiative",
+  "description": "Large-scale product annotation quality improvement program for Q4 holiday season, focusing on consistency across 50,000+ product listings",
+  "industry": "E-commerce",
+  "complexity": "Complex",
+  "isRealProject": true,
+  "businessMetrics": {
+    "timeReduction": "67% (8 hours → 2.5 hours)",
+    "costSavings": "$2.4M Q4 savings",
+    "accuracyTarget": "94% (up from 83%)",
+    "throughputIncrease": "220% (150 → 480 products/day)",
+    "automationLevel": "67% overall"
+  },
+  "workflow": {
+    "totalDuration": 150,
+    "expectedAgents": 12,
+    "expectedSteps": 8,
+    "estimatedTime": "2.5 hours per batch",
+    "accuracy": "94%",
+    "steps": [
+      {
+        "name": "Product Data Ingestion",
+        "type": "automated",
+        "duration": 15,
+        "automationLevel": 95,
+        "inputs": ["Product images", "Descriptions", "Category data"],
+        "outputs": ["Structured data", "Quality flags"],
+        "agents": [{ "name": "Data Processor", "type": "ai", "status": "active" }]
+      },
+      {
+        "name": "Category Classification",
+        "type": "ai-assisted",
+        "duration": 30,
+        "automationLevel": 85,
+        "inputs": ["Product data", "Category guidelines"],
+        "outputs": ["Primary category", "Secondary categories", "Confidence scores"],
+        "agents": [
+          { "name": "Category Classifier", "type": "ai", "status": "active" },
+          {
+            "name": "Category Reviewer",
+            "type": "human",
+            "status": "active",
+            "specialization": "E-commerce taxonomy"
+          }
+        ]
+      },
+      {
+        "name": "Quality Assessment",
+        "type": "ai-assisted",
+        "duration": 25,
+        "automationLevel": 70,
+        "inputs": ["Classified products", "Quality rubrics"],
+        "outputs": ["Quality scores", "Issue flags", "Recommendations"],
+        "agents": [
+          { "name": "Quality Validator", "type": "ai", "status": "active" },
+          {
+            "name": "Senior Annotator",
+            "type": "human",
+            "status": "active",
+            "specialization": "Product quality"
+          }
+        ]
+      },
+      {
+        "name": "Consistency Review",
+        "type": "human-led",
+        "duration": 40,
+        "automationLevel": 30,
+        "inputs": ["Quality assessments", "Historical data"],
+        "outputs": ["Final approval", "Consistency score"],
+        "agents": [
+          { "name": "Consistency Checker", "type": "ai", "status": "active" },
+          {
+            "name": "Quality Lead",
+            "type": "human",
+            "status": "active",
+            "specialization": "Cross-product consistency"
+          }
+        ],
+        "currentTask": "Reviewing holiday seasonal products",
+        "queueSize": 156
+      },
+      {
+        "name": "Final Validation",
+        "type": "automated",
+        "duration": 20,
+        "automationLevel": 90,
+        "inputs": ["Approved products", "Business rules"],
+        "outputs": ["Published products", "Quality report"],
+        "agents": [{ "name": "Publication Validator", "type": "ai", "status": "active" }]
+      }
+    ]
+  },
+  "extractedSections": {
+    "workflowSteps": [
+      {
+        "id": "amazon-step-1",
+        "title": "Product Image Quality Standards",
+        "content": "All product images must meet Amazon imaging guidelines with white background, high resolution (1000px minimum), and accurate color representation",
+        "confidence": 0.95,
+        "validated": true,
+        "sourcePage": 12
+      },
+      {
+        "id": "amazon-step-2",
+        "title": "Category Assignment Accuracy",
+        "content": "Products must be assigned to the most specific applicable category with 95% accuracy verified by human review",
+        "confidence": 0.92,
+        "validated": true,
+        "sourcePage": 18
+      },
+      {
+        "id": "amazon-step-3",
+        "title": "Product Title Optimization",
+        "content": "Titles should be clear, descriptive, and follow keyword optimization guidelines while maintaining readability",
+        "confidence": 0.88,
+        "validated": true,
+        "sourcePage": 25
+      }
+    ],
+    "qualityRequirements": [
+      {
+        "id": "amazon-qual-1",
+        "title": "Image Quality Threshold",
+        "content": "Minimum 94% accuracy on image quality assessment across all product categories",
+        "sourcePage": 8,
+        "guidelineQuote": "Images must be clear, well-lit, and accurately represent the product without misleading elements"
+      },
+      {
+        "id": "amazon-qual-2",
+        "type": "quality",
+        "title": "Category Consistency",
+        "content": "Maintain 96% consistency in category assignments across similar products",
+        "sourcePage": 15,
+        "confidence": 0.94,
+        "validated": true,
+        "guidelineQuote": "Similar products should be categorized consistently to ensure proper search functionality",
+        "rationale": "Consistent categorization improves search accuracy and customer experience"
+      }
+    ],
+    "agentRequirements": [
+      {
+        "id": "amazon-agent-1",
+        "type": "agent",
+        "title": "Senior Product Specialist",
+        "content": "Quality oversight and edge case handling with expertise in e-commerce and Amazon guidelines",
+        "sourcePage": 12,
+        "confidence": 0.93,
+        "validated": true,
+        "guidelineQuote": "Experienced specialists handle complex categorization decisions",
+        "rationale": "Senior specialists provide quality oversight for challenging cases"
+      }
+    ],
+    "businessRequirements": [
+      {
+        "id": "amazon-biz-1",
+        "type": "requirement",
+        "title": "Q4 Delivery Timeline",
+        "content": "All 50,000 products must be processed and live by November 15th for holiday season",
+        "sourcePage": 40,
+        "confidence": 0.96,
+        "validated": true,
+        "guidelineQuote": "Holiday season deadlines are critical for revenue",
+        "rationale": "Q4 timeline is essential for capturing holiday shopping season"
+      }
+    ]
+  },
+  "metadata": {
+    "sourcePage": 156,
+    "confidence": 0.91,
+    "textLength": 125000,
+    "guidelineQuote": "Amazon product quality standards ensure customer satisfaction and search accuracy",
+    "extractionDate": "2024-09-25"
+  }
+}

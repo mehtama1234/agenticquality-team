@@ -1,0 +1,410 @@
+{
+  "blocks": [
+    {
+      "id": "measure-accuracy",
+      "label": "Measure Accuracy",
+      "category": "quality",
+      "description": "Compare against ground truth",
+      "icon": "Target",
+      "confidence": 95,
+      "accuracy": 97,
+      "qualityDimension": "Accuracy",
+      "measurementMethod": "Statistical comparison",
+      "featured": true
+    },
+    {
+      "id": "measure-completeness",
+      "label": "Measure Completeness",
+      "category": "quality",
+      "description": "Check field coverage",
+      "icon": "CheckCircle",
+      "confidence": 98,
+      "accuracy": 99,
+      "qualityDimension": "Completeness",
+      "measurementMethod": "Field coverage analysis",
+      "featured": true
+    },
+    {
+      "id": "measure-consistency",
+      "label": "Measure Consistency",
+      "category": "quality",
+      "description": "Check data consistency",
+      "icon": "Activity",
+      "confidence": 90,
+      "accuracy": 92,
+      "qualityDimension": "Consistency",
+      "measurementMethod": "Cohen's Kappa coefficient",
+      "featured": true
+    },
+    {
+      "id": "measure-timeliness",
+      "label": "Measure Timeliness",
+      "category": "quality",
+      "description": "Check processing speed",
+      "icon": "Clock",
+      "confidence": 85,
+      "accuracy": 90,
+      "qualityDimension": "Timeliness",
+      "measurementMethod": "SLA benchmark comparison",
+      "featured": true
+    },
+    {
+      "id": "measure-compliance",
+      "label": "Measure Compliance",
+      "category": "quality",
+      "description": "Validate compliance",
+      "icon": "Shield",
+      "confidence": 100,
+      "accuracy": 100,
+      "qualityDimension": "Compliance",
+      "measurementMethod": "Regulatory checklist validation",
+      "featured": true
+    },
+    {
+      "id": "validate-accuracy",
+      "label": "Validate Accuracy",
+      "category": "quality",
+      "description": "Ensure threshold met",
+      "icon": "CheckCircle2",
+      "confidence": 98,
+      "qualityThreshold": 95,
+      "featured": true
+    },
+    {
+      "id": "validate-completeness",
+      "label": "Validate Completeness",
+      "category": "quality",
+      "description": "Ensure threshold met",
+      "icon": "CheckCircle2",
+      "confidence": 99,
+      "qualityThreshold": 98,
+      "featured": true
+    },
+    {
+      "id": "validate-compliance",
+      "label": "Validate Compliance",
+      "category": "quality",
+      "description": "Ensure full compliance",
+      "icon": "Shield",
+      "confidence": 100,
+      "qualityThreshold": 100,
+      "featured": true
+    },
+    {
+      "id": "quality-gate",
+      "label": "Initial Quality Assessment",
+      "category": "quality",
+      "description": "Evaluate quality dimensions",
+      "icon": "Shield",
+      "confidence": 95,
+      "featured": true
+    },
+    {
+      "id": "quality-review-decision",
+      "label": "Quality Review Decision",
+      "category": "quality",
+      "description": "AI determines if human review is needed",
+      "icon": "Activity",
+      "confidence": 95,
+      "automationLevel": 100,
+      "featured": true
+    },
+    {
+      "id": "human-quality-review",
+      "label": "Human Quality Review",
+      "category": "quality",
+      "description": "Expert validation of quality metrics",
+      "icon": "Users",
+      "accuracy": 99,
+      "automationLevel": 0,
+      "featured": true
+    },
+    {
+      "id": "final-certification",
+      "label": "Final Quality Certification",
+      "category": "quality",
+      "description": "Issue quality certificate and record results",
+      "icon": "CheckCircle",
+      "confidence": 98,
+      "accuracy": 99,
+      "featured": true
+    },
+    {
+      "id": "smart-extractor",
+      "label": "Smart Extractor",
+      "category": "ai",
+      "description": "ML-powered data extraction",
+      "icon": "Brain",
+      "accuracy": 96,
+      "featured": true
+    },
+    {
+      "id": "pattern-recognizer",
+      "label": "Pattern Recognizer",
+      "category": "ai",
+      "description": "Detect patterns and anomalies",
+      "icon": "Search",
+      "accuracy": 94,
+      "featured": true
+    },
+    {
+      "id": "classification-engine",
+      "label": "Classification Engine",
+      "category": "ai",
+      "description": "Intelligent categorization",
+      "icon": "Layers",
+      "accuracy": 93,
+      "featured": true
+    },
+    {
+      "id": "decision-maker",
+      "label": "Decision Maker",
+      "category": "ai",
+      "description": "Automated decision logic",
+      "icon": "Cpu",
+      "accuracy": 91,
+      "featured": true
+    },
+    {
+      "id": "quality-predictor",
+      "label": "Quality Predictor",
+      "category": "ai",
+      "description": "Predict quality outcomes",
+      "icon": "TrendingUp",
+      "accuracy": 89,
+      "featured": true
+    },
+    {
+      "id": "optimization-engine",
+      "label": "Optimization Engine",
+      "category": "ai",
+      "description": "Optimize processes automatically",
+      "icon": "Zap",
+      "accuracy": 92,
+      "featured": true
+    },
+    {
+      "id": "file-input",
+      "label": "File Input",
+      "category": "input",
+      "description": "Accept file uploads",
+      "icon": "Upload",
+      "featured": false
+    },
+    {
+      "id": "api-input",
+      "label": "API Input",
+      "category": "input",
+      "description": "Receive data via API",
+      "icon": "Globe",
+      "featured": false
+    },
+    {
+      "id": "database-input",
+      "label": "Database Input",
+      "category": "input",
+      "description": "Connect to database",
+      "icon": "Database",
+      "featured": false
+    },
+    {
+      "id": "stream-input",
+      "label": "Stream Input",
+      "category": "input",
+      "description": "Process streaming data",
+      "icon": "Network",
+      "featured": false
+    },
+    {
+      "id": "image-processor",
+      "label": "Image Processor",
+      "category": "process",
+      "description": "Process and analyze images",
+      "icon": "Image",
+      "featured": false
+    },
+    {
+      "id": "text-processor",
+      "label": "Text Processor",
+      "category": "process",
+      "description": "Analyze and transform text",
+      "icon": "FileText",
+      "featured": false
+    },
+    {
+      "id": "data-transformer",
+      "label": "Data Transformer",
+      "category": "process",
+      "description": "Transform data formats",
+      "icon": "Shuffle",
+      "featured": false
+    },
+    {
+      "id": "filter",
+      "label": "Filter",
+      "category": "process",
+      "description": "Filter data based on criteria",
+      "icon": "Filter",
+      "featured": false
+    },
+    {
+      "id": "aggregator",
+      "label": "Aggregator",
+      "category": "process",
+      "description": "Aggregate and summarize data",
+      "icon": "BarChart3",
+      "featured": false
+    },
+    {
+      "id": "calculator",
+      "label": "Calculator",
+      "category": "process",
+      "description": "Perform calculations",
+      "icon": "Calculator",
+      "featured": false
+    },
+    {
+      "id": "validator",
+      "label": "Validator",
+      "category": "process",
+      "description": "Validate data integrity",
+      "icon": "CheckCircle2",
+      "featured": false
+    },
+    {
+      "id": "scheduler",
+      "label": "Scheduler",
+      "category": "process",
+      "description": "Schedule tasks and workflows",
+      "icon": "Clock",
+      "featured": false
+    },
+    {
+      "id": "monitor",
+      "label": "Monitor",
+      "category": "process",
+      "description": "Monitor system performance",
+      "icon": "Activity",
+      "featured": false
+    },
+    {
+      "id": "alert-manager",
+      "label": "Alert Manager",
+      "category": "process",
+      "description": "Manage alerts and notifications",
+      "icon": "AlertTriangle",
+      "featured": false
+    },
+    {
+      "id": "configuration-manager",
+      "label": "Configuration Manager",
+      "category": "process",
+      "description": "Manage system configurations",
+      "icon": "Settings",
+      "featured": false
+    },
+    {
+      "id": "cache-manager",
+      "label": "Cache Manager",
+      "category": "process",
+      "description": "Manage data caching",
+      "icon": "RefreshCw",
+      "featured": false
+    },
+    {
+      "id": "file-output",
+      "label": "File Output",
+      "category": "output",
+      "description": "Save results to file",
+      "icon": "FileOutput",
+      "featured": false
+    },
+    {
+      "id": "api-output",
+      "label": "API Output",
+      "category": "output",
+      "description": "Send data via API",
+      "icon": "Globe",
+      "featured": false
+    },
+    {
+      "id": "database-output",
+      "label": "Database Output",
+      "category": "output",
+      "description": "Save to database",
+      "icon": "Database",
+      "featured": false
+    },
+    {
+      "id": "report-generator",
+      "label": "Report Generator",
+      "category": "output",
+      "description": "Generate detailed reports",
+      "icon": "FileText",
+      "featured": false
+    },
+    {
+      "id": "dashboard-output",
+      "label": "Dashboard Output",
+      "category": "output",
+      "description": "Display on dashboard",
+      "icon": "BarChart3",
+      "featured": false
+    },
+    {
+      "id": "notification-sender",
+      "label": "Notification Sender",
+      "category": "output",
+      "description": "Send notifications",
+      "icon": "Bell",
+      "featured": false
+    },
+    {
+      "id": "export-manager",
+      "label": "Export Manager",
+      "category": "output",
+      "description": "Export data in various formats",
+      "icon": "Download",
+      "featured": false
+    }
+  ],
+  "categories": [
+    {
+      "id": "quality",
+      "name": "Quality",
+      "description": "Quality assurance and validation blocks",
+      "color": "purple"
+    },
+    {
+      "id": "ai",
+      "name": "AI Intelligence",
+      "description": "AI-powered processing blocks",
+      "color": "blue"
+    },
+    {
+      "id": "input",
+      "name": "Input",
+      "description": "Data input and ingestion blocks",
+      "color": "green"
+    },
+    {
+      "id": "process",
+      "name": "Process",
+      "description": "Data processing and transformation blocks",
+      "color": "orange"
+    },
+    {
+      "id": "output",
+      "name": "Output",
+      "description": "Data output and export blocks",
+      "color": "red"
+    }
+  ],
+  "meta": {
+    "version": "1.0.0",
+    "lastUpdated": "2025-01-02",
+    "description": "Workflow building blocks for quality-driven processes",
+    "totalBlocks": 38,
+    "featuredBlocks": 18
+  }
+}

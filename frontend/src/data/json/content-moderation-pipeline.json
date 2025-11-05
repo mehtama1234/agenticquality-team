@@ -1,0 +1,130 @@
+{
+  "id": "content-moderation-pipeline",
+  "name": "Content Moderation Pipeline",
+  "description": "Multi-stage content review system processing 1.8M items daily with human-AI collaboration for marketplace safety",
+  "industry": "E-commerce",
+  "complexity": "Complex",
+  "isRealProject": true,
+  "businessMetrics": {
+    "timeReduction": "92% (8 hours → 38 minutes)",
+    "costSavings": "$67M annually",
+    "accuracyTarget": "98.1% (up from 83%)",
+    "throughputIncrease": "475% (2.8K → 15.8K items/day)",
+    "automationLevel": "92% overall"
+  },
+  "workflow": {
+    "totalDuration": 38,
+    "expectedAgents": 12,
+    "expectedSteps": 5,
+    "estimatedTime": "38 minutes per batch",
+    "accuracy": "98.1%",
+    "steps": [
+      {
+        "name": "Automated Content Screening",
+        "type": "automated",
+        "duration": 8,
+        "automationLevel": 98,
+        "inputs": ["Product content", "Images", "Policy rules", "ML models"],
+        "outputs": ["Risk flags", "Auto-approvals", "Review queue"],
+        "agents": [
+          { "name": "Content Safety AI", "type": "ai", "status": "active" },
+          { "name": "Image Classifier", "type": "ai", "status": "active" }
+        ]
+      },
+      {
+        "name": "Policy Compliance Check",
+        "type": "ai-assisted",
+        "duration": 12,
+        "automationLevel": 87,
+        "inputs": ["Flagged content", "Policy database", "Context analysis"],
+        "outputs": ["Compliance score", "Policy violations", "Escalation flags"],
+        "agents": [
+          { "name": "Policy Engine", "type": "ai", "status": "active" },
+          { "name": "Content Policy Specialist", "type": "human", "status": "active", "specialization": "Marketplace policies" }
+        ]
+      },
+      {
+        "name": "Human Expert Review",
+        "type": "human-led",
+        "duration": 15,
+        "automationLevel": 25,
+        "inputs": ["Complex cases", "Edge scenarios", "Appeals"],
+        "outputs": ["Final decisions", "Policy clarifications", "Model feedback"],
+        "agents": [
+          { "name": "Content Review AI Assistant", "type": "ai", "status": "active" },
+          { "name": "Senior Content Moderator", "type": "human", "status": "active", "specialization": "Complex content review" },
+          { "name": "Policy Expert", "type": "human", "status": "active", "specialization": "Marketplace safety" }
+        ],
+        "currentTask": "Reviewing 127 complex policy edge cases",
+        "queueSize": 89
+      },
+      {
+        "name": "Appeal Processing",
+        "type": "human-led",
+        "duration": 3,
+        "automationLevel": 45,
+        "inputs": ["Appeals", "Original decisions", "Additional context"],
+        "outputs": ["Appeal decisions", "Policy updates"],
+        "agents": [
+          { "name": "Appeal Analyzer", "type": "ai", "status": "active" },
+          { "name": "Appeals Specialist", "type": "human", "status": "active", "specialization": "Content appeals" }
+        ]
+      }
+    ]
+  },
+  "extractedSections": {
+    "workflowSteps": [
+      {
+        "id": "moderation-step-1",
+        "title": "Multi-Layer Safety Screening",
+        "content": "All content undergoes automated safety screening followed by policy compliance verification with 98.1% accuracy",
+        "confidence": 0.95,
+        "validated": true,
+        "sourcePage": 12
+      },
+      {
+        "id": "moderation-step-2",
+        "title": "Human-AI Collaboration Framework",
+        "content": "Complex cases route to specialist teams with AI assistance for consistent, high-quality decisions",
+        "confidence": 0.92,
+        "validated": true,
+        "sourcePage": 18
+      }
+    ],
+    "qualityRequirements": [
+      {
+        "id": "moderation-qual-1",
+        "title": "Safety Accuracy Target",
+        "content": "Minimum 98% accuracy in identifying policy violations and harmful content",
+        "sourcePage": 9,
+        "guidelineQuote": "Customer safety and marketplace integrity are non-negotiable priorities"
+      }
+    ],
+    "agentRequirements": [
+      {
+        "id": "moderation-agent-1",
+        "name": "Senior Content Safety Specialist",
+        "role": "Complex policy interpretation and edge case handling",
+        "skills": ["Content policy expertise", "Risk assessment", "Appeals management"],
+        "workload": "45 complex cases/hour"
+      }
+    ],
+    "businessRequirements": [
+      {
+        "id": "moderation-biz-1",
+        "title": "Real-time Safety Processing",
+        "content": "All content must be processed within 15 minutes to maintain marketplace flow",
+        "priority": "Critical",
+        "timeline": "15 minutes"
+      }
+    ]
+  },
+  "metadata": {
+    "sourcePage": 267,
+    "confidence": 0.93,
+    "textLength": 198000,
+    "guidelineQuote": "Comprehensive content moderation ensures safe, trustworthy marketplace experience",
+    "extractionDate": "2024-09-21",
+    "lastUpdated": "2024-09-29"
+  }
+}
